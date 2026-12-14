@@ -305,3 +305,25 @@ footer a:hover { color: var(--accent); }
 .plan .big { font: 700 30px/1.15 var(--display); letter-spacing: -.02em; margin: 4px 0 12px; }
 .plan p:last-child { color: var(--ink-2); font-size: 16.5px; margin: 0; }
 @media (max-width: 720px) { .price { grid-template-columns: 1fr; } .price .arrow { transform: rotate(90deg); justify-self: center; } }
+
+/* Comparison */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.compare-wrap { background: var(--surface); border-radius: var(--radius); box-shadow: inset 0 0 0 1px var(--line); }
+.compare { width: 100%; min-width: 820px; border-collapse: separate; border-spacing: 0; font-size: 16px; line-height: 1.45; }
+.compare th, .compare td { text-align: left; vertical-align: top; padding: 18px 20px; border-bottom: 1px solid var(--line); color: var(--ink-2); }
+.compare tbody tr:last-child > * { border-bottom: 0; }
+.compare thead th { font: 600 17px var(--display); color: var(--ink); padding-top: 22px; }
+.compare tbody th { font: 600 15.5px var(--display); color: var(--ink); width: 17%; }
+.compare .us { background: var(--accent-soft); color: var(--ink); width: 22%; }
+.compare thead .us { border-radius: 16px 16px 0 0; }
+.compare tbody tr:last-child .us { border-radius: 0 0 16px 16px; }
+.compare .yes { font-weight: 700; color: var(--ok); }
+.compare sup { font-size: 11px; margin-left: 2px; }
+.compare sup a { text-decoration: none; font-weight: 700; }
+.sources { margin-top: 22px; font-size: 14.5px; color: var(--muted); max-width: 900px; }
+.sources p { margin-bottom: 8px; }
+.sources ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 32px; }
+.sources li { margin-bottom: 4px; }
+@media (max-width: 860px) { .compare-wrap { margin-inline: -20px; border-radius: 0; } .compare { min-width: 720px; } .compare tbody th, .compare thead th:first-child { position: sticky; left: 0; background: var(--surface); z-index: 1; box-shadow: 1px 0 0 var(--line); } .sources ol { columns: 1; } }
+.swipe { display: none; font-size: 14px; color: var(--muted); text-align: center; margin: -24px 0 12px; }
+@media (max-width: 860px) { .swipe { display: block; } }
