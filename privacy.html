@@ -60,7 +60,7 @@
       <li>Your settings, such as voice, speed, reading aids and sites where Owlet Reader’s tools are turned off.</li>
       <li>Downloaded voice and speech models (in the browser’s cache).</li>
       <li>Pages and documents you save for later, your study highlights and notes, and your word list.</li>
-      <li>Simple usage counts that stay on your computer: the install date, the number of days Owlet Reader was used, reading statistics, and whether you answered the “rate Owlet” question. These are used only to show you your own statistics and to ask, once, if you’d like to rate Owlet Reader.</li>
+      <li>Simple usage counts that stay on your computer: the install date, the number of days Owlet Reader was used, reading statistics, and whether you answered the “Rate Owlet Reader” question. These are used only to show you your own statistics and to ask, once, if you’d like to rate Owlet Reader.</li>
       <li>If you set an exam mode PIN, only a one-way hash of it is stored, never the PIN itself.</li>
     </ul>
 
@@ -77,21 +77,24 @@
           <tr><td>You ask Owlet Reader to read a Google Doc</td><td>Google Docs (docs.google.com)</td><td>Your browser asks Google for the Doc’s text, using your own Google sign-in, exactly as if you downloaded it yourself. It goes straight from Google to your browser.</td></tr>
           <tr><td>You open a PDF that’s on a website</td><td>The website the PDF is on</td><td>A request for that PDF, as your browser would make anyway.</td></tr>
           <tr><td>You open a Wikipedia article in Owlet Reader</td><td>Wikipedia (wikipedia.org)</td><td>A request for that article.</td></tr>
-          <tr><td>You choose “Rate Owlet”</td><td>Chrome Web Store</td><td>Opens Owlet Reader’s reviews page in a new tab.</td></tr>
+          <tr><td>You choose “Rate Owlet Reader”</td><td>Chrome Web Store</td><td>Opens Owlet Reader’s reviews page in a new tab.</td></tr>
         </tbody>
       </table>
     </div>
 
     <h2>Why Owlet Reader asks for its permissions</h2>
+    <p>When you install Owlet Reader, Chrome asks only for access to Google Docs. It doesn’t ask for access to every website.</p>
     <ul>
-      <li><strong>Read and change data on websites:</strong> to find the text on the page you want read, highlight words as they’re spoken, show the Listen button, reading aids, study highlighters and, if you turn it on, writing help.</li>
-      <li><strong>Storage:</strong> to keep your settings, saved items, notes and voices on your computer.</li>
-      <li><strong>Offscreen document:</strong> to play audio and run the voice model in the background while you keep browsing.</li>
-      <li><strong>Context menus, active tab and scripting:</strong> for “Listen with Owlet” when you right-click, and to read a tab when you press the Owlet Reader button.</li>
+      <li><strong>Active tab and scripting:</strong> when you click the Owlet Reader button, use its right-click menu or press its shortcut, Owlet Reader gets access to that one tab, so it can find the text you want read, highlight words as they’re spoken and show its reading tools there. The access ends when you leave the page.</li>
+      <li><strong>All websites (optional, off until you turn it on):</strong> if you choose “Use Owlet Reader on every website”, Chrome asks you first. It lets writing help, dictation and the toolbar for selected text appear on any site without clicking the button, and shows your study highlights again when you come back to a page. Chrome also asks before Owlet Reader opens a PDF that’s on another website. You can take this access back at any time in Chrome’s extension settings.</li>
+      <li><strong>docs.google.com:</strong> to read Google Docs you open, as described above.</li>
+      <li><strong>Storage:</strong> to keep your settings, saved items, notes and voices on your computer, and to use Chrome sync if it’s on.</li>
+      <li><strong>Offscreen document:</strong> to play audio, run the voice model and record dictation in the background while you keep browsing.</li>
+      <li><strong>Context menus:</strong> for “Listen with Owlet Reader” and “Read text in this image” when you right-click.</li>
       <li><strong>Text-to-speech engine:</strong> so Owlet Reader’s voices can also be used by other pages and apps in Chrome.</li>
-      <li><strong>huggingface.co and docs.google.com:</strong> to download voices and to read Google Docs, as described above.</li>
       <li><strong>Microphone</strong> (Chrome asks you the first time): only for dictation.</li>
     </ul>
+    <p>Voices and the dictation model are downloaded from Hugging Face as ordinary data files, so they need no extra permission.</p>
 
     <h2>What we don’t do</h2>
     <ul>
