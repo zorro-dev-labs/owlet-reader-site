@@ -292,3 +292,5 @@ footer a:hover { color: var(--accent); }
 .policy th { font: 600 15px var(--display); color: var(--ink); background: rgba(43,38,34,.04); }
 .table-scroll { overflow-x: auto; }
 @media (max-width: 520px) { .pop-tip { display: none; } }
+.brand, .btn { white-space: nowrap; }
+@media (max-width: 420px) { .top .wrap { gap: 12px; } .top .btn svg { display: none; } .top .btn { padding: 0 14px; } .brand { font-size: 19px; } .brand img { width: 32px; height: 32px; } }
