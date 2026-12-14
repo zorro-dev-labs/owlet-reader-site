@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Owlet Reader: read anything aloud, privately, in natural voices</title>
+  <meta name="description" content="Owlet Reader is a free Chrome extension that reads web pages, PDFs and Google Docs aloud in natural voices, with word-by-word highlighting, dictation and study tools. Everything runs on your computer.">
+  <meta name="theme-color" content="#FBF6EF">
+  <link rel="icon" href="assets/owl.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icon-128.png">
+  <meta property="og:title" content="Owlet Reader: read anything aloud, privately">
+  <meta property="og:description" content="Natural voices, word-by-word highlighting and writing help in Chrome. Everything runs on your computer. Free during the beta.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/icon-128.png">
+  <link rel="preload" href="assets/fonts/lexend-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Icons, drawn once and reused -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" fill="currentColor"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6.5" y="5" width="4" height="14" rx="1.2" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M17 6 9 12l8 6V6zM7 6v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m7 6 8 6-8 6V6zM17 6v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/><path d="m3 3 18 18"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l20 20M8.5 16.4a5 5 0 0 1 7 0M5 12.9a10 10 0 0 1 5.2-2.8M19 12.9a10 10 0 0 0-2.3-1.7M2 8.8a15 15 0 0 1 4.2-2.6M22 8.8A15 15 0 0 0 10.7 5"/><circle cx="12" cy="20" r=".8" fill="currentColor"/></symbol>
+    <symbol id="i-speaker" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M8 10h8M8 14h5"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4z"/><path d="m13.5 6.5 4 4"/></symbol>
+    <symbol id="i-highlight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 11-6 6v3h9l3-3"/><path d="m22 12-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14 16 9"/><path d="M3.5 18a10 10 0 1 1 17 0"/><circle cx="12" cy="14" r="1.5"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></symbol>
+    <symbol id="i-sync" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.6-4.5L3 9M4 13a8 8 0 0 0 14.6 4.5L21 15"/><path d="M3 4v5h5M21 20v-5h-5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2 2 2 0 0 0 2 2h14"/><path d="M9 7h7M9 11h5"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
+  </defs>
+</svg>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Owlet Reader home"><img src="assets/owl.svg" alt="" width="36" height="36">Owlet</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#reading-aids">Reading aids</a>
+      <a href="#voices">Voices</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn small store-link" href="#get">
+      <svg><use href="#i-plus"/></svg>Add to Chrome
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- Hero -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div>
+      <span class="badge"><span class="dot"></span>Free during the beta</span>
+      <h1 id="hero-title">Hear anything. <span class="mark">Read with ease.</span></h1>
+      <p class="lead">Owlet reads web pages, PDFs and Google Docs aloud in natural voices, and highlights every word as it goes. It helps you write, too. Everything runs on your own computer, so what you read stays with you.</p>
+      <div class="cta">
+        <a class="btn store-link" href="#get"><svg><use href="#i-plus"/></svg>Add to Chrome, it’s free</a>
+        <button class="btn ghost" type="button" id="hero-listen"><svg><use href="#i-speaker"/></svg>Hear Owlet</button>
+      </div>
+      <div class="cta-note">
+        <span><svg><use href="#i-check"/></svg>No account</span>
+        <span><svg><use href="#i-check"/></svg>Works offline after setup</span>
+        <span><svg><use href="#i-check"/></svg>43 voices, 41 languages</span>
+      </div>
+    </div>
+
+    <div class="demo">
+      <div class="window" role="img" aria-label="Owlet reading a web page aloud, with the spoken word highlighted">
+        <div class="window-bar" aria-hidden="true">
+          <i></i><i></i><i></i>
+          <div class="url">any-page-you-read.com/article</div>
+          <img class="ext" src="assets/owl.svg" alt="">
+        </div>
+        <div class="article" id="demo-article">
+          <div class="kicker">Welcome</div>
+          <h4>Meet your reading buddy</h4>
+          <p id="demo-line"></p>
+          <p class="faded">Select any text and press Listen, or read the whole page with one click. Each word lights up as it is spoken, so it’s easy to follow along.</p>
+          <p class="faded">Click a word to jump there. Slow down, speed up, or save the page for later.</p>
+        </div>
+        <div class="player" aria-label="Demo player">
+          <img src="assets/owl.svg" alt="">
+          <span class="ic" aria-hidden="true"><svg><use href="#i-prev"/></svg></span>
+          <button class="play" id="demo-play" type="button" aria-label="Play the demo"><svg><use href="#i-play"/></svg></button>
+          <span class="ic" aria-hidden="true"><svg><use href="#i-next"/></svg></span>
+          <span class="speed" aria-hidden="true">1×</span>
+          <span class="status"><b id="demo-status">Ready to read</b><small>Natural voice · on device</small></span>
+        </div>
+        <div class="pop-tip" aria-hidden="true">Press play. Every word lights up as it’s spoken.</div>
+      </div>
+      <div class="voice-pick" role="group" aria-label="Pick a voice for the demo" id="demo-voices"><span>Try a voice:</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust strip -->
+<div class="strip">
+  <div class="wrap">
+    <ul>
+      <li><span class="ico"><svg><use href="#i-lock"/></svg></span><div><b>Private by design</b><span>Your reading never leaves your computer</span></div></li>
+      <li><span class="ico"><svg><use href="#i-wifi"/></svg></span><div><b>Works offline</b><span>Voices live in your browser</span></div></li>
+      <li><span class="ico"><svg><use href="#i-user"/></svg></span><div><b>No sign-up</b><span>Install it and press play</span></div></li>
+      <li><span class="ico"><svg><use href="#i-gift"/></svg></span><div><b>Free beta</b><span>Every feature, no trial timer</span></div></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Features -->
+<section id="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">What Owlet does</span>
+      <h2 id="features-title">One friendly helper for reading, studying and writing</h2>
+      <p class="lead">Select some text and press Listen, or read a whole page with one click. Owlet works on the things you actually read for school and work.</p>
+    </div>
+
+    <div class="features">
+      <article class="feature">
+        <div class="ico"><svg><use href="#i-speaker"/></svg></div>
+        <h3>Reads the part that matters</h3>
+        <p>Owlet finds the main article and skips menus, ads and link lists. Click any word to jump there, and skip by sentence.</p>
+      </article>
+      <article class="feature">
+        <div class="ico"><svg><use href="#i-file"/></svg></div>
+        <h3>PDFs, even tricky ones</h3>
+        <p>Two-column papers and footnotes are read in the right order. Scanned pages are turned into text on your computer.</p>
+      </article>
+      <article class="feature">
+        <div class="ico"><svg><use href="#i-doc"/></svg></div>
+        <h3>Google Docs</h3>
+        <p>A Listen button appears right on the Doc, and the highlight follows along as Owlet reads.</p>
+      </article>
+      <article class="feature">
+        <div class="ico"><svg><use href="#i-scan"/></svg></div>
+        <h3>Text in pictures</h3>
+        <p>Drag a box around anything on screen, like a photo of a worksheet or a chart, and Owlet reads what’s written there.</p>
+      </article>
+      <article class="feature">
+        <div class="ico"><svg><use href="#i-gauge"/></svg></div>
+        <h3>Your speed, from 0.5× to 4×</h3>
+        <p>Slow down for something hard, or speed up for revision. Fast speeds keep a natural pitch. Shortcuts: <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> to read.</p>
+      </article>
+      <article class="feature">
+        <div class="ico"><svg><use href="#i-mic"/></svg></div>
+        <h3>Dictation</h3>
+        <p>Talk instead of typing in any text box. Say “comma” or “new paragraph” and Owlet adds it. Speech is turned into text on your computer.</p>
+      </article>
+      <article class="feature big">
+        <div>
+          <div class="ico"><svg><use href="#i-highlight"/></svg></div>
+          <h3>Study highlighters and notes</h3>
+          <p>Mark main ideas, facts, words to learn and questions in four colours. Your highlights gather in My notes, come back when you revisit the page, and export to Markdown. Double-click any word for a simple definition, a picture and how it sounds.</p>
+        </div>
+        <div class="mini-hl" aria-hidden="true">
+          <p style="margin:0"><mark class="y">Photosynthesis turns light into chemical energy.</mark> It happens in the <mark class="b">chloroplasts</mark>. About <mark class="g">50% of our oxygen</mark> comes from ocean plants. <mark class="p">Why does it stop at night?</mark></p>
+          <div class="swatches"><span style="background:var(--hl)">Main idea</span><span style="background:var(--green)">Fact</span><span style="background:var(--blue)">Word to learn</span><span style="background:var(--pink)">Question</span></div>
+        </div>
+      </article>
+      <article class="feature">
+        <div class="ico"><svg><use href="#i-pen"/></svg></div>
+        <h3>Writing help</h3>
+        <p>Word suggestions, spelling that understands words spelled by sound (“becos” → because), and gentle fixes for their/there and its/it’s. Hear your writing read back.</p>
+        <span class="tag">Off until you turn it on</span>
+      </article>
+      <article class="feature">
+        <div class="ico"><svg><use href="#i-shield"/></svg></div>
+        <h3>Exam mode</h3>
+        <p>Reading aloud keeps working; dictionary, suggestions, spelling help and dictation switch off. A teacher can lock it with a PIN.</p>
+      </article>
+      <article class="feature">
+        <div class="ico"><svg><use href="#i-bookmark"/></svg></div>
+        <h3>Save for later</h3>
+        <p>Keep an article to listen to on the bus. Saved items play offline and remember where you stopped.</p>
+      </article>
+      <article class="feature">
+        <div class="ico"><svg><use href="#i-sparkle"/></svg></div>
+        <h3>Simplify and summarize</h3>
+        <p>Turn a dense paragraph into shorter sentences with a glossary, or get the key points, using AI that runs inside Chrome.</p>
+      </article>
+      <article class="feature">
+        <div class="ico"><svg><use href="#i-speaker"/></svg></div>
+        <h3>Voices in other apps</h3>
+        <p>Owlet adds its voices to Chrome, so other websites and extensions that speak can use them too.</p>
+      </article>
+      <article class="feature">
+        <div class="ico"><svg><use href="#i-book"/></svg></div>
+        <h3>A friendly first five minutes</h3>
+        <p>A short practice page walks you through the main tools, ticking off each step as you try it.</p>
+      </article>
+      <article class="feature">
+        <div class="ico"><svg><use href="#i-sync"/></svg></div>
+        <h3>Follows you between computers</h3>
+        <p>Settings and your word list travel with your Chrome profile through Chrome sync. No Owlet account, no Owlet server.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Reading aids playground -->
+<section class="alt" id="reading-aids" aria-labelledby="aids-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Made with dyslexic readers</span>
+      <h2 id="aids-title">Make any page easier on your eyes</h2>
+      <p class="lead">Owlet can change how pages look: a font that’s easier to read, more space between letters, a softer background, and a guide that keeps your place. Try them here.</p>
+    </div>
+    <div class="aids">
+      <div class="controls">
+        <fieldset>
+          <legend>Font</legend>
+          <div class="seg" id="aid-font">
+            <button class="pill" type="button" data-font="default" aria-pressed="true">Page font</button>
+            <button class="pill" type="button" data-font="lexend" aria-pressed="false" style="font-family:Lexend">Lexend</button>
+            <button class="pill" type="button" data-font="atkinson" aria-pressed="false" style="font-family:'Atkinson Hyperlegible'">Atkinson</button>
+            <button class="pill" type="button" data-font="dyslexic" aria-pressed="false" style="font-family:OpenDyslexic">OpenDyslexic</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Background tint</legend>
+          <div class="tints" id="aid-tint">
+            <button class="tint" type="button" data-tint="#ffffff" style="background:#fff" aria-label="White" aria-pressed="true"></button>
+            <button class="tint" type="button" data-tint="#FDF3D7" style="background:#FDF3D7" aria-label="Cream" aria-pressed="false"></button>
+            <button class="tint" type="button" data-tint="#E3F0FB" style="background:#E3F0FB" aria-label="Blue" aria-pressed="false"></button>
+            <button class="tint" type="button" data-tint="#E6F4E3" style="background:#E6F4E3" aria-label="Green" aria-pressed="false"></button>
+            <button class="tint" type="button" data-tint="#F9E4EA" style="background:#F9E4EA" aria-label="Rose" aria-pressed="false"></button>
+          </div>
+        </fieldset>
+        <label class="switch">Wider spacing <input type="checkbox" id="aid-wide"></label>
+        <label class="switch">Line focus <input type="checkbox" id="aid-focus"></label>
+        <p class="hint" style="margin:0">Line focus follows your mouse, and dims the rest of the page.</p>
+      </div>
+      <div class="sample f-default" id="aid-sample">
+        <div class="focus" aria-hidden="true"></div>
+        <h3>The water cycle</h3>
+        <p>Water is always on the move. The sun warms oceans, lakes and rivers, and some of that water rises into the air as an invisible gas called water vapour.</p>
+        <p>High in the sky the vapour cools and turns back into tiny droplets, which gather to form clouds. When the droplets grow heavy enough, they fall as rain, snow or hail.</p>
+        <p>The water soaks into the ground or runs into rivers, and the whole journey starts again.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Voices -->
+<section id="voices" aria-labelledby="voices-title">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Voices</span>
+      <h2 id="voices-title">Voices you’ll actually enjoy listening to</h2>
+      <p class="lead">43 natural voices in 41 languages, all running on your computer. Owlet notices the language of the page and picks a matching voice. Tap one to hear it.</p>
+    </div>
+    <div class="lang-tabs" role="group" aria-label="Choose a language" id="lang-tabs"></div>
+    <div class="voices" id="voice-grid"></div>
+    <p class="voice-line" id="voice-line" aria-live="polite"></p>
+    <div class="langs-more">
+      <p>The world voices pack (one download) speaks 31 languages, and light voices cover 10 more. Every language here can be read aloud:</p>
+      <div class="lang-cloud" id="lang-cloud"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Privacy -->
+<section class="private" id="privacy" aria-labelledby="privacy-title">
+  <div class="wrap private-grid">
+    <div>
+      <span class="eyebrow">Privacy</span>
+      <h2 id="privacy-title">Your reading is nobody else’s business</h2>
+      <p class="lead">Most read-aloud tools send your text to a server to turn it into speech. Owlet does all of it inside your browser: the voices, the text recognition, the dictation and the writing help.</p>
+      <p><a href="privacy.html">Read the full privacy policy</a></p>
+    </div>
+    <ul class="checks">
+      <li><svg><use href="#i-check"/></svg><span><b>No text leaves your computer.</b> Pages, PDFs, Docs and what you type are processed on your device.</span></li>
+      <li><svg><use href="#i-check"/></svg><span><b>Your voice stays with you.</b> Dictation runs locally, and recordings are never saved or sent.</span></li>
+      <li><svg><use href="#i-check"/></svg><span><b>No account, no tracking.</b> No analytics, no ads, no Owlet server collecting anything.</span></li>
+      <li><svg><use href="#i-check"/></svg><span><b>Downloads, not uploads.</b> Voices are downloaded once from Hugging Face, an open model library, and then work offline.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Who it's for -->
+<section aria-labelledby="who-title">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Who it’s for</span>
+      <h2 id="who-title">For anyone who’d rather listen</h2>
+    </div>
+    <div class="who">
+      <div class="card"><span class="emoji" aria-hidden="true">🎒</span><h3>Students</h3><p>Get through reading lists faster, listen to your own essays before handing them in, and keep your notes in one place.</p></div>
+      <div class="card"><span class="emoji" aria-hidden="true">🔤</span><h3>Dyslexic readers</h3><p>Hear and see each word at the same time, with fonts, spacing and colours that suit you, and spelling help that understands you.</p></div>
+      <div class="card"><span class="emoji" aria-hidden="true">🍎</span><h3>Teachers and schools</h3><p>Nothing to set up, no accounts and no student data leaving the device. Exam mode keeps tests fair.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- How it works -->
+<section class="alt" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Getting started</span>
+      <h2 id="how-title">Up and reading in two minutes</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Add Owlet to Chrome</h3><p>It’s free during the beta. A welcome page opens straight away.</p></div>
+      <div class="step"><h3>Pick a voice you like</h3><p>Listen to samples, then Owlet downloads the voice once. Until then it reads with your computer’s own voice.</p></div>
+      <div class="step"><h3>Press play</h3><p>Use the owl button, select text and press Listen, or right-click anything. A short practice page shows you around.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Questions</span>
+      <h2 id="faq-title">Good to know</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Is Owlet really free?</summary><div class="ans"><p>Yes. Every feature is free while Owlet is in beta, with no trial timer and no card details. If we ever add paid extras, we’ll say so clearly well before, and reading aloud will stay free.</p></div></details>
+      <details><summary>Does it work offline?</summary><div class="ans"><p>Yes, once a voice is downloaded. Reading, highlighting, text in pictures, dictation and writing help all work without internet. You need a connection to open web pages and Google Docs, of course.</p></div></details>
+      <details><summary>How big is the download?</summary><div class="ans"><p>The English voice is 326 MB (“Best”) or 92 MB (“Compact”). Spanish, French, Italian and Portuguese voices add about half a megabyte each. The world voices pack for 31 more languages is about 400 MB, and each light voice about 60 MB. You only download what you choose.</p></div></details>
+      <details><summary>Will it run on my computer?</summary><div class="ans"><p>Owlet runs in Chrome on Windows, Mac, Linux and Chromebooks. On setup it tests how fast your computer speaks and picks the right settings. Computers with a graphics chip that Chrome can use are fastest.</p></div></details>
+      <details><summary>Can I use it in exams?</summary><div class="ans"><p>Turn on exam mode in the popup. Reading aloud and highlighting keep working, while the dictionary, word suggestions, spelling help, dictation and summaries switch off. A 4 to 8 digit PIN can stop anyone from turning it off during the test.</p></div></details>
+      <details><summary>Does Owlet see what I type?</summary><div class="ans"><p>Writing help looks at the text box you’re typing in so it can suggest words, and it does this on your computer. Nothing you type is stored or sent anywhere. Writing help is off until you turn it on, and never runs in password fields.</p></div></details>
+      <details><summary>Which languages can it read?</summary><div class="ans"><p>English, Spanish, French, Italian, Portuguese and German have their own natural voices. The world voices pack adds 25 more, from Arabic to Vietnamese, and light voices cover Welsh, Basque, Persian, Kazakh, Nepali, Norwegian, Albanian, Telugu, Urdu and Uzbek.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- Final CTA -->
+<section class="final" id="get" aria-labelledby="get-title">
+  <div class="wrap">
+    <div class="box">
+      <img src="assets/owl.svg" alt="">
+      <h2 id="get-title">Give your eyes a rest</h2>
+      <p class="lead">Add Owlet to Chrome and hear your next page read aloud in a voice you like.</p>
+      <a class="btn store-link" href="#get"><svg><use href="#i-plus"/></svg>Add to Chrome, it’s free</a>
+      <p class="muted" id="store-soon" style="margin:16px 0 0;font-size:15px" hidden>Owlet is on its way to the Chrome Web Store. Check back very soon.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/owl.svg" alt="" width="28" height="28" style="width:28px;height:28px">Owlet Reader</a>
+    <nav aria-label="Footer">
+      <a href="#features">Features</a>
+      <a href="#voices">Voices</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="credits.html">Credits</a>
+    </nav>
+    <span>© 2026 Owlet Reader</span>
+  </div>
+</footer>
+
+<script src="assets/main.js" defer></script>
+</body>
+</html>

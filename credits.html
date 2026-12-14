@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Credits · Owlet Reader</title>
+  <meta name="description" content="The open-source voices, models and fonts that Owlet Reader is built on.">
+  <meta name="theme-color" content="#FBF6EF">
+  <link rel="icon" href="assets/owl.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icon-32.png" sizes="32x32" type="image/png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top scrolled">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Owlet Reader home"><img src="assets/owl.svg" alt="" width="36" height="36">Owlet</a>
+    <nav class="nav" aria-label="Main">
+      <a href="./#features">Features</a>
+      <a href="./#voices">Voices</a>
+      <a href="./#faq">FAQ</a>
+    </nav>
+    <a class="btn small ghost" href="./">Back to home</a>
+  </div>
+</header>
+
+<main id="main" class="policy">
+  <article class="doc">
+    <span class="eyebrow">Credits</span>
+    <h1>Built on open work</h1>
+    <p class="lead">Owlet stands on the shoulders of open-source projects. Thank you to everyone who made them.</p>
+
+    <h2>Voices and speech</h2>
+    <div class="table-scroll"><table>
+      <thead><tr><th>Project</th><th>Used for</th><th>Licence</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro-82M</a> by hexgrad, via kokoro-js</td><td>English, Spanish, French, Italian and Portuguese voices</td><td>Apache 2.0</td></tr>
+        <tr><td><a href="https://huggingface.co/Supertone/supertonic-3">Supertonic</a> by Supertone</td><td>World voices (31 languages)</td><td>Code MIT; model BigScience OpenRAIL-M</td></tr>
+        <tr><td><a href="https://huggingface.co/rhasspy/piper-voices">Piper voices</a> (Rhasspy)</td><td>Light voices</td><td>CC0, CC BY 4.0 or MIT, per voice</td></tr>
+        <tr><td><a href="https://github.com/espeak-ng/espeak-ng">eSpeak NG</a></td><td>Pronunciation for non-English voices</td><td>GPL-3.0</td></tr>
+        <tr><td><a href="https://github.com/openai/whisper">Whisper</a> by OpenAI, via Transformers.js</td><td>Dictation</td><td>MIT</td></tr>
+        <tr><td><a href="https://github.com/naptha/tesseract.js">Tesseract.js</a></td><td>Reading text in pictures and scans</td><td>Apache 2.0</td></tr>
+        <tr><td><a href="https://github.com/mozilla/pdf.js">PDF.js</a> by Mozilla</td><td>Reading PDFs</td><td>Apache 2.0</td></tr>
+        <tr><td><a href="https://onnxruntime.ai/">ONNX Runtime Web</a></td><td>Running the models in your browser</td><td>MIT</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2>Words and dictionary</h2>
+    <ul>
+      <li><a href="https://wordnet.princeton.edu/">WordNet 3.1</a>, Princeton University: dictionary definitions (WordNet licence).</li>
+      <li>SCOWL word lists: spelling and word suggestions.</li>
+      <li>SUBTLEX-US word frequencies (Brysbaert &amp; New, 2009).</li>
+      <li><a href="https://github.com/muan/emojilib">emojilib</a>: pictures for words (MIT).</li>
+    </ul>
+
+    <h2>Fonts</h2>
+    <p>Used in Owlet’s reading aids and on this website, under the SIL Open Font License 1.1:</p>
+    <ul>
+      <li><a href="https://www.lexend.com/">Lexend</a>, The Lexend Project Authors (<a href="assets/fonts/LICENSE-lexend.txt">licence</a>)</li>
+      <li><a href="https://www.brailleinstitute.org/freefont/">Atkinson Hyperlegible</a>, Braille Institute of America (<a href="assets/fonts/LICENSE-atkinson-hyperlegible.txt">licence</a>)</li>
+      <li><a href="https://opendyslexic.org/">OpenDyslexic</a>, Abbie Gonzalez (<a href="assets/fonts/LICENSE-opendyslexic.txt">licence</a>)</li>
+    </ul>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/owl.svg" alt="" width="28" height="28" style="width:28px;height:28px">Owlet Reader</a>
+    <nav aria-label="Footer">
+      <a href="./">Home</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="credits.html">Credits</a>
+    </nav>
+    <span>© 2026 Owlet Reader</span>
+  </div>
+</footer>
+</body>
+</html>
