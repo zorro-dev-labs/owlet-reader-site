@@ -1,28 +1,31 @@
 // Owlet Reader site: store link, hero demo, reading aids playground and voice samples.
 
-// Put the Chrome Web Store address here once Owlet is listed. Until then the buttons say "coming soon".
 {
-const STORE_URL = '';
-
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const PLAY = '<svg><use href="#i-play"/></svg>';
 const PAUSE = '<svg><use href="#i-pause"/></svg>';
 
 // ---------- Store links ----------
-for (const a of $$('.store-link')) {
-  if (STORE_URL) {
-    a.href = STORE_URL;
-    a.target = '_blank';
-    a.rel = 'noopener';
-  } else {
-    a.addEventListener('click', (e) => {
-      e.preventDefault();
-      $('#store-soon').hidden = false;
-      $('#get').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-    });
+// The "Add to Chrome" buttons link straight to the Chrome Web Store listing (index.html).
+// Chrome no longer allows installing from other sites, so the listing is where people add it.
+// If Owlet Reader is already installed, it answers this page (its manifest lists
+// owletreader.com in externally_connectable) and the buttons say so instead.
+const EXTENSION_ID = 'cjdmdeaiigjfbfmffophhjemjiiafckj';
+function markInstalled() {
+  for (const a of $$('.store-link')) {
+    a.classList.add('installed');
+    a.querySelector('use')?.setAttribute('href', '#i-check');
+    a.querySelector('.store-label').textContent = 'Added to Chrome';
+    a.title = 'Owlet Reader is in your Chrome. Click to open its store page.';
   }
 }
+try {
+  globalThis.chrome?.runtime?.sendMessage?.(EXTENSION_ID, { type: 'owlet-installed?' }, (reply) => {
+    void chrome.runtime.lastError; // not installed: nothing to do
+    if (reply?.installed) markInstalled();
+  });
+} catch { /* not Chrome, or Owlet Reader isn't installed */ }
 
 // ---------- Header shadow ----------
 const header = $('#top');
