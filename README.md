@@ -9,9 +9,11 @@ The public homepage and privacy policy for Owlet Reader, served with GitHub Page
 
 Plain HTML, CSS and JavaScript: no build step, no cookies, no analytics, no third-party requests.
 
-## Once Owlet is in the Chrome Web Store
+## Add to Chrome buttons
 
-Set `STORE_URL` at the top of `assets/main.js` to the listing address. Every "Add to Chrome" button then links there.
+Every `.store-link` button in `index.html` links to the Chrome Web Store listing (https://chromewebstore.google.com/detail/owlet-reader/cjdmdeaiigjfbfmffophhjemjiiafckj) in a new tab. Chrome removed installing extensions from other websites in 2018, so the store page is where people click "Add to Chrome".
+
+If Owlet Reader 0.1.1 or later is installed, `assets/main.js` gets a reply from it (the extension lists owletreader.com in `externally_connectable`) and the buttons change to "Added to Chrome". This only works on https://owletreader.com/, not on a local preview.
 
 ## Preview locally
 
