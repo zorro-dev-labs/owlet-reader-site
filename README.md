@@ -5,6 +5,7 @@ The public homepage and privacy policy for Owlet Reader, served with GitHub Page
 - `index.html`: homepage (features, reading-aids playground, voice samples, FAQ)
 - `privacy.html`: privacy policy (linked from the Chrome Web Store listing)
 - `credits.html`: open-source voices, models and fonts
+- Footer: the same four columns on every page (brand, Owlet Reader, Guides, Compare). Change it in the HTML pages and in `tools/guides/build.mjs`, then rebuild.
 - `guides/`, `compare/`: 19 guides and 6 comparison pages, plus the `/guides/` index (built by `tools/guides/`, see below)
 - `sitemap.xml`, `robots.txt`: for search engines (also built by `tools/guides/`)
 - `assets/`: styles, script, fonts (SIL OFL) and the voice samples from the extension
