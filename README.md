@@ -7,7 +7,9 @@ The public homepage and privacy policy for Owlet Reader, served with GitHub Page
 - `credits.html`: open-source voices, models and fonts
 - Footer: the same four columns on every page (brand, Owlet Reader, Guides, Compare). Change it in the HTML pages and in `tools/guides/build.mjs`, then rebuild.
 - `guides/`, `compare/`: 19 guides and 6 comparison pages, plus the `/guides/` index (built by `tools/guides/`, see below)
-- `sitemap.xml`, `robots.txt`: for search engines (also built by `tools/guides/`)
+- `facts/`: a fact sheet about Owlet Reader (features, price, privacy, languages, limits) with SoftwareApplication structured data
+- `llms.txt`, `llms-full.txt`: summaries for AI assistants ([llmstxt.org](https://llmstxt.org)); the full file has the text of every guide
+- `sitemap.xml`, `robots.txt`: for search engines (all of these are built by `tools/guides/`)
 - `assets/`: styles, script, fonts (SIL OFL) and the voice samples from the extension
 
 Plain HTML, CSS and JavaScript: no build step, no cookies, no analytics, no third-party requests.
@@ -27,6 +29,8 @@ node tools/guides/build.mjs
 ```
 
 It writes each page with the shared header and footer, Article, BreadcrumbList and FAQPage structured data, the guides index, `sitemap.xml` and `robots.txt`. Commit the output: the site is still served as plain files. Add a new page by adding an entry to one of the content files and rebuilding.
+
+The facts live in `tools/guides/facts.mjs`: the one-paragraph summary (`SUMMARY`) is used on the fact sheet, in the "Owlet Reader in 30 seconds" box on every guide, in `llms.txt` and in structured data, so change a number there and rebuild. The homepage's SoftwareApplication JSON-LD is a copy: update it by hand if the facts change.
 
 - Media is in `assets/guides/`: short muted MP4 loops (with a WebP poster) cut from the store promo video, which shows the real extension, and WebP screenshots. Clips stop for people who prefer reduced motion (`assets/guides.js`).
 - Comparison pages cite their sources; every competitor price and feature was checked on the company’s own page or Chrome Web Store listing in December 2026. Re-check before changing a page’s `updated` date.

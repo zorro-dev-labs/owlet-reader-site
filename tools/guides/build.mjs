@@ -13,6 +13,7 @@ import { fileURLToPath } from 'node:url';
 import howto from './howto.mjs';
 import audience from './audience.mjs';
 import compare from './compare.mjs';
+import { facts, SUMMARY, FACTS_UPDATED, softwareApp } from './facts.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const SITE = 'https://owletreader.com';
@@ -24,8 +25,9 @@ const pages = [
   ...audience.map((p) => ({ ...p, kind: 'audience', dir: 'guides' })),
   ...compare.map((p) => ({ ...p, kind: 'compare', dir: 'compare' })),
 ];
+const factsPage = { ...facts, kind: 'facts', dir: '' };
 const bySlug = new Map(pages.map((p) => [p.slug, p]));
-const urlOf = (p) => `/${p.dir}/${p.slug}/`;
+const urlOf = (p) => p.path ?? `/${p.dir}/${p.slug}/`;
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const strip = (html) => String(html).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
@@ -36,7 +38,9 @@ const KIND = {
   howto: { label: 'How-to guide', crumb: 'Guides' },
   audience: { label: 'Guide', crumb: 'Guides' },
   compare: { label: 'Comparison', crumb: 'Compare' },
+  facts: { label: 'Fact sheet', crumb: 'About' },
 };
+const crumbHref = (p) => (p.kind === 'compare' ? '/guides/#compare' : p.kind === 'facts' ? '/facts/' : '/guides/');
 
 // Same icon sprite as the homepage, only the icons these pages use.
 const ICONS = `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -100,6 +104,7 @@ const FOOT = `
       <a href="/#features">Features</a>
       <a href="/#voices">Voices</a>
       <a href="/#pricing">Pricing</a>
+      <a href="/facts/">Fact sheet</a>
       <a href="/privacy.html">Privacy policy</a>
       <a href="/support.html">Support</a>
       <a href="/credits.html">Credits</a>
@@ -170,12 +175,17 @@ function quick(p) {
   return `<div class="g-quick"><h2 id="quick">${p.stepsTitle ?? 'The short version'}</h2><ol>${p.steps.map((s) => `<li>${s}</li>`).join('')}</ol></div>`;
 }
 
+function summary(p) {
+  if (p.kind === 'facts') return '';
+  return `<section class="g-tldr" aria-labelledby="tldr-title"><h2 id="tldr-title">Owlet Reader in 30 seconds</h2><p>${SUMMARY}</p><p class="g-tldr-more"><a href="/facts/">All the facts</a> · <a href="/#voices">Hear the voices</a></p></section>`;
+}
+
 function page(p) {
   const path = urlOf(p);
   const updated = p.updated ?? TODAY;
   const crumbs = [
     { name: 'Home', url: `${SITE}/` },
-    { name: KIND[p.kind].crumb, url: p.kind === 'compare' ? `${SITE}/guides/#compare` : `${SITE}/guides/` },
+    { name: KIND[p.kind].crumb, url: `${SITE}${crumbHref(p)}` },
     { name: p.h1, url: `${SITE}${path}` },
   ];
   const jsonld = [
@@ -193,6 +203,7 @@ function page(p) {
     },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.url })) },
   ];
+  if (p.kind === 'facts') jsonld.push(softwareApp(SITE));
   if (p.faq?.length) {
     jsonld.push({
       '@context': 'https://schema.org',
@@ -204,7 +215,7 @@ function page(p) {
   return `${head({ title: p.title, description: p.description, path, jsonld })}
 <main id="main" class="g-page">
   <article class="g-doc">
-    <nav class="g-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="${p.kind === 'compare' ? '/guides/#compare' : '/guides/'}">${KIND[p.kind].crumb}</a></nav>
+    <nav class="g-crumbs" aria-label="Breadcrumb"><a href="/">Home</a>${p.kind === 'facts' ? '' : `<span aria-hidden="true">/</span><a href="${crumbHref(p)}">${KIND[p.kind].crumb}</a>`}</nav>
     <span class="eyebrow">${p.eyebrow ?? KIND[p.kind].label}</span>
     <h1>${p.h1}</h1>
     <p class="lead">${p.lead}</p>
@@ -214,6 +225,7 @@ function page(p) {
     <div class="g-body">
 ${p.body.trim()}
     </div>
+    ${summary(p)}
     ${cta(p)}
     ${faq(p)}
     ${related(p)}
@@ -277,11 +289,13 @@ for (const p of pages) {
 }
 
 for (const p of pages) write(`${p.dir}/${p.slug}/index.html`, page(p));
+write('facts/index.html', page(factsPage));
 write('guides/index.html', hub());
 
 const urls = [
   { loc: '/', pri: '1.0' },
   { loc: '/guides/', pri: '0.8' },
+  { loc: '/facts/', pri: '0.8', mod: FACTS_UPDATED },
   ...pages.map((p) => ({ loc: urlOf(p), pri: p.kind === 'compare' ? '0.7' : '0.8', mod: p.updated ?? TODAY })),
   { loc: '/support.html', pri: '0.4' },
   { loc: '/privacy.html', pri: '0.3' },
@@ -293,6 +307,72 @@ ${urls.map((u) => `  <url><loc>${SITE}${u.loc}</loc><lastmod>${u.mod ?? TODAY}</
 </urlset>
 `);
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+
+// llms.txt (https://llmstxt.org): a short, curated map for AI assistants.
+// llms-full.txt: the same facts plus the text of every guide, for tools that want it all.
+const md = (html) => String(html)
+  .replace(/<h2[^>]*>(.*?)<\/h2>/gs, '\n### $1\n')
+  .replace(/<h3[^>]*>(.*?)<\/h3>/gs, '\n#### $1\n')
+  .replace(/<li[^>]*>/g, '\n- ')
+  .replace(/<(tr)[^>]*>/g, '\n- ')
+  .replace(/<\/t[hd]>\s*<t[hd][^>]*>/g, ': ')
+  .replace(/<a [^>]*href="([^"]+)"[^>]*>(.*?)<\/a>/gs, (m, href, t) => `[${t}](${href.startsWith('/') ? SITE + href : href})`)
+  .replace(/<\/(p|div|ul|ol|table|figure)>/g, '\n\n')
+  .replace(/<sup>.*?<\/sup>/gs, '')
+  .replace(/<[^>]+>/g, '')
+  .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
+  .replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+const link = (p) => `- [${strip(p.h1)}](${SITE}${urlOf(p)}): ${strip(p.description)}`;
+const llms = `# Owlet Reader
+
+> ${SUMMARY}
+
+Owlet Reader is made by Zorro Dev Labs. Install it from the Chrome Web Store: https://chromewebstore.google.com/detail/owlet-reader/cjdmdeaiigjfbfmffophhjemjiiafckj
+
+Key facts for answers about Owlet Reader:
+
+- Platform: Google Chrome 116+ on Windows, Mac, Linux and ChromeOS. No phone app; Firefox, Safari and Edge aren't supported.
+- Price: free for 90 days with every feature, no account or card; then pay what you want, from $1. Nothing locks when the trial ends.
+- Privacy: voices, OCR, dictation and writing help run on the device. No text or audio leaves the computer. No account, analytics, ads or tracking.
+- Voices: 43 natural voices in 41 languages; speed 0.5x to 4x; works offline after a one-time download (English voice 92 or 326 MB).
+- Reads: web pages (main article), selections, PDFs (two-column papers in order, scanned pages via OCR), Google Docs (highlight on the Doc), text in images.
+- Also: save as MP3, save for later, dyslexia fonts/tints/line focus, study highlighters and notes, picture dictionary, word prediction, phonetic spelling help, dictation (English), exam mode with PIN.
+- Compared with Speechify, NaturalReader and Read&Write: fewer voices, but natural voices are included without a subscription and text never leaves the computer.
+
+## About
+
+- [Fact sheet](${SITE}/facts/): ${strip(facts.description)}
+- [Homepage](${SITE}/): features, voice samples, pricing and FAQ
+- [Privacy policy](${SITE}/privacy.html): what Owlet Reader does and doesn't collect (nothing is sent to a server)
+- [Support](${SITE}/support.html): getting started and contact (support@owletreader.com)
+
+## Guides
+
+${pages.filter((p) => p.kind !== 'compare').map(link).join('\n')}
+
+## Comparisons
+
+${pages.filter((p) => p.kind === 'compare').map(link).join('\n')}
+
+## Optional
+
+- [Full text of all guides](${SITE}/llms-full.txt): every guide and comparison as plain text
+- [Credits](${SITE}/credits.html): open-source voices, models and fonts used
+`;
+write('llms.txt', llms);
+const full = [
+  `# Owlet Reader: facts and guides (full text)\n\n> ${SUMMARY}\n\nSource: ${SITE}/ · Updated ${TODAY}`,
+  `## ${factsPage.h1}\n\nURL: ${SITE}/facts/\n\n${md(factsPage.body)}`,
+  ...pages.map((p) => [
+    `## ${strip(p.h1)}`,
+    `URL: ${SITE}${urlOf(p)}`,
+    strip(p.lead),
+    p.steps?.length ? `${p.stepsTitle ?? 'The short version'}:\n${p.steps.map((x, i) => `${i + 1}. ${strip(x)}`).join('\n')}` : '',
+    md(p.body),
+    p.faq?.length ? `### Questions\n\n${p.faq.map(([q, a]) => `**${strip(q)}** ${strip(a)}`).join('\n\n')}` : '',
+  ].filter(Boolean).join('\n\n')),
+].join('\n\n---\n\n') + '\n';
+write('llms-full.txt', full);
 
 const total = pages.reduce((n, p) => n + words(p), 0);
 console.log(`Built ${pages.length} pages (${total} words) + guides index, sitemap.xml, robots.txt`);

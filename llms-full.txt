@@ -1,0 +1,1649 @@
+# Owlet Reader: facts and guides (full text)
+
+> Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs aloud in natural voices, highlighting each word as it’s spoken. Its voices, text recognition and dictation run on your own computer, so nothing you read or type is sent to a server, and it works offline after a one-time download. It has 43 voices in 41 languages, speeds from 0.5× to 4×, and study and writing tools for students and dyslexic readers. It’s free for 90 days with no account, then pay what you want, from $1.
+
+Source: https://owletreader.com/ · Updated 2026-12-16
+
+---
+
+## Owlet Reader at a glance
+
+URL: https://owletreader.com/facts/
+
+### In 30 seconds
+Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs aloud in natural voices, highlighting each word as it’s spoken. Its voices, text recognition and dictation run on your own computer, so nothing you read or type is sent to a server, and it works offline after a one-time download. It has 43 voices in 41 languages, speeds from 0.5× to 4×, and study and writing tools for students and dyslexic readers. It’s free for 90 days with no account, then pay what you want, from $1.
+
+### Key facts
+
+- What it is: A Chrome extension that reads text aloud with word-by-word highlighting, and helps with studying and writing
+
+- Made by: Zorro Dev Labs
+
+- Get it: [Chrome Web Store](https://chromewebstore.google.com/detail/owlet-reader/cjdmdeaiigjfbfmffophhjemjiiafckj) (extension ID cjdmdeaiigjfbfmffophhjemjiiafckj)
+
+- Works on: Google Chrome 116 or later on Windows, Mac, Linux and ChromeOS (Chromebooks). No phone app.
+
+- Price: Free for 90 days with every feature, no account and no card. After that, pay what you want, from $1. Nothing is locked when the trial ends.
+
+- Privacy: Speech, text recognition (OCR), dictation, dictionary and writing help run inside Chrome on the user’s computer. No text or audio is sent to any server. No account, no analytics, no ads, no tracking.
+
+- Offline: Yes, after a one-time voice download
+
+- Voices: 43 natural voices in 41 languages, all running on the device
+
+- Speed: 0.5× to 4×; above 2× the pitch stays natural
+
+- Reads: Web pages (main article only, or the whole page), selected text, PDFs (including two-column papers and scanned pages), Google Docs, text in images and on screen
+
+- Downloads: English voice 326 MB (Best) or 92 MB (Compact); Spanish, French, Italian and Portuguese about 0.5 MB each; world voices pack for 31 languages about 400 MB; light voices about 60 MB each; dictation 64 or 136 MB
+
+### Features
+
+- Read aloud any web page, selection, PDF or Google Doc, with each word highlighted as it’s spoken. Click a word to jump there. Keyboard shortcuts for play, pause, sentence skipping and speed.
+
+- Smart reading reads the main article and skips menus, ads and footers.
+
+- PDFs in reading order: two columns, running headers, page numbers and footnotes handled. Scanned pages read with on-device OCR (Tesseract).
+
+- Google Docs read aloud with the highlight on the Doc itself.
+
+- Text in pictures: drag a box around anything on screen, or right-click an image.
+
+- Save as MP3 for any page, selection, PDF or Doc, made on the computer, no length limit.
+
+- Save for later list that plays offline and remembers where you stopped.
+
+- Reading aids: OpenDyslexic, Lexend and Atkinson Hyperlegible fonts, wider spacing, background tints, line focus.
+
+- Study tools: four-colour highlighters (main ideas, facts, words to learn, questions) that collect into notes and export to Markdown; double-click picture dictionary; word list; simplify and summarise with AI built into Chrome.
+
+- Writing help (off until turned on): word prediction, spelling help for words spelled by sound, common grammar mix-ups, read back of what you typed.
+
+- Dictation with spoken punctuation, on the device (English).
+
+- Exam mode: keeps reading aloud and highlighting, turns off dictionary, writing help, dictation and AI tools; optional 4 to 8 digit PIN.
+
+- Chrome sync: settings and word list follow the user’s Chrome profile, with no Owlet Reader account.
+
+- Voices in other apps: Owlet Reader registers its voices with Chrome so other sites and extensions can use them.
+
+### Languages
+
+Natural voices for English (American and British), Spanish, French, Italian, Portuguese and German. The world voices pack adds 25 more, from Arabic to Vietnamese, including Dutch, Polish, Russian, Japanese, Korean and Hindi. Light voices cover Welsh, Basque, Persian, Kazakh, Nepali, Norwegian, Albanian, Telugu, Urdu and Uzbek. Owlet Reader detects the language of a page and switches voice automatically. Dictation and the dictionary are English only.
+
+### Who it’s for
+
+Students, dyslexic readers, people with ADHD, language learners, teachers and schools, and anyone who prefers listening or wants their reading to stay private.
+
+### Limits
+
+- Chrome only. Not available for Firefox, Safari or phones. Edge isn’t supported.
+
+- Needs a one-time download of at least 92 MB for natural English voices; until then it uses the computer’s own voice.
+
+- Fewer voices than cloud services, and no celebrity or cloned voices.
+
+- On older computers, very high speeds can pause briefly to catch up, since speech is made on the device.
+
+- Equations in PDFs aren’t read the way a person would say them.
+
+### Open-source technology
+
+Voices: Kokoro-82M (Apache 2.0), Supertonic and Piper voices. Text recognition: Tesseract. Dictation: Whisper. Dictionary: WordNet. Full list on the [credits page](https://owletreader.com/credits.html).
+
+### Links
+
+- [Homepage](https://owletreader.com/) and [voice samples](https://owletreader.com/#voices)
+
+- [Guides](https://owletreader.com/guides/) and [comparisons](https://owletreader.com/guides/#compare)
+
+- [Privacy policy](https://owletreader.com/privacy.html)
+
+- [Support](https://owletreader.com/support.html): support@owletreader.com
+
+---
+
+## How to read any web page aloud in Chrome
+
+URL: https://owletreader.com/guides/read-web-page-aloud-chrome/
+
+Chrome can read web pages out loud with the right extension. Here’s how to do it with Owlet Reader, which reads in natural voices, highlights each word as it goes and runs entirely on your computer.
+
+The short version:
+1. Add Owlet Reader to Chrome and pick a voice on the welcome page.
+2. Open the page you want to hear.
+3. Click the owl in Chrome’s toolbar and choose Read this page aloud, or press Alt+Shift+R.
+4. Follow the highlighted words. Click any word to jump there, and press Esc to stop.
+
+### Step 1: Add Owlet Reader to Chrome
+
+Open [Owlet Reader in the Chrome Web Store](https://owlet.s.gy/chrome) and click Add to Chrome. A welcome page opens. It plays a few voice samples so you can choose one you like, then downloads that voice once. The English voice is 326 MB (“Best”) or 92 MB (“Compact”, for older computers).
+
+You can start listening straight away: until the download finishes, Owlet Reader uses your computer’s own voice.
+
+Can’t see the owl? Click the puzzle piece at the top right of Chrome, then the pin next to Owlet Reader. Now it stays in your toolbar.
+
+### Step 2: Start reading
+
+There are three ways to start, and they all do the same thing:
+
+- The toolbar button. Click the owl and choose Read this page aloud. To hear just a part, select it first and choose Read only what I selected.
+
+- The keyboard. Press Alt+Shift+R. With text selected, it reads the selection. Without, it starts at the first paragraph you can see.
+
+- Right-click. Right-click the page and choose Listen to this page, or select some text, right-click and choose Listen with Owlet Reader.
+
+The popup has one big button for the whole page, and one for what you selected.
+
+### Step 3: Follow along and take control
+
+Each word lights up as it’s spoken, and the sentence around it is shaded, so your eyes always know where to be. The page scrolls by itself. While it reads you can:
+
+- Jump around: click any word to continue from there, or use the arrows on the player to go back or forward a sentence (Alt+Shift+← and →).
+
+- Change the speed: click 1× on the player, or press Alt+Shift+↑ and ↓. Anything from 0.5× to 4× works.
+
+- Pause: Alt+Shift+P. Stop: Esc.
+
+- Make the page easier to read: the Aa button on the player changes the font, spacing and background colour.
+
+### Why it skips the menus
+
+Most read-aloud tools read everything on the page: the menu, the cookie banner, the “related stories” and the footer. Owlet Reader’s smart reading finds the main article and reads that, the way a reader view would. If it ever leaves out something you wanted, choose Read the whole page, or turn smart reading off in Settings → Reading.
+
+### Is my page sent anywhere?
+
+No. Many read-aloud extensions send the text to a cloud service to make the speech. Owlet Reader’s voices run inside Chrome on your computer, so the page you’re reading never leaves it. That matters for school portals, work documents, email and anything else you’d rather keep to yourself. [More on why on-device matters](https://owletreader.com/guides/private-text-to-speech/).
+
+### Questions
+
+**Does Chrome have a built-in read aloud?** Chrome’s Reading mode has a read aloud button on computers. It works well for simple articles. An extension like Owlet Reader reads on the page itself, handles PDFs and Google Docs, and adds study and writing tools. See the comparison.
+
+**Is it free?** Owlet Reader is free for 90 days with every feature, and needs no account or card. After that you pay what you want, starting at $1.
+
+**Does it work on Chromebooks, Windows and Mac?** Yes. Owlet Reader runs in Chrome on Windows, Mac, Linux and ChromeOS. On setup it tests how fast your computer speaks and picks the right settings.
+
+**Can it read pages in other languages?** Yes. Owlet Reader notices the language of the page and switches to a matching voice. It has voices for 41 languages. How to set them up.
+
+---
+
+## How to listen to a PDF in Chrome
+
+URL: https://owletreader.com/guides/listen-to-pdf-chrome/
+
+PDFs are where most read-aloud tools struggle: columns get mixed up, page numbers get read out, and scanned pages are silent. Here’s how to listen to any PDF in Chrome with Owlet Reader.
+
+The short version:
+1. Open the PDF in Chrome, or click the owl and choose Open a PDF or photo for a file on your computer.
+2. Owlet Reader opens it in its reader, with the text in reading order.
+3. Press Listen, or Alt+Shift+R.
+4. Click any word to jump there. Save it for later or as an MP3 if you want to finish it elsewhere.
+
+### PDFs on the web
+
+When you open a PDF link in Chrome, click the owl in the toolbar and choose Read this page aloud. Owlet Reader opens the PDF in its own reader page and reads it with your chosen voice, highlighting each word. The reader shows the text in a clean, single column that’s easy to follow, and you can change the font, spacing and background with the Aa button.
+
+### PDFs on your computer
+
+Click the owl and choose Open a PDF or photo, then pick the file. That’s it. The file is opened on your computer and never uploaded.
+
+Prefer to drag PDFs straight into Chrome? Then let Owlet Reader see local files: go to chrome://extensions, click Details under Owlet Reader and turn on Allow access to file URLs.
+
+### What Owlet Reader does to make PDFs listenable
+
+- Columns in the right order. Two-column papers and newsletters are read down the first column, then the second, not straight across. [More on research papers](https://owletreader.com/guides/read-two-column-papers-aloud/).
+
+- No running headers or page numbers. The journal name at the top of every page and the number at the bottom are left out, so sentences that cross a page break stay in one piece.
+
+- Footnotes out of the way. Footnotes are moved after the text, instead of interrupting a sentence halfway.
+
+- Scanned pages too. If a page is a picture of text, Owlet Reader recognises the words on your computer and reads them. [How scanned PDFs work](https://owletreader.com/guides/read-scanned-pdf-image-aloud/).
+
+### Take it with you
+
+Long PDF? Press Save for later in the reader and it waits in your list, remembering where you stopped. Or press Save as MP3 to listen on your phone, on a walk or in the car. [How to turn a PDF into an MP3](https://owletreader.com/guides/article-pdf-to-mp3/).
+
+### Questions
+
+**Can Chrome read PDFs aloud without an extension?** Chrome’s own PDF viewer doesn’t read aloud. You need an extension like Owlet Reader, or to copy the text into something that speaks.
+
+**Are my PDFs uploaded?** No. Owlet Reader opens, reads and recognises PDFs inside Chrome on your computer. Nothing is uploaded, which matters for contracts, medical letters and coursework.
+
+**Can it read a PDF that is just a scan?** Yes. Pages without real text are run through text recognition (OCR) on your computer first. Clear, straight scans work best.
+
+**Does it work with password-protected PDFs?** Open the PDF in Chrome with its password first. If Chrome can show the text, Owlet Reader can usually read it.
+
+---
+
+## How to read Google Docs aloud
+
+URL: https://owletreader.com/guides/read-google-docs-aloud/
+
+Google Docs is where a lot of school and work reading happens, and where many read-aloud tools stop working. Owlet Reader adds a Listen button right on the Doc.
+
+The short version:
+1. Open the Google Doc in Chrome, signed in as usual.
+2. Click Listen with Owlet Reader at the bottom right of the Doc, or press Alt+Shift+R.
+3. The voice starts and the highlight follows along on the Doc.
+4. Use the player to pause, skip sentences or change speed.
+
+### How to listen to a Doc
+
+Open any Google Doc you can see. Owlet Reader puts a Listen with Owlet Reader button at the bottom right. Press it and the Doc is read aloud with your chosen voice. The highlight moves word by word on the Doc itself, and the Doc scrolls so the spoken words stay in view.
+
+To highlight on the Doc itself, Owlet Reader needs to see the page. Start it with Alt+Shift+R or from the owl menu, or turn on Use Owlet Reader on every website in Settings → Writing. Otherwise it opens the reader view instead.
+
+You can also press Reader view to open the Doc in Owlet Reader’s reader, which shows the text in a clean column with your preferred font, spacing and background. That’s handy for long readings, and from there you can Save for later or Save as MP3.
+
+### Why Docs are tricky (and how Owlet Reader handles it)
+
+Google Docs draws its pages in a way that ordinary read-aloud tools can’t see, which is why many of them read nothing, or only what’s on screen. Owlet Reader asks Google for the Doc’s text the same way “Download” does, using your own sign-in, and it does this from your computer. Nothing goes to an Owlet Reader server, because there isn’t one.
+
+### Proofread your own writing
+
+Hearing your essay read back is one of the best ways to catch missing words, repeated words and sentences that run on. Your eyes skip over mistakes because they know what you meant. Your ears don’t. [Tips for proofreading by listening](https://owletreader.com/guides/proofread-by-listening/).
+
+### If a Doc won’t open
+
+- Make sure you’re signed in to Google in Chrome and can open the Doc yourself.
+
+- If the owner turned off downloading and copying, Owlet Reader reads only what’s on screen. Such Docs are never saved or copied.
+
+### Questions
+
+**Does Google Docs have text to speech?** Google Docs has a screen reader mode meant for blind users with a screen reader. For everyday listening with highlighting, a read-aloud extension is easier.
+
+**Can Owlet Reader read Google Slides or Sheets?** Owlet Reader is made for Docs. For Slides and Sheets, select the text you want and press Alt+Shift+R, or use Read text on screen to read what’s visible.
+
+**Is my Doc sent to anyone?** No. The Doc’s text goes from Google to your Chrome, as it does when you open it, and the voice is made on your computer.
+
+---
+
+## How to read two-column research papers aloud
+
+URL: https://owletreader.com/guides/read-two-column-papers-aloud/
+
+Academic papers are built for printing, not listening. Two columns, running headers, page numbers and footnotes turn most read-aloud tools into word salad. Here’s how to listen to a paper the way you’d read it.
+
+The short version:
+1. Open the paper’s PDF in Chrome, or use Open a PDF or photo for a downloaded file.
+2. Owlet Reader puts the text in reading order: column one, then column two.
+3. Press Listen. Headers, page numbers and footnotes stay out of the way.
+4. Speed up to 1.5× or 2× once you’re used to the voice.
+
+### The problem with papers
+
+A PDF doesn’t know what a column is. It stores bits of text with positions on the page. Simple tools read those bits from left to right, so you hear the first line of column one, then the first line of column two, and so on. Add a journal name at the top of every page and a footnote in the middle of a sentence, and the paper becomes impossible to follow by ear.
+
+### How Owlet Reader reads a paper
+
+- Finds the columns on each page and reads down the first, then the second. Full-width parts like the title and abstract are read first.
+
+- Drops repeated headers and footers, such as the journal name and page numbers, so a sentence that crosses a page carries on smoothly.
+
+- Moves footnotes to after the main text instead of reading them mid-sentence.
+
+- Joins hyphenated words that were split across lines, so “photo-synthesis” is said as one word.
+
+### Tips for listening to research
+
+- Skim by ear first. Listen to the abstract and introduction at 1.5× to decide whether the paper is worth a closer read.
+
+- Highlight as you go. Select a sentence and pick a colour: yellow for main ideas, green for facts and evidence, blue for words to learn, pink for questions. They collect in My notes. [How study highlights work](https://owletreader.com/guides/highlight-study-notes/).
+
+- Skip what you don’t need. Click the first word of the next section to jump there.
+
+- Make it a podcast. Save the paper as an MP3 and listen on your commute.
+
+Papers with complicated layouts, like three columns, tables that span pages or text wrapped around figures, are harder. If a part comes out in an odd order, select the part you want and press Alt+Shift+R to read just that.
+
+### What about equations?
+
+Maths in PDFs is usually stored as positioned symbols, not as something a voice can say. Owlet Reader reads the words around equations well, but it won’t read an equation the way a person would. For maths-heavy papers, listening works best for the introduction, discussion and conclusions.
+
+### Questions
+
+**Why does my text-to-speech read across both columns?** Because PDFs store text by position, not by reading order. A tool has to work out the columns itself, which Owlet Reader does on each page.
+
+**Does it work with arXiv and journal PDFs?** Yes. Open the PDF link in Chrome and choose Read this page aloud. Papers you’ve downloaded can be opened with Open a PDF or photo.
+
+**Are papers uploaded anywhere?** No. Everything happens in Chrome on your computer, which also means unpublished drafts and peer-review copies stay private.
+
+---
+
+## How to turn an article or PDF into an MP3
+
+URL: https://owletreader.com/guides/article-pdf-to-mp3/
+
+Sometimes you want to listen away from the screen: on a walk, in the car or on the bus. Owlet Reader can save any page, PDF or Doc as an MP3 file in the voice you like.
+
+The short version:
+1. Open the article, PDF or Google Doc in Chrome.
+2. Click the owl and choose Save as MP3, or right-click and choose Save this page as an MP3.
+3. Wait while Owlet Reader makes the audio. It shows the time left.
+4. The MP3 lands in your Downloads folder. Copy it to your phone or play it anywhere.
+
+### Make an MP3 in four clicks
+
+Open what you want to hear and click the owl in the toolbar. Choose Save as MP3. A page opens showing the title, how long the audio will be and the voice and speed it will use. You can change those with Change voice or speed.
+
+Owlet Reader makes the speech on your computer, as fast as your computer can, which is usually much quicker than listening time. When it’s ready, it saves title of the page.mp3 to your Downloads folder and plays it so you can check it.
+
+### What you can turn into an MP3
+
+- Web articles. Smart reading picks out the article and leaves out menus and ads, just as it does when reading aloud.
+
+- Part of a page. Select some text, right-click and choose Save the selection as an MP3.
+
+- PDFs, including two-column papers, and Google Docs: open them in the Owlet Reader reader and press Save as MP3.
+
+- Anything you saved for later. Open it from your Saved list and press the MP3 button.
+
+### Getting it onto your phone
+
+- iPhone: AirDrop the file from a Mac, or save it to iCloud Drive and open it in the Files app.
+
+- Android: copy it over USB, or upload it to Google Drive and download it on your phone.
+
+- Podcast apps that let you add your own files (many do) keep your place for you.
+
+### Why “on your computer” matters here
+
+Most text-to-MP3 services ask you to upload the text and send back audio. That means your document sits on someone’s server, and long files often need a paid plan. Owlet Reader makes the MP3 inside Chrome. Nothing is uploaded, and there’s no limit on characters per month.
+
+MP3s need one of Owlet Reader’s natural voices (your computer’s built-in voice can’t be recorded). If you haven’t downloaded one yet, the MP3 page offers to set it up.
+
+### Questions
+
+**How big are the files?** About half a megabyte per minute of speech (64 kbit/s mono), which is plenty for a clear voice and small enough to keep hundreds on a phone.
+
+**How long does it take?** It depends on your computer. A typical laptop makes the audio faster than real time. A progress bar shows the time left, and you can cancel at any point.
+
+**Can I choose the voice and speed?** Yes. The MP3 uses your current voice and speed, and you can change them on the MP3 page before you start.
+
+**Is there a length limit?** No character limit. Very long books take a while to make, so a chapter at a time works well.
+
+---
+
+## How to read scanned PDFs and images aloud
+
+URL: https://owletreader.com/guides/read-scanned-pdf-image-aloud/
+
+A photo of a worksheet, a scanned chapter or a chart in a screenshot has no text a voice can read. Owlet Reader can recognise the words first and then read them aloud, all on your computer.
+
+The short version:
+1. For something on screen: click the owl, choose Read text in a picture and drag a box around it.
+2. For an image on a page: right-click it and choose Read text in this image.
+3. For a scanned PDF or a photo on your computer: choose Open a PDF or photo.
+4. Owlet Reader finds the words and reads them aloud, highlighting as it goes.
+
+### Three ways to read text in pictures
+
+#### 1. Drag around anything on screen
+
+Click the owl and choose Read text in a picture (it says “Drag around it on screen”). Drag a box around the part you want, like a chart label, a meme, a slide in a video or a worksheet shared as an image. Owlet Reader reads what’s written there. You can also right-click and choose Read text on screen….
+
+#### 2. Right-click an image
+
+Right-click any picture on a web page and choose Read text in this image.
+
+#### 3. Open a scan or photo
+
+Choose Open a PDF or photo and pick a scanned PDF, or a photo of a page taken with your phone. PDF pages that are pictures of text are recognised automatically, page by page.
+
+### How it works
+
+Turning a picture of words into text is called OCR (optical character recognition). Owlet Reader includes Tesseract, a well-known open-source OCR engine, and runs it inside Chrome. Your images aren’t uploaded to a cloud OCR service, so photos of letters, forms or homework stay on your computer.
+
+### Getting good results
+
+- Straight and sharp. Hold your phone directly above the page, in good light, so lines aren’t curved or blurry.
+
+- Big enough. Zoom in before you drag a box around small print.
+
+- Printed text works best. Neat handwriting sometimes works; messy handwriting usually won’t.
+
+- One language at a time. Recognition is tuned for Latin-alphabet languages such as English, Spanish, French, German, Italian and Portuguese.
+
+### Questions
+
+**Can it read handwriting?** Sometimes, if it’s very neat. OCR is built for printed text, so typed worksheets and books work much better.
+
+**Is OCR free?** Yes, it’s part of Owlet Reader, with no page limits. It’s free for 90 days and then pay what you want.
+
+**Does it work offline?** Yes. The text recognition runs on your computer, so it works without internet once Owlet Reader is set up.
+
+---
+
+## How to use text to speech offline
+
+URL: https://owletreader.com/guides/text-to-speech-offline/
+
+The natural-sounding voices in most read-aloud tools live in the cloud, so they stop when your connection does. Here’s how to get natural text to speech that keeps working offline.
+
+The short version:
+1. Add Owlet Reader to Chrome while you’re online.
+2. On the welcome page, choose a natural voice. It downloads once (92 to 326 MB for English).
+3. Optional: in Settings → Languages, download voices for other languages, and dictation if you want it.
+4. That’s it. Reading aloud, highlighting, PDFs, text in pictures and dictation now work offline.
+
+### Why most text to speech needs the internet
+
+High-quality voices are large AI models. Most services keep them on their servers: your text goes up, audio comes back. That’s why “natural” or “premium” voices usually stop working offline, and the tool falls back to a robotic voice or to nothing.
+
+Owlet Reader does it differently. It downloads the voice model to your computer once, and from then on makes all the speech inside Chrome.
+
+### Set it up before you go offline
+
+- Pick your English voice. “Best” is 326 MB and sounds the most natural. “Compact” is 92 MB and lighter on older computers.
+
+- Add other languages if you need them. Spanish, French, Italian and Portuguese add only about half a megabyte each. The world voices pack (about 400 MB) covers 31 languages including German, and light voices (about 60 MB each) cover 10 more.
+
+- Add dictation if you want it. The speech recogniser for dictation is a separate download of 64 or 136 MB.
+
+- Save things to read. Press Save for later on articles, PDFs and Docs before you leave. They’re stored in Chrome and play without a connection.
+
+### What works offline
+
+- Reading aloud with word highlighting, at any speed
+
+- PDFs on your computer, scanned pages and text in pictures
+
+- Everything in your Saved list
+
+- Making MP3s
+
+- Dictation, the dictionary, word suggestions and spelling help
+
+Of course, you still need a connection to open new web pages and Google Docs.
+
+### Offline is also private
+
+If something works offline, it isn’t sending your text anywhere. That’s the other half of the point: your reading stays on your computer whether you’re connected or not. [Why private text to speech matters](https://owletreader.com/guides/private-text-to-speech/).
+
+### Questions
+
+**Is there any free offline text to speech?** Your computer’s built-in voices work offline but sound robotic. Owlet Reader’s natural voices also work offline, free for 90 days and then pay what you want.
+
+**Where are the voices stored?** In Chrome’s storage for the extension on your computer. Removing Owlet Reader removes them.
+
+**Will it work on a Chromebook offline?** Yes, once the voice is downloaded. Chromebooks with less memory should pick the Compact voice.
+
+---
+
+## How to speed-listen at 2× to 3× and still follow along
+
+URL: https://owletreader.com/guides/speed-listening/
+
+Most people can understand speech much faster than anyone talks. With a bit of practice, listening at 2× or more lets you get through reading lists in half the time. Here’s how to build up to it.
+
+The short version:
+1. Start at 1.25×. Click 1× on the player, or press Alt+Shift+↑.
+2. Follow the highlighted words with your eyes while you listen.
+3. Every few days, go up one step: 1.5×, 1.75×, 2×.
+4. Slow down for hard parts with Alt+Shift+↓, and click a word to hear it again.
+
+### Why fast listening works
+
+People speak at around 150 words a minute, but most of us can understand speech at well over that once we’re used to it. Fans of audiobooks and podcasts often listen at 1.5× to 2×. With text you can see at the same time, you can go further, because your eyes fill in the words your ears half-catch.
+
+### Build up one step at a time
+
+Owlet Reader’s speed goes from 0.5× to 4× in steps: 0.75, 1, 1.25, 1.5, 1.75, 2, 2.5, 3, 3.5 and 4. Jumping straight to 2× usually feels like noise. Going up a step every few days doesn’t.
+
+- Week 1: 1.25× to 1.5× for everything.
+
+- Week 2: 1.75× to 2× for articles you know something about.
+
+- After that: 2.5× to 3× for skimming and revision, back to 1.5× for anything new and dense.
+
+### Settings that help at high speed
+
+- Keep word highlighting on. Seeing each word light up as it’s said is what makes 2× and above easy to follow.
+
+- Turn on line focus (the Aa button). It dims everything except the line being read.
+
+- Pick a clear voice. Some voices stay clearer at speed than others. Try a few at 2× in Settings → Voice.
+
+- Natural pitch. Above 2×, Owlet Reader speeds up the audio without raising the pitch, so fast speech doesn’t sound like a cartoon.
+
+On an older computer, very high speeds can make Owlet Reader stop briefly to catch up, because the voice is made on your computer. The Compact voice is lighter and keeps up better.
+
+### When to slow down
+
+Speed is for reading you understand. Slow down for new ideas, numbers, instructions and anything you’ll be tested on. Alt+Shift+← goes back a sentence, and clicking a word replays from there.
+
+### Questions
+
+**What’s the fastest speed Owlet Reader can read?** 4×, which is roughly 600 words a minute. Most people find 2× to 3× the useful top end.
+
+**Do I understand less at higher speed?** At first, yes. With practice most people keep up well at 1.5× to 2×, especially with highlighted text to follow.
+
+**Is speed listening free?** Yes. Every speed and every voice is included in the 90-day free trial, and stays included afterwards.
+
+---
+
+## How to dictate text in Chrome without sending audio online
+
+URL: https://owletreader.com/guides/dictate-in-chrome-privately/
+
+Typing by voice is a huge help when spelling or typing is slow. Most dictation sends your recording to a server. Owlet Reader turns your speech into text on your own computer.
+
+The short version:
+1. In Owlet Reader’s Settings → Writing, turn on Owlet Reader on every website and pick a dictation model (64 or 136 MB, downloaded once).
+2. Click in any text box. Press the microphone under it, or Alt+Shift+D.
+3. Speak. Say “comma”, “full stop”, “question mark” or “new paragraph” for punctuation.
+4. Press the microphone again to stop. Press Read back to hear what you wrote.
+
+### Set up dictation once
+
+Open Owlet Reader’s Settings and go to Writing. Turn on Use Owlet Reader on every website (dictation needs it to work in text boxes), then choose Best at understanding (a 136 MB download) or Quicker and smaller (64 MB, better on older computers). Press Allow microphone: Chrome asks once.
+
+### Dictate anywhere
+
+Click into a text box on any website: an email, a school portal, a form, a comment box. A small strip appears underneath with a microphone. Press it (or Alt+Shift+D), wait for “Listening. Speak now.”, and talk. Your words appear in the box when you pause.
+
+#### Spoken punctuation
+
+Say these and Owlet Reader types the mark instead of the word:
+
+- “comma” , and “full stop” or “period” .
+
+- “question mark” ? and “exclamation mark” !
+
+- “new line” and “new paragraph”
+
+### Where does my voice go?
+
+Nowhere. Dictation uses Whisper, an open speech-recognition model, running inside Chrome. The recording is turned into text on your computer and then thrown away. It’s never saved or sent, to us or to anyone else. That makes it suitable for private notes, health forms and work email.
+
+### Check your writing by listening
+
+After dictating, press Read back (or Alt+Shift+B) and Owlet Reader reads the text box aloud with highlighting. Dictation sometimes hears a word wrong, and this is the quickest way to catch it. [More on proofreading by ear](https://owletreader.com/guides/proofread-by-listening/).
+
+Dictation is English only for now. It’s switched off in exam mode, along with the other writing help.
+
+### Questions
+
+**Does Chrome have built-in dictation?** Chrome on computers doesn’t have dictation for every text box. Windows (Win+H), Mac (press Fn twice) and ChromeOS have system dictation, and some of those use online services.
+
+**Does it work offline?** Yes. After the one-time download, dictation runs entirely on your computer.
+
+**Which languages can I dictate in?** English for now. Reading aloud works in 41 languages.
+
+**Does it work in Google Docs?** Google Docs has its own Voice typing under Tools. Owlet Reader’s dictation is for ordinary text boxes on websites.
+
+---
+
+## How to look up words with a double-click
+
+URL: https://owletreader.com/guides/look-up-words-double-click/
+
+Stopping to search for a word breaks your flow. With Owlet Reader you double-click the word and a small card shows what it means, how to say it and, where it helps, a picture.
+
+The short version:
+1. Double-click a word on any web page, PDF or Doc in the Owlet Reader reader.
+2. Read the short definition. Press the speaker to hear it said.
+3. Press Add to word list to keep it.
+4. Review your words any time in My notes and words.
+
+### What you get
+
+- A plain definition from WordNet, a large English dictionary, with the most common meaning first and an example sentence.
+
+- How to say it. Press the speaker and hear the word in your chosen voice.
+
+- A picture for everyday words where one helps, like animals, food and objects.
+
+- Your own word list. Words you add follow you between computers through Chrome sync.
+
+### Turn it on everywhere
+
+Looking up words works on pages where Owlet Reader’s tools are on. To have it on every site, go to Settings → Writing and turn on Use Owlet Reader on every website (Chrome asks once). Otherwise it turns on for a page after you’ve used Owlet Reader there. You can turn the tools off for any site from the popup.
+
+### Build vocabulary as you read
+
+Words you look up are the words you’re ready to learn. Adding them to your list as you go gives you a personal vocabulary list for revision, made of words from things you actually read. Your list lives in My notes and words and can be exported.
+
+### Private, and offline
+
+The dictionary is part of the extension, so looking up a word doesn’t send it to a search engine, and works without internet.
+
+The dictionary is English. It’s switched off in exam mode.
+
+### Questions
+
+**Does Chrome have a built-in dictionary?** On some systems you can right-click a word and search for it, which opens a search page. Owlet Reader shows the meaning on the page without leaving it.
+
+**Can I export my word list?** Yes. My notes and words lets you copy or download your highlights and words.
+
+**Why didn’t a word show a picture?** Pictures only appear when a simple one fits, like “dog” or “apple”. Abstract words just get a definition.
+
+---
+
+## How to highlight and collect study notes while listening
+
+URL: https://owletreader.com/guides/highlight-study-notes/
+
+Listening gets you through the reading. Highlighting makes it stick. Owlet Reader lets you mark main ideas, facts, words and questions in colour, then gathers them into one page of notes.
+
+The short version:
+1. Select a sentence on a page, PDF or Doc.
+2. In the small toolbar, pick a colour: yellow, green, blue or pink.
+3. Keep going. Highlights come back when you revisit the page.
+4. Open My notes and words to review, listen to or export them.
+
+### Four colours, four jobs
+
+- Yellow, main ideas: the point of the paragraph.
+
+- Green, facts and evidence: dates, numbers, examples, quotes.
+
+- Blue, words to learn: vocabulary and terms you need to know.
+
+- Pink, questions: anything you don’t get yet, to ask about or look up.
+
+Using colours for jobs, rather than just “important”, makes your notes much more useful later. When you review, all your questions, or all your facts, sit together.
+
+### Your notes, in one place
+
+Every highlight is collected in My notes and words, grouped by page, with a link back to where it came from. From there you can:
+
+- Press the speaker on any note to hear it read aloud.
+
+- See them grouped by colour, so all your questions are together.
+
+- Copy everything, or download it as a Markdown file for Notion, Obsidian, Google Docs or Word.
+
+My notes groups highlights by page and colour.
+
+### Listen, then highlight
+
+A good rhythm: listen to a section at a comfortable speed, pause (Alt+Shift+P), highlight the main idea and any facts, then carry on. Hearing and seeing the words together, then choosing what matters, is active reading, and it’s far more memorable than listening alone.
+
+### Simplify or summarise hard parts
+
+The same toolbar has Simplify, which rewrites a dense paragraph in shorter sentences with a glossary of hard words, and Summarize, which picks out the key points. Both use AI that runs inside Chrome, so the text isn’t sent anywhere.
+
+### Questions
+
+**Are my highlights stored online?** No. Highlights are stored in Chrome on your computer. Owlet Reader has no server and no account.
+
+**Do highlights work in PDFs?** Yes, in PDFs opened in the Owlet Reader reader, as well as on web pages.
+
+**Can I use them in exams?** Highlighting keeps working in exam mode. Simplify, Summarize and the dictionary are turned off.
+
+---
+
+## How to listen to web pages in German, Spanish, French, Italian or Portuguese
+
+URL: https://owletreader.com/guides/listen-in-other-languages/
+
+Reading in another language is easier when you can hear it too. Owlet Reader notices the language of the page and reads it with a natural voice for that language, all on your computer.
+
+The short version:
+1. Open Owlet Reader’s Settings → Languages.
+2. Spanish, French, Italian and Portuguese voices are ready after a tiny download. For German and others, download the world voices.
+3. Open a page in that language and press Read this page aloud.
+4. Owlet Reader detects the language and switches voice for you.
+
+### Which languages, which voices
+
+- Language: Voices: Download
+
+- Spanish: Dora, Alex: About 0.5 MB each
+
+- French: Siwis: About 0.5 MB
+
+- Italian: Sara, Nicola: About 0.5 MB each
+
+- Portuguese: Dora, Alex: About 0.5 MB each
+
+- German: 10 world voices (5 female, 5 male): World voices pack, about 400 MB
+
+- 25 more: World voices, from Arabic to Vietnamese: Same pack
+
+- 10 more: Light voices: Welsh, Basque, Persian, Kazakh, Nepali, Norwegian, Albanian, Telugu, Urdu, Uzbek: About 60 MB each
+
+Spanish, French, Italian and Portuguese use the same voice engine as English, so they only need a tiny extra file. German and the rest come from the world voices pack, which you download once in Settings → Languages. You can hear every voice before downloading it, here on [the homepage](https://owletreader.com/#voices) or in Settings.
+
+### Automatic switching
+
+When you press play, Chrome’s built-in language detector checks the text. English pages use your main voice. Other languages use the voice you picked for that language. If you don’t have a voice for it yet, Owlet Reader uses your computer’s voice for that language and offers the download. You can turn automatic switching off in Settings → Languages.
+
+### Numbers and dates said properly
+
+“1.250,50 €”, “z. B.” or “p. ej.” should be read as words, not symbols. Owlet Reader turns numbers, dates, times, money and common abbreviations into words for German, Spanish and French before reading, so they sound right and the highlight stays in step.
+
+### Tips for language learners
+
+- Listen at 0.75× while following the highlighted words, then again at 1×.
+
+- Click a sentence you didn’t catch to hear it again.
+
+- Save articles as MP3s to listen to on the go. [More on learning by listening](https://owletreader.com/guides/learn-a-language-by-listening/).
+
+### Questions
+
+**Can it translate pages?** No, Owlet Reader reads pages in their own language. Use Chrome’s Translate first if you want to hear a translation; Owlet Reader then reads the translated page.
+
+**Is the German voice natural?** Yes. We tested German voices by having each one read a paragraph and checking how many words a speech recogniser understood. The world voices did best, so they’re the default for German.
+
+**Do other languages work offline?** Yes, once their voices are downloaded.
+
+---
+
+## How to set up a read-aloud tool for exams
+
+URL: https://owletreader.com/guides/exam-mode-read-aloud/
+
+Many students are allowed a reader in exams, but not a spell checker or a dictionary. Owlet Reader’s exam mode gives you exactly that: listening and highlighting, and nothing else.
+
+The short version:
+1. Click the owl and turn on Exam mode, or go to Settings → Exams.
+2. Optional: set a 4 to 8 digit PIN so it can’t be turned off without it.
+3. Check the toolbar button shows EXAM.
+4. After the exam, turn exam mode off (with the PIN if one was set).
+
+### What exam mode allows
+
+#### Stays on
+
+- Reading aloud, at any speed and in any voice
+
+- Word highlighting and the floating player
+
+- Reading aids: fonts, spacing, tints, line focus
+
+- Study highlighters
+
+- Read back of what you’ve typed
+
+#### Turned off
+
+- Dictionary and picture lookups
+
+- Word suggestions and spelling help
+
+- Grammar fixes
+
+- Dictation
+
+- Simplify and Summarize
+
+This matches the usual “reader” arrangement in exams: the tool can read the paper and your answers to you, but can’t help you write them. Exam mode applies on every page, including the practice page, and Owlet Reader won’t show its rating request while it’s on.
+
+### Lock it with a PIN
+
+In Settings → Exams, set a PIN of 4 to 8 digits. Once exam mode is on, it can only be turned off with the PIN, and the PIN can’t be changed while exam mode is on. The PIN is stored as a one-way hash in Chrome, not as plain text.
+
+### For teachers and exam officers
+
+- Check before the exam. The Owlet Reader button in Chrome’s toolbar shows EXAM while exam mode is on, so you can see it at a glance.
+
+- No accounts to manage. Exam mode is set on each computer, in Chrome. There’s nothing to log in to.
+
+- Practise with it. Students do best when they’ve used the same tool, in the same mode, in mock exams.
+
+- Check your rules. Exam boards set their own access arrangements. Exam mode is designed to match a reader-only arrangement, but it’s up to your centre to decide what’s allowed.
+
+[More for teachers setting up a class](https://owletreader.com/guides/read-aloud-for-teachers/).
+
+### Questions
+
+**Can students still read PDFs in exam mode?** Yes. PDFs, Google Docs and web pages are all read aloud as usual.
+
+**What if a student forgets the PIN?** The PIN is only stored as a hash, so it can’t be recovered. Removing and reinstalling Owlet Reader resets it, which a teacher can check for.
+
+**Does exam mode work offline?** Yes. With voices downloaded, reading aloud in exam mode needs no internet.
+
+---
+
+## Free text to speech for dyslexia in Chrome
+
+URL: https://owletreader.com/guides/text-to-speech-for-dyslexia/
+
+For many dyslexic readers, hearing the words while seeing them highlighted turns a slog into something manageable. Owlet Reader was built with that in mind, for web pages, PDFs, Google Docs and writing.
+
+What helps, in short:
+1. Hear and see each word together: the spoken word is highlighted, and the sentence around it shaded.
+2. Change how text looks: OpenDyslexic, Lexend or Atkinson Hyperlegible fonts, wider spacing, a tinted background and line focus.
+3. Write with less worry: spelling that understands words spelled by sound, word suggestions, dictation and read back.
+4. Free to start: every feature for 90 days, then pay what you want, from $1.
+
+### Why listening and following along helps
+
+Dyslexia mostly affects decoding, turning letters into words, not understanding. When decoding takes most of your effort, there’s little left for the meaning. Text to speech does the decoding for you, so your attention can go to the ideas.
+
+Following the highlighted word while you listen keeps your eyes and ears together, so you don’t lose your place, and you keep seeing how words are spelled. Many dyslexic students and adults use exactly this to get through reading for school and work.
+
+### Reading aids you can try right now
+
+Everyone’s different, so Owlet Reader lets you change how pages look until they feel right. The Aa button on the player has:
+
+- Fonts: OpenDyslexic, Lexend and Atkinson Hyperlegible. Some people love OpenDyslexic’s heavy letters; others read better with Lexend’s wide, simple shapes. Try them all.
+
+- Spacing: more space between letters, words and lines, which reduces crowding.
+
+- Background tints: cream, blue, green or rose instead of bright white.
+
+- Line focus: dims everything except the line you’re on.
+
+You can try these without installing anything on [our homepage](https://owletreader.com/#reading-aids). In Owlet Reader they work in the reader and, if you like, on every web page.
+
+### Help with writing, too
+
+- Spelling that understands you. Ordinary spell checkers struggle with words spelled by sound. Owlet Reader’s spelling help is built for them: “becos” becomes because, “wensday” becomes Wednesday.
+
+- Word suggestions as you type, which you can hear before you pick one.
+
+- Gentle grammar fixes for the mix-ups that trip everyone up: their/there/they’re, its/it’s, your/you’re, then/than, with a one-line reason.
+
+- Dictation: talk instead of typing, with spoken punctuation. [How dictation works](https://owletreader.com/guides/dictate-in-chrome-privately/).
+
+- Read back: hear what you wrote, with highlighting, to catch missing or wrong words.
+
+Writing help is off until you turn it on, and never runs in password boxes.
+
+### Built for the things you actually read
+
+- [Web pages](https://owletreader.com/guides/read-web-page-aloud-chrome/), with menus and ads skipped
+
+- [PDFs](https://owletreader.com/guides/listen-to-pdf-chrome/), including two-column papers and scanned pages
+
+- [Google Docs](https://owletreader.com/guides/read-google-docs-aloud/), highlighted on the Doc itself
+
+- [Text in pictures](https://owletreader.com/guides/read-scanned-pdf-image-aloud/), like photos of worksheets
+
+### Private by design
+
+Everything runs in Chrome on your computer: the voices, the text recognition, dictation and writing help. There’s no account and nothing you read or write is sent anywhere. That’s important for students, whose schoolwork and spelling are nobody else’s business.
+
+Owlet Reader is a reading and writing tool, not a diagnosis or treatment. If you think you or your child might be dyslexic, a teacher, SENCO or educational psychologist can arrange an assessment. Organisations such as the International Dyslexia Association and the British Dyslexia Association have good guides.
+
+### Questions
+
+**What is the best font for dyslexia?** There isn’t one best font for everyone. Studies on special dyslexia fonts are mixed; spacing and size often matter as much as the font. That’s why Owlet Reader lets you try OpenDyslexic, Lexend and Atkinson Hyperlegible and pick what works for you.
+
+**Is Owlet Reader free for dyslexic students?** Every feature is free for 90 days with no card. After that you pay what you want, starting at $1, so it stays affordable.
+
+**Does it work on school Chromebooks?** Yes, if your school lets you add Chrome extensions. Schools can also install it for students from the Google Admin console.
+
+**Can it help with spelling in Google Docs?** Owlet Reader reads Google Docs aloud, which is great for proofreading. Its word suggestions and spelling help work in ordinary text boxes on websites.
+
+---
+
+## Reading tools for students with ADHD
+
+URL: https://owletreader.com/guides/reading-tools-for-adhd/
+
+Long reading is hard when your attention keeps sliding off the page. These tools won’t fix that on their own, but many students with ADHD find that listening and reading at the same time keeps them on track.
+
+Five things to try:
+1. Listen and read at once, so two senses are busy instead of one.
+2. Turn on line focus to dim everything but the line being read.
+3. Speed it up a little: a brisk pace can be easier to stay with than a slow one.
+4. Highlight as you go to keep your hands and brain active.
+5. Break it up: save long reading for later and listen in short sessions.
+
+### Why listening while reading helps many people focus
+
+When you read silently, it’s easy to reach the bottom of a page and realise you took nothing in. A voice keeps moving, and the highlighted word gives your eyes something specific to follow. Your mind can still wander, but you notice sooner, and clicking a word takes you straight back to where you drifted off.
+
+### Tools that help
+
+#### Highlighting that moves
+
+Owlet Reader lights up each word as it’s spoken and shades the sentence around it. It’s a moving target for your eyes, which many people find easier to stick with than a static page.
+
+#### Line focus
+
+Open the Aa menu on the player and turn on line focus. Everything except the line being read is dimmed, so the rest of the page can’t pull your eyes away.
+
+#### A speed that keeps you engaged
+
+Slow speech can be easier to drift away from. Try 1.25× to 1.5×, and work up from there. [How to build up your listening speed](https://owletreader.com/guides/speed-listening/).
+
+#### Less clutter
+
+Smart reading skips the menus, ads and “you might also like” boxes, so you hear the article and nothing else. The reader view goes further and shows only the text.
+
+#### Active reading
+
+Highlighting main ideas, facts and questions in colour while you listen gives you something to do, and leaves you with notes at the end. [How study highlights work](https://owletreader.com/guides/highlight-study-notes/).
+
+#### Simplify and summarise
+
+Before a long, dense text, select it and press Summarize for the key points. Knowing where a text is going makes it much easier to stay with.
+
+### Study habits that pair well
+
+- Short sessions. Listen for 15 to 25 minutes, then take a break. Saved items remember where you stopped.
+
+- Move while you listen. Save reading as an MP3 and listen on a walk. [How to make MP3s](https://owletreader.com/guides/article-pdf-to-mp3/).
+
+- One tab. Close other tabs before you press play.
+
+Owlet Reader is a study tool, not a treatment for ADHD. If attention is getting in the way of school or work, it’s worth talking to a doctor, school counsellor or learning support team.
+
+### Questions
+
+**Is text to speech good for ADHD?** Many people with ADHD find listening while reading helps them stay with a text, especially with word highlighting. It’s a matter of trying it and seeing whether it works for you.
+
+**Does it work for audiobooks?** Owlet Reader reads text you can see in Chrome: web pages, PDFs, Google Docs and saved articles. It isn’t an audiobook store.
+
+**Can I use it in exams?** Yes. Exam mode keeps reading aloud and highlighting, and turns off the dictionary, writing help and AI tools.
+
+---
+
+## Proofreading by listening to your own writing
+
+URL: https://owletreader.com/guides/proofread-by-listening/
+
+You know what you meant to write, so your eyes see that and skip the mistakes. A voice reads what’s actually there. Listening to your own writing is one of the simplest ways to catch errors before anyone else does.
+
+How to proofread by ear:
+1. Finish your draft first. Proofreading works best as a separate step.
+2. In a text box, press Read back (or Alt+Shift+B). In a Google Doc, press Listen with Owlet Reader.
+3. Listen at normal speed with your eyes on the highlighted words.
+4. Pause (Alt+Shift+P) whenever something sounds wrong, and fix it.
+
+### Why your ears catch what your eyes miss
+
+When you reread your own writing, your brain fills in what it expects to see. Missing words, doubled words (“the the”), and wrong-but-real words (“form” for “from”) slip straight past. A voice can’t fill anything in. It says exactly what’s written, and the odd bits jump out.
+
+### What to listen for
+
+- Missing and repeated words. The voice stumbles where a word is missing and repeats where you typed one twice.
+
+- Sentences that run on. If you run out of breath following one, split it.
+
+- Mixed-up words like their/there, its/it’s and affect/effect. They sound the same, so watch the highlighted word as it’s read.
+
+- Rhythm and tone. Does the email sound as friendly as you meant? Does the essay flow from one paragraph to the next?
+
+- Names and numbers. Listening makes a wrong date or a misspelled name much easier to spot.
+
+### Where you can do it
+
+- Any text box on a website: emails, forms, comments, school portals. Press Read back on the strip under the box. Select part of the text first to hear only that part.
+
+- Google Docs: essays and reports. [How to read Docs aloud](https://owletreader.com/guides/read-google-docs-aloud/).
+
+- While you write: turn on “Read each sentence aloud as soon as I finish it” in Settings → Writing to hear each sentence as you complete it.
+
+### Grammar help that explains itself
+
+Turn on grammar help in Settings → Writing and Owlet Reader points out common mix-ups (their/there/they’re, your/you’re, then/than, should of, a/an and more) with a one-line reason, so you learn the rule instead of just clicking “fix”. It all runs on your computer, so your writing isn’t sent to a grammar service.
+
+### Questions
+
+**Is reading aloud really better than rereading?** For catching small errors, most writers find it is. Even professional editors read important pieces aloud. A computer voice is even stricter than your own, because it won’t skip or correct as it goes.
+
+**Does Read back work in exam mode?** Yes. Read back is listening, so it stays on in exam mode. Grammar and spelling help are turned off.
+
+**Is my writing sent anywhere?** No. Reading back and grammar help run on your computer.
+
+---
+
+## Learning a language by listening
+
+URL: https://owletreader.com/guides/learn-a-language-by-listening/
+
+Textbook dialogues only get you so far. Reading real articles while you hear them read aloud, word by word, builds your ear and your vocabulary at the same time.
+
+A simple routine:
+1. Pick a short article in your target language on something you care about.
+2. Listen at 0.75× while following the highlighted words.
+3. Double-click a word to look it up (English words) or add it to your notes, and replay sentences you missed.
+4. Listen again at 1×, then save it as an MP3 for the bus.
+
+### Why reading and listening together works
+
+When you only read, you guess at pronunciation, and often guess wrong. When you only listen, fast speech blurs into a stream. Doing both at once connects the written word to its sound, sentence after sentence. It also lets you use material that would be too hard as listening alone, because the text is there to catch you.
+
+### Set up voices for your language
+
+Owlet Reader has natural voices for Spanish, French, Italian and Portuguese (each a tiny download), German and 25 more languages in the world voices pack, and 10 more as light voices. It detects the page’s language and switches voice for you. [How to set up other languages](https://owletreader.com/guides/listen-in-other-languages/).
+
+### Make the most of it
+
+- Slow down, then speed up. 0.75× for the first pass, 1× for the second. Speed goes down to 0.5× for tricky passages.
+
+- Replay freely. Click any word to hear the sentence again from there, or press Alt+Shift+←.
+
+- Shadow. Pause after each sentence and say it yourself, copying the rhythm.
+
+- Collect phrases. Highlight useful phrases in blue (“words to learn”); they gather in My notes for review.
+
+- Take it with you. Save articles as MP3s and listen again on the go. Hearing a text you already understand is great for your ear.
+
+### Numbers and abbreviations, said properly
+
+Numbers, dates, prices and abbreviations are where many voices fall apart. For German, Spanish and French, Owlet Reader turns them into words first, so “1.250,50 €” or “z. B.” sounds like a person would say it.
+
+The double-click dictionary is English only, so for other languages pair Owlet Reader with your favourite dictionary or Chrome’s Translate.
+
+### Questions
+
+**Which languages can I practise?** Natural voices cover 41 languages, including Spanish, French, German, Italian, Portuguese, Dutch, Polish, Japanese, Korean, Arabic and Hindi.
+
+**Are the voices native speakers?** They’re AI voices trained on native speech. Some sound more natural than others, so listen to the samples and pick the one you like.
+
+**Can I use it with Duolingo or textbooks?** Yes, alongside them. Owlet Reader is for reading real web pages, PDFs and Docs in the language you’re learning.
+
+---
+
+## Private text to speech: why on-device matters
+
+URL: https://owletreader.com/guides/private-text-to-speech/
+
+To make a natural voice, most read-aloud tools send what you’re reading to their servers. For a news article that may not matter. For your email, medical letters, coursework or work documents, it might.
+
+What to check in any read-aloud tool:
+1. Where is the speech made? On your computer, or on a server?
+2. Does it need an account? Accounts usually mean your library is stored online.
+3. What does the Chrome Web Store listing say it collects? Look for “website content”.
+4. Does it work offline? If the natural voices work offline, your text isn’t being sent for them.
+
+### How cloud text to speech works
+
+Natural-sounding voices are AI models. Most services run them in data centres. The extension takes the text from your page, sends it to the service, and plays back the audio it returns. Depending on the service, your text may also be kept in your account library, synced to other devices, or processed by other companies that provide the voices.
+
+None of that is necessarily sinister, and good companies are careful with data. But it means that what you read passes through someone else’s computers, under their privacy policy.
+
+### What on-device means
+
+Owlet Reader downloads the voice models to your computer once and makes all the speech inside Chrome. The same goes for text recognition in images, dictation, the dictionary, word suggestions and spelling help. In practice:
+
+- No text leaves your computer. Pages, PDFs, Docs and what you type are processed there.
+
+- Your voice stays with you. Dictation recordings are turned into text and thrown away.
+
+- No account and no Owlet Reader server. Settings and your word list travel between your computers through Chrome sync, like your bookmarks.
+
+- Downloads, not uploads. The only things Owlet Reader fetches are voice and dictation models, from Hugging Face, an open model library.
+
+### Who should care
+
+- Students and schools. Student work and reading difficulties are sensitive information. On-device tools keep them off third-party servers.
+
+- Anyone reading private documents: medical letters, legal papers, bank statements, HR files.
+
+- Work. Many employers don’t allow pasting confidential documents into online services. A tool that never sends them anywhere avoids the question.
+
+- Writers. Unpublished drafts stay unpublished.
+
+### The trade-offs
+
+On-device voices need a one-time download (92 to 326 MB for English) and a reasonably modern computer. Cloud services can offer hundreds of voices and celebrity voices that wouldn’t fit on a laptop. If privacy matters to you, it’s a good trade. Read the full details in our [privacy policy](https://owletreader.com/privacy.html).
+
+### Questions
+
+**How can I tell if an extension sends my text to a server?** Check its Chrome Web Store listing under “Privacy practices” for “Website content”, read its privacy policy, and see whether its natural voices work offline.
+
+**Does Owlet Reader use analytics?** No. No analytics, no ads, no tracking and no Owlet Reader server.
+
+**Does Chrome sync mean Google sees my settings?** Chrome sync stores your settings and word list with your Google account, like your bookmarks. What you read isn’t synced.
+
+---
+
+## A guide for teachers: setting up read-aloud for a class
+
+URL: https://owletreader.com/guides/read-aloud-for-teachers/
+
+A read-aloud tool helps far more students than the ones with a formal plan. Here’s how to set Owlet Reader up for a class, with no accounts to create and no student data leaving the device.
+
+Rollout checklist:
+1. Install it: students add it from the Chrome Web Store, or your admin installs it for the class.
+2. First lesson: run the welcome page and the 2-minute practice page together.
+3. Show three things: Read this page aloud, select and Listen, and the Aa reading aids.
+4. For tests, turn on exam mode with a PIN.
+
+### 1. Install it
+
+Students add it themselves. If your school allows Chrome extensions, students open [Owlet Reader in the Chrome Web Store](https://owlet.s.gy/chrome) and click Add to Chrome.
+
+Your admin installs it. On managed Chromebooks, a Google Workspace admin can force-install Owlet Reader for an organisational unit from the Google Admin console (Devices → Chrome → Apps & extensions), using its Chrome Web Store ID cjdmdeaiigjfbfmffophhjemjiiafckj.
+
+### 2. First lesson: 15 minutes
+
+- Welcome page (5 minutes). It opens after installing. Students hear voice samples, pick one, and Owlet Reader downloads it and tests how fast the Chromebook speaks. On older Chromebooks, choose the Compact voice (92 MB). Downloading on school Wi-Fi all at once can be slow, so consider staggering it or doing it at home.
+
+- Practice page (2 minutes). Six hands-on steps that tick off as students try them.
+
+- Try it on real work (5 minutes). Open this week’s reading and press play.
+
+### 3. Three things every student should know
+
+- Read this page aloud from the owl button, or Alt+Shift+R.
+
+- Select and listen: highlight a paragraph and press Listen.
+
+- Aa on the player: fonts, spacing, tints and line focus.
+
+Then, when they’re ready: [double-click dictionary](https://owletreader.com/guides/look-up-words-double-click/), [study highlighters](https://owletreader.com/guides/highlight-study-notes/), [dictation](https://owletreader.com/guides/dictate-in-chrome-privately/) and [read back](https://owletreader.com/guides/proofread-by-listening/).
+
+### 4. Tests and exams
+
+Exam mode keeps reading aloud and highlighting, and turns off the dictionary, word suggestions, spelling help, dictation and AI tools. Set a 4 to 8 digit PIN so students can’t turn it off, and look for EXAM on the toolbar button. [Exam mode in detail](https://owletreader.com/guides/exam-mode-read-aloud/).
+
+### 5. Privacy, for your data protection lead
+
+- No accounts. Nothing to provision, no student names or emails collected.
+
+- Voices, text recognition, dictation and writing help run on the device. Student work isn’t sent to Owlet Reader or any speech service.
+
+- No analytics, ads or tracking. Settings and word lists sync through the student’s own Chrome profile.
+
+- The only downloads are the voice and dictation models, from Hugging Face. If your network filters sites, allow huggingface.co and its download hosts.
+
+Our [privacy policy](https://owletreader.com/privacy.html) has the details.
+
+### Cost
+
+Every feature is free for 90 days. After that, Owlet Reader is pay what you want, from $1. If you’re planning a school-wide rollout, [email us](mailto:support@owletreader.com).
+
+### Questions
+
+**Do students need an account?** No. There are no Owlet Reader accounts at all.
+
+**Will it work on our Chromebooks?** It runs on ChromeOS like any Chrome extension. On setup it measures how fast the Chromebook makes speech and picks suitable settings. Older or low-memory models should use the Compact voice.
+
+**Can I see what students read?** No. Owlet Reader has no dashboard and no server, so nothing about student reading is collected, by us or by you.
+
+---
+
+## Owlet Reader vs Speechify
+
+URL: https://owletreader.com/compare/owlet-reader-vs-speechify/
+
+Speechify is the best-known text-to-speech app, with hundreds of voices on every device. Owlet Reader is a Chrome extension that runs entirely on your computer. Here’s how they compare, and who each one is for.
+
+The short answer:
+1. Choose Speechify if you want hundreds of voices, phone and desktop apps that sync, and AI extras like quizzes and podcasts, and you’re happy paying $139 a year.
+2. Choose Owlet Reader if you mostly read in Chrome, want your text to stay on your computer, and want natural voices at full speed without a subscription.
+
+### Side by side
+
+- : Owlet Reader: Speechify
+
+- Price: Free for 90 days, then pay what you want, from $1: Free plan; Premium $139 a year or $29 a month
+
+- Free natural voices: All 43 voices at every speed during the trial: Free plan: 10 standard voices, up to 1.5×
+
+- Voices and languages: 43 voices, 41 languages: 400+ voices, 60+ languages (Premium)
+
+- Top speed: 4×: 4.5× (Premium)
+
+- Where speech is made: On your computer, in Chrome: Speechify’s service; documents and text sync to its servers
+
+- Works offline: Yes, after a one-time voice download: Pricing page doesn’t detail offline use
+
+- Account: None: Sign-in to sync library across devices
+
+- Where it runs: Chrome on Windows, Mac, Linux, ChromeOS: Web, desktop, mobile apps and Chrome
+
+- PDFs and Google Docs: Yes, two-column PDFs in order; highlights on the Doc: Yes
+
+- Text in images: Yes, on your computer: Screenshot to audio
+
+- Dictation: Yes, on your computer (English): Voice typing; unlimited on Premium
+
+- Study and writing: Dyslexia fonts, tints, line focus, colour highlighters and notes, picture dictionary, word prediction, phonetic spelling, MP3 export, exam mode: AI quizzes, AI podcasts, AI summaries, voice companion (Premium)
+
+### Price
+
+Speechify’s free plan reads any text with 10 standard voices at up to 1.5× speed, and lets you upload up to 5 files. Premium unlocks the natural AI voices, speeds up to 4.5× and the AI tools, for $139 billed yearly or $29 billed monthly.
+
+Owlet Reader gives you everything, including every natural voice at up to 4×, free for 90 days with no card. After that, you decide what it’s worth to you, from $1. Nothing is locked behind a higher tier.
+
+### Privacy
+
+This is the biggest difference. Speechify is a cloud service: your documents and text are synced to its servers so your library follows you across devices, and its Chrome Web Store listing says it handles website content and personally identifiable information.
+
+Owlet Reader makes speech inside Chrome on your computer. Pages, PDFs, Docs and what you type aren’t sent anywhere, there’s no account, and natural voices keep working offline. [Why on-device matters](https://owletreader.com/guides/private-text-to-speech/).
+
+### Voices
+
+Speechify wins on choice: hundreds of voices in more than 60 languages, including well-known voices. Owlet Reader has 43 natural voices in 41 languages, which run on your own computer. You can [hear every Owlet Reader voice](https://owletreader.com/#voices) before installing.
+
+### Features for students
+
+Speechify’s Premium extras are AI-led: quizzes, podcasts made from your documents and summaries. Owlet Reader focuses on reading and writing support of the kind dyslexic students often use: reading aids, colour study highlighters that collect into notes, a picture dictionary, spelling help for words spelled by sound, and an exam mode that a teacher can lock with a PIN.
+
+#### Speechify is better if…
+
+- you want the widest choice of voices
+- you listen on your phone as much as your computer
+- you want AI quizzes and podcasts
+
+#### Owlet Reader is better if…
+
+- you want your reading to stay private
+- you want natural voices and full speed without a subscription
+- you need dyslexia aids, study highlighters or exam mode
+
+### Sources
+
+- [Speechify pricing](https://speechify.com/pricing/)
+- [Speechify privacy policy](https://speechify.com/privacy/)
+- [Speechify, Chrome Web Store listing](https://chromewebstore.google.com/detail/speechify-text-to-speech/ljflmlehinmoeknoonhibbjpldiijjmm)
+
+Checked against each company’s own pages and Chrome Web Store listings in December 2026. Prices are in US dollars for individuals. Products and prices change, so check their sites before you buy. Speechify is a trademark of its owner; Owlet Reader isn’t connected with it. We make Owlet Reader, so we’ve tried hard to be fair. If something here is wrong or out of date, [tell us](mailto:support@owletreader.com) and we’ll fix it.
+
+### Questions
+
+**Is there a free alternative to Speechify?** Owlet Reader gives you natural voices at every speed, free for 90 days, then pay what you want from $1. Chrome’s Reading mode and the open-source Read Aloud extension are free too, with fewer features.
+
+**Is Speechify free?** Speechify has a free plan with 10 standard voices at up to 1.5× speed. Natural AI voices and faster speeds need Premium.
+
+**Does Owlet Reader have a phone app?** No. Owlet Reader runs in Chrome on computers and Chromebooks. You can save anything as an MP3 to listen on your phone.
+
+---
+
+## Owlet Reader vs NaturalReader
+
+URL: https://owletreader.com/compare/owlet-reader-vs-naturalreader/
+
+NaturalReader has been around for years and offers hundreds of cloud voices, including new AI voices from big AI companies. Owlet Reader is a newer Chrome extension that does everything on your computer.
+
+The short answer:
+1. Choose NaturalReader if you want the most voices, voice cloning and emotion control, and apps beyond Chrome.
+2. Choose Owlet Reader if you want natural voices without a daily time limit, MP3s without a character cap, and nothing sent to the cloud.
+
+### Side by side
+
+- : Owlet Reader: NaturalReader
+
+- Price: Free for 90 days, then pay what you want, from $1: Free; Plus $119 a year ($20.90 monthly); Pro $159 a year ($25.90 monthly)
+
+- Free natural voices: All voices, no time limit, during the trial: Free voices unlimited; AI voices 5 minutes a day
+
+- Voices and languages: 43 voices, 41 languages: Hundreds of AI voices, 90+ languages
+
+- Where speech is made: On your computer: Cloud voices from Azure (Plus) and Gemini and OpenAI (Pro)
+
+- MP3 export: Yes, no character limit, made on your computer: Plus: 1 million characters a month
+
+- OCR: Yes, on your computer: OCR scanner on Plus
+
+- Works offline: Yes, after setup: Not stated for AI voices
+
+- Apps: Chrome extension: Web app, Chrome extension and more
+
+- Extras: Dyslexia aids, study highlighters, picture dictionary, dictation, word prediction, exam mode: Voice cloning, annotations, ReadAI features, tone and emotion control (Pro)
+
+### Free plans compared
+
+NaturalReader’s free plan lets you listen without limit using its free voices, but the natural AI voices are limited to 5 minutes a day. Owlet Reader’s 90-day trial includes every natural voice with no daily limit, plus MP3 export, OCR and dictation.
+
+### Paid plans
+
+NaturalReader Plus is $119 a year (or $20.90 monthly) and adds AI voices at up to 500,000 characters a day, MP3 downloads up to 1 million characters a month and the OCR scanner. Pro is $159 a year (or $25.90 monthly) and adds HD voices built on Gemini and ChatGPT models, with tone and emotion control. After its trial, Owlet Reader is pay what you want, from $1, with no character limits, because the work happens on your computer.
+
+### Privacy
+
+NaturalReader says documents are only used to generate audio, are never used to train AI models and aren’t sold. That’s good practice. Its AI voices are still cloud voices from Azure, Gemini and OpenAI, so your text is processed on servers. Owlet Reader’s voices run in Chrome, so your text isn’t sent anywhere at all.
+
+### Voice quality
+
+NaturalReader’s Pro voices, built on large cloud AI models, can be very expressive. Owlet Reader’s voices are smaller models that fit on a laptop. They sound natural and clear, though they won’t act out emotions. [Listen to Owlet Reader’s voices](https://owletreader.com/#voices) and judge for yourself.
+
+#### NaturalReader is better if…
+
+- you want the most expressive cloud voices
+- you want voice cloning
+- you need 90+ languages
+
+#### Owlet Reader is better if…
+
+- you want natural voices without a daily limit
+- you make lots of MP3s
+- you want everything to stay on your computer
+
+### Sources
+
+- [NaturalReader plans](https://www.naturalreaders.com/webapp.html)
+
+Checked against each company’s own pages and Chrome Web Store listings in December 2026. Prices are in US dollars for individuals. Products and prices change, so check their sites before you buy. NaturalReader is a trademark of its owner; Owlet Reader isn’t connected with it. We make Owlet Reader, so we’ve tried hard to be fair. If something here is wrong or out of date, [tell us](mailto:support@owletreader.com) and we’ll fix it.
+
+### Questions
+
+**Is NaturalReader free?** NaturalReader has a free plan with unlimited free voices and 5 minutes a day of AI voices.
+
+**Which is better for MP3s?** NaturalReader Plus allows 1 million characters of MP3 a month. Owlet Reader has no character limit, because the MP3 is made on your computer.
+
+**Does Owlet Reader do voice cloning?** No. Owlet Reader focuses on reading and writing support with private, on-device voices.
+
+---
+
+## Owlet Reader vs Read&Write
+
+URL: https://owletreader.com/compare/owlet-reader-vs-read-and-write/
+
+Read&Write by Texthelp (now Everway) is a familiar name in schools, with a long list of literacy tools. Owlet Reader covers many of the same everyday tools, runs on the device, and costs far less.
+
+The short answer:
+1. Choose Read&amp;Write if your school already licenses it, or you need its full toolkit, like translation, a vocabulary builder, voice notes and the research folder.
+2. Choose Owlet Reader if you’re an individual or a school that wants the core read-aloud and writing tools, privately, for a fraction of the price.
+
+### Side by side
+
+- : Owlet Reader: Read&Write
+
+- Price for one person: Free for 90 days, then pay what you want, from $1: $184 a year
+
+- Teachers: Same as everyone: Free premium for K-12 teachers
+
+- Schools: No licences or accounts to manage: Per-seat K-12 pricing; higher education on request
+
+- Trial: 90 days, every feature: 30 days
+
+- Text to speech: Natural on-device voices, word highlighting: Text-to-speech, read the web, PDF reader
+
+- Study tools: Four-colour highlighters into notes, picture dictionary, word list: Collect highlights, dictionary and picture dictionary, vocabulary list
+
+- Writing tools: Word prediction, phonetic spelling, grammar mix-ups, dictation, read back: Prediction, spell check, Check It, Talk&Type, speak as I type
+
+- Reading aids: Dyslexia fonts, spacing, tints, line focus: Screen masking
+
+- Text in images: Yes: Screenshot reader
+
+- Simplify: Simplify and summarise, with AI in Chrome: Simplify, Rewordify, AI tools
+
+- Exams: Exam mode with optional PIN: Not covered on the pricing page
+
+- Data, per store listing: Collects nothing: Personally identifiable information, user activity, website content
+
+### Features
+
+Read&Write has a long feature list, including translation, voice notes, an audio maker, a research folder, a verb checker and practice reading aloud. If you use those, it’s hard to beat. Owlet Reader covers the tools most students reach for every day: reading aloud with highlighting, PDFs and Google Docs, a picture dictionary, colour highlighters that become notes, word prediction, spelling help for words spelled by sound, dictation, simplify and summarise, and reading aids.
+
+### Price
+
+An individual Read&Write licence is $184 a year, and K-12 teachers can get premium free. Owlet Reader is free for 90 days with every feature, then pay what you want from $1. For a family paying for one student, that’s a big difference.
+
+### Privacy
+
+Read&Write’s Chrome Web Store listing says it collects personally identifiable information, user activity and website content. Owlet Reader collects none of these. Its voices, text recognition, dictation and writing help run on the device, and there are no accounts. For schools, that means no student data to put in a data-processing agreement.
+
+### Exams
+
+Owlet Reader’s exam mode keeps reading aloud and highlighting on and turns everything else off, and a teacher can lock it with a PIN. [How exam mode works](https://owletreader.com/guides/exam-mode-read-aloud/).
+
+#### Read&Write is better if…
+
+- your school already provides it
+- you need translation, voice notes or the research folder
+- you’re a K-12 teacher (it’s free for you)
+
+#### Owlet Reader is better if…
+
+- you’re paying for it yourself
+- you want student data to stay on the device
+- you want natural voices and exam mode built in
+
+### Sources
+
+- [Read&Write pricing (Everway)](https://www.everway.com/products/read-and-write-education/pricing/)
+- [Read&Write for Google Chrome, Chrome Web Store listing](https://chromewebstore.google.com/detail/readwrite-for-google-chro/inoeonmfapjbbkmdafoankkfajkcphgd)
+
+Checked against each company’s own pages and Chrome Web Store listings in December 2026. Prices are in US dollars for individuals. Products and prices change, so check their sites before you buy. Read&Write is a trademark of its owner; Owlet Reader isn’t connected with it. We make Owlet Reader, so we’ve tried hard to be fair. If something here is wrong or out of date, [tell us](mailto:support@owletreader.com) and we’ll fix it.
+
+### Questions
+
+**Is Read&Write free?** Read&Write has a 30-day free trial, and premium is free for K-12 teachers. An individual licence is $184 a year.
+
+**Can students use both?** Yes, but having two toolbars on the same page can be confusing. Try Owlet Reader during its 90-day trial and see which your student prefers.
+
+**Does Owlet Reader work on school Chromebooks?** Yes. Admins can install it for a class from the Google Admin console. There are no accounts to set up.
+
+---
+
+## Owlet Reader vs Microsoft Immersive Reader and Edge Read Aloud
+
+URL: https://owletreader.com/compare/owlet-reader-vs-edge-read-aloud/
+
+If you use Microsoft Edge, you already have a good free read-aloud tool built in. Owlet Reader is for Chrome. Here’s what each does well, so you can decide whether you need an extension at all.
+
+The short answer:
+1. Already happy in Edge? Read Aloud and Immersive Reader are free and cover the basics well. You may not need anything else.
+2. Using Chrome, or want natural voices that work fully offline, study highlighters, dictation and exam mode? That’s what Owlet Reader is for.
+
+### Side by side
+
+- : Owlet Reader: Edge Read Aloud and Immersive Reader
+
+- Browser: Chrome (Windows, Mac, Linux, ChromeOS): Microsoft Edge, desktop and mobile
+
+- Price: Free for 90 days, then pay what you want, from $1: Free, built into Edge
+
+- Natural voices offline: Yes, all downloaded voices: Works offline with only a few voice options
+
+- Reads on the page: Yes, highlights words on the page itself: Read Aloud on the page; Immersive Reader in its own view
+
+- PDFs: Yes, two-column papers in order, scanned pages with OCR: Read Aloud in Edge’s PDF reader
+
+- Google Docs: Yes, highlighted on the Doc: Not mentioned on Microsoft’s pages
+
+- Reading aids: Dyslexia fonts, spacing, tints, line focus: Text size and spacing, column width, page themes, line focus
+
+- Dictionary: Definitions, pictures, pronunciation, word list: Picture dictionary
+
+- Translate: No: Yes
+
+- Study and writing: Colour highlighters into notes, dictation, word prediction, phonetic spelling, MP3 export, exam mode: Not part of Immersive Reader
+
+### What Edge does well
+
+Edge’s Read Aloud offers a range of natural-sounding voices and accents, and works on desktop and in the Edge mobile app. Immersive Reader gives you a clean view with text size and spacing, page themes, line focus of one, three or five lines, a picture dictionary and translation. It’s free and needs no setup. If you use Edge, try it first.
+
+### Where Owlet Reader is different
+
+- It’s for Chrome, including Chromebooks, where most schools are.
+
+- Natural voices work fully offline. Microsoft says Read Aloud works offline with only a few voices; Owlet Reader’s natural voices all run on your computer once downloaded, which also means your text isn’t sent to a speech service.
+
+- Google Docs and tricky PDFs. Owlet Reader highlights on Google Docs and reads two-column papers in order.
+
+- Study and writing tools: colour highlighters that collect into notes, dictation, word prediction, spelling help for words spelled by sound, MP3 export and a PIN-locked exam mode.
+
+### Sources
+
+- [Microsoft Edge Read aloud](https://www.microsoft.com/edge/features/read-aloud)
+- [Use Immersive Reader in Microsoft Edge (Microsoft Support)](https://support.microsoft.com/en-au/education/use-immersive-reader-in-microsoft-edge-1)
+- [Microsoft Edge Read aloud: now with PDF support (Microsoft Tech Community)](https://techcommunity.microsoft.com/t5/articles/microsoft-edge-read-aloud-now-with-pdf-support/m-p/1951068)
+
+Checked against each company’s own pages and Chrome Web Store listings in December 2026. Prices are in US dollars for individuals. Products and prices change, so check their sites before you buy. Microsoft Edge and Immersive Reader are trademarks of their owners; Owlet Reader isn’t connected with them. We make Owlet Reader, so we’ve tried hard to be fair. If something here is wrong or out of date, [tell us](mailto:support@owletreader.com) and we’ll fix it.
+
+### Questions
+
+**Can I use Immersive Reader in Chrome?** Immersive Reader is built into Edge and Microsoft apps like Word and OneNote. In Chrome, you need an extension such as Owlet Reader, or Chrome’s own Reading mode.
+
+**Does Owlet Reader work in Edge?** Owlet Reader is made and tested for Chrome. Edge can install extensions from the Chrome Web Store, but we don’t support Edge yet.
+
+**Which has better voices?** Both have natural voices. Edge’s best voices are online; Owlet Reader’s run on your computer. Listen to Owlet Reader’s on our homepage and compare.
+
+---
+
+## Owlet Reader vs Chrome’s built-in Reading mode
+
+URL: https://owletreader.com/compare/owlet-reader-vs-chrome-reading-mode/
+
+Chrome now has a Reading mode with a read-aloud button. It’s free and built in, and for simple articles it’s good. Here’s when it’s all you need, and when an extension like Owlet Reader is worth adding.
+
+The short answer:
+1. Reading news articles now and then? Chrome’s Reading mode may be all you need.
+2. Reading PDFs, Google Docs, scanned pages or study material every day, or want writing help and exam mode? Add Owlet Reader.
+
+### Side by side
+
+- : Owlet Reader: Chrome Reading mode
+
+- Price: Free for 90 days, then pay what you want, from $1: Free, built in
+
+- Where it reads: On the page itself, or in a reader view: A separate Reading mode view, full screen or side panel
+
+- Voices: 43 natural voices, 41 languages, chosen per language: Google natural voices downloaded for your language; system voice as a fallback
+
+- Highlighting: Word and sentence: Adaptive, word or sentence
+
+- Reading aids: Dyslexia fonts, spacing, tints, line focus: Typeface, line height, letter spacing, colour themes, line focus
+
+- Pages it works on: Any page, plus selections: Not every website; not forms, forums or image galleries
+
+- PDFs: Yes, columns in order, scans with OCR: Not mentioned in Google’s help
+
+- Google Docs: Yes, highlighted on the Doc: Not mentioned in Google’s help
+
+- Text in images: Yes: No
+
+- Study and writing: Highlighters and notes, dictionary, dictation, word prediction, spelling help, read back, MP3, exam mode: No
+
+### What Reading mode does well
+
+Open it from the Reading mode icon in the address bar, or by right-clicking the page. It shows the article in a clean view, and you can change the typeface, line height, letter spacing and colours, and turn on line focus. Read aloud has play, pause, sentence skipping and speed, and highlights words or sentences as it goes. Chrome downloads Google’s natural voices for your language automatically. For a quick listen to an article, that’s a lot for free.
+
+### Where it stops
+
+Google says Reading mode doesn’t work on every website, and not well on things like forms, forums and image galleries. It reads in its own view, not on the page. Its help page doesn’t mention PDFs or Google Docs, and it has no tools for text in pictures, studying or writing.
+
+### What Owlet Reader adds
+
+- Reads where you are. On the page itself, with the highlight on the real text, or in a reader view if you prefer.
+
+- PDFs, Google Docs and scans. [Two-column PDFs in order](https://owletreader.com/guides/listen-to-pdf-chrome/), [highlighting on Google Docs](https://owletreader.com/guides/read-google-docs-aloud/), and [text in pictures](https://owletreader.com/guides/read-scanned-pdf-image-aloud/).
+
+- Study tools: colour highlighters that collect into notes, a picture dictionary and a word list.
+
+- Writing help: dictation, word prediction, spelling help for words spelled by sound, and read back.
+
+- Save for later and MP3s, to listen offline or on your phone.
+
+- Exam mode with a PIN.
+
+### Sources
+
+- [Use Reading mode in Chrome (Google Chrome Help)](https://support.google.com/chrome/answer/14218344)
+
+Checked against each company’s own pages and Chrome Web Store listings in December 2026. Prices are in US dollars for individuals. Products and prices change, so check their sites before you buy. Chrome is a trademark of its owner; Owlet Reader isn’t connected with it. We make Owlet Reader, so we’ve tried hard to be fair. If something here is wrong or out of date, [tell us](mailto:support@owletreader.com) and we’ll fix it.
+
+### Questions
+
+**How do I make Chrome read a page aloud without an extension?** Open Reading mode (the icon in the address bar, or right-click the page and choose Open in reading mode), then press play.
+
+**Can I use both?** Yes. They don’t get in each other’s way. Many people use Reading mode for quick articles and Owlet Reader for PDFs, Docs and studying.
+
+**Is Owlet Reader made by Google?** No. Owlet Reader is an independent Chrome extension.
+
+---
+
+## The best free text to speech Chrome extensions in 2027
+
+URL: https://owletreader.com/compare/best-free-text-to-speech-chrome-extensions/
+
+“Free” means very different things in read-aloud tools: some are free forever with basic voices, some limit natural voices to a few minutes a day, and some are free trials. Here’s what you actually get from each.
+
+Quick picks:
+1. Best for privacy and studying: Owlet Reader (free for 90 days, then pay what you want).
+2. Best built-in option: Chrome’s Reading mode.
+3. Best free-forever extension: Read Aloud by LSD Software (open source).
+4. Most voices, if you’ll pay later: Speechify or NaturalReader.
+
+Full disclosure: we make Owlet Reader. We’ve listed it first because this is our site, but we’ve described every tool from its own pages, with sources, and said what each does better.
+
+### At a glance
+
+- Tool: What’s free: Natural voices free?: Where speech is made
+
+- Owlet Reader: Everything for 90 days; then pay what you want, from $1: Yes, all 43: On your computer
+
+- Chrome Reading mode: Built in: Yes, Google voices for your language: Voices downloaded by Chrome
+
+- Read Aloud (LSD Software): Free, open source: Browser voices; cloud voices need your own API keys: Your browser, or the cloud provider you connect
+
+- Speechify: Free plan: No: 10 standard voices, up to 1.5×: Cloud; documents sync to Speechify’s servers
+
+- NaturalReader: Free plan: AI voices 5 minutes a day: Cloud (Azure, Gemini, OpenAI)
+
+- Read&Write: 30-day trial; free for K-12 teachers: During the trial: Store listing says it collects website content
+
+### 1. Owlet Reader
+
+Best for: students, dyslexic readers and anyone who wants reading to stay private.
+
+Natural voices that run on your computer, with word-by-word highlighting on web pages, PDFs (two-column papers in order) and Google Docs. Adds text in pictures, MP3 export, reading aids, study highlighters, a picture dictionary, dictation, writing help and exam mode. Every feature is free for 90 days with no account; after that you pay what you want, from $1.
+
+Downsides: a one-time voice download (92 to 326 MB for English), fewer voices than cloud services, and Chrome only.
+
+### 2. Chrome Reading mode
+
+Best for: quick listening to articles with nothing to install.
+
+Built into Chrome. Shows a clean view of the article with read aloud, word or sentence highlighting, speed control, fonts, spacing, colours and line focus, using Google natural voices it downloads for your language.
+
+Downsides: doesn’t work on every site, reads in its own view rather than on the page, and Google’s help doesn’t mention PDFs or Google Docs. [Full comparison](https://owletreader.com/compare/owlet-reader-vs-chrome-reading-mode/).
+
+### 3. Read Aloud by LSD Software
+
+Best for: a free, open-source reader that’s been around for years.
+
+Reads web pages, PDFs and Google Docs with your browser’s voices, and can use cloud voices from Google, Amazon, IBM, Microsoft and OpenAI if you bring your own API keys. It lists about 6 million users, and its code is on GitHub.
+
+Downsides: the free voices are your browser’s, which vary by computer; the best voices need cloud accounts, which send text to those providers. Its store listing declares personally identifiable information, authentication information and website content.
+
+### 4. Speechify
+
+Best for: people who’ll pay for hundreds of voices on every device.
+
+The free plan reads any text with 10 standard voices at up to 1.5× and includes voice typing. Premium ($139 a year) adds 400+ AI voices, up to 4.5× speed and AI tools.
+
+Downsides: the free plan has no natural voices, and documents sync to Speechify’s servers. [Full comparison](https://owletreader.com/compare/owlet-reader-vs-speechify/).
+
+### 5. NaturalReader
+
+Best for: trying expressive AI voices.
+
+The free plan has unlimited free voices and 5 minutes a day of AI voices. Plus ($119 a year) and Pro ($159 a year) add more AI voice time, MP3s and OCR.
+
+Downsides: natural voices are time-limited on the free plan, and all AI voices are cloud voices. [Full comparison](https://owletreader.com/compare/owlet-reader-vs-naturalreader/).
+
+### 6. Read&Write for Google Chrome
+
+Best for: students whose school provides it, and K-12 teachers (free).
+
+A broad literacy toolbar with text to speech, dictionaries, prediction, highlights and more. Free for 30 days, then $184 a year for one person.
+
+Downsides: expensive for individuals, and its store listing declares it collects personally identifiable information, user activity and website content. [Full comparison](https://owletreader.com/compare/owlet-reader-vs-read-and-write/).
+
+### How to choose
+
+- Just want articles read now and then? Start with Chrome’s Reading mode.
+
+- Read PDFs, Docs and study material every day? Try Owlet Reader for 90 days.
+
+- Need every voice under the sun, on your phone too? Speechify or NaturalReader, on a paid plan.
+
+- Care where your text goes? Pick a tool whose natural voices run on your computer.
+
+### Sources
+
+- [Use Reading mode in Chrome (Google Chrome Help)](https://support.google.com/chrome/answer/14218344)
+- [Read Aloud: A Text to Speech Voice Reader, Chrome Web Store listing](https://chromewebstore.google.com/detail/hdhinadidafjejdhmfkjgnolgimiaplp)
+- [Read Aloud source code (GitHub)](https://github.com/ken107/read-aloud)
+- [Speechify pricing](https://speechify.com/pricing/)
+- [Speechify privacy policy](https://speechify.com/privacy/)
+- [NaturalReader plans](https://www.naturalreaders.com/webapp.html)
+- [Read&Write for Google Chrome, Chrome Web Store listing](https://chromewebstore.google.com/detail/readwrite-for-google-chro/inoeonmfapjbbkmdafoankkfajkcphgd)
+- [Read&Write pricing (Everway)](https://www.everway.com/products/read-and-write-education/pricing/)
+
+Checked against each company’s own pages and Chrome Web Store listings in December 2026. Prices are in US dollars for individuals. Products and prices change, so check their sites before you buy. Chrome, Read Aloud, Speechify, NaturalReader and Read&Write are trademarks of their owners; Owlet Reader isn’t connected with them. We make Owlet Reader, so we’ve tried hard to be fair. If something here is wrong or out of date, [tell us](mailto:support@owletreader.com) and we’ll fix it.
+
+### Questions
+
+**What is the best free text to speech for Chrome?** For articles, Chrome’s built-in Reading mode is free and good. For PDFs, Google Docs, studying and privacy, Owlet Reader is free for 90 days and then pay what you want. For a free-forever extension, Read Aloud by LSD Software is open source.
+
+**Which free text to speech sounds most natural?** Tools with AI voices sound most natural. Owlet Reader includes its natural voices in the free trial, Chrome Reading mode uses Google’s natural voices, and Speechify and NaturalReader keep theirs mostly for paid plans.
+
+**Is there text to speech that doesn’t send my text online?** Yes. Owlet Reader makes all its speech on your computer. Your computer’s built-in voices also work offline.
