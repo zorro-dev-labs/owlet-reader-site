@@ -1,0 +1,276 @@
+// Builds the guide and comparison pages from the content files next to this script.
+//
+//   node tools/guides/build.mjs
+//
+// Writes guides/<slug>/index.html, compare/<slug>/index.html, guides/index.html,
+// sitemap.xml and robots.txt. The output is plain HTML and is committed, so the
+// site itself still has no build step: this script only saves typing the same
+// header, footer and structured data 25 times.
+
+import { mkdirSync, writeFileSync, existsSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import howto from './howto.mjs';
+import audience from './audience.mjs';
+import compare from './compare.mjs';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
+const SITE = 'https://owletreader.com';
+const STORE = 'https://owlet.s.gy/chrome';
+const TODAY = '2026-12-16';
+
+const pages = [
+  ...howto.map((p) => ({ ...p, kind: 'howto', dir: 'guides' })),
+  ...audience.map((p) => ({ ...p, kind: 'audience', dir: 'guides' })),
+  ...compare.map((p) => ({ ...p, kind: 'compare', dir: 'compare' })),
+];
+const bySlug = new Map(pages.map((p) => [p.slug, p]));
+const urlOf = (p) => `/${p.dir}/${p.slug}/`;
+
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const strip = (html) => String(html).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+const words = (p) => strip([p.lead, p.body, ...(p.faq ?? []).flat()].join(' ')).split(' ').length;
+const longDate = (iso) => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+
+const KIND = {
+  howto: { label: 'How-to guide', crumb: 'Guides' },
+  audience: { label: 'Guide', crumb: 'Guides' },
+  compare: { label: 'Comparison', crumb: 'Compare' },
+};
+
+// Same icon sprite as the homepage, only the icons these pages use.
+const ICONS = `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>`;
+
+function head({ title, description, path, ogType = 'article', jsonld = [] }) {
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${esc(title)}</title>
+  <meta name="description" content="${esc(description)}">
+  <link rel="canonical" href="${SITE}${path}">
+  <meta name="theme-color" content="#FBF6EF">
+  <link rel="icon" href="/assets/owl.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/icon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/icon-128.png">
+  <meta property="og:title" content="${esc(title)}">
+  <meta property="og:description" content="${esc(description)}">
+  <meta property="og:type" content="${ogType}">
+  <meta property="og:url" content="${SITE}${path}">
+  <meta property="og:image" content="${SITE}/assets/icon-128.png">
+  <link rel="preload" href="/assets/fonts/lexend-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/style.css">
+${jsonld.map((j) => `  <script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+${ICONS}
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Owlet Reader home"><img src="/assets/owl.svg" alt="" width="36" height="36">Owlet Reader</a>
+    <nav class="nav" aria-label="Main">
+      <a href="/#features">Features</a>
+      <a href="/guides/">Guides</a>
+      <a href="/guides/#compare">Compare</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/support.html">Support</a>
+    </nav>
+    <a class="btn small store-link" href="${STORE}" target="_blank" rel="noopener"><svg><use href="#i-plus"/></svg><span class="store-label">Add to Chrome</span></a>
+  </div>
+</header>
+`;
+}
+
+const FOOT = `
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/owl.svg" alt="" width="28" height="28" style="width:28px;height:28px">Owlet Reader</a>
+    <nav aria-label="Footer">
+      <a href="/">Home</a>
+      <a href="/guides/">Guides</a>
+      <a href="/privacy.html">Privacy policy</a>
+      <a href="/support.html">Support</a>
+      <a href="/credits.html">Credits</a>
+    </nav>
+    <span>© 2026 Owlet Reader</span>
+  </div>
+</footer>
+<script src="/assets/guides.js" defer></script>
+</body>
+</html>
+`;
+
+function media(m) {
+  if (!m) return '';
+  const [w, h] = m.size;
+  const inner = m.video
+    ? `<video src="/assets/guides/${m.video}.mp4" poster="/assets/guides/${m.video}.webp" width="${w}" height="${h}" autoplay muted loop playsinline preload="metadata" aria-label="${esc(m.alt)}"></video>`
+    : `<img src="/assets/guides/${m.img}.webp" width="${w}" height="${h}" alt="${esc(m.alt)}" loading="eager" decoding="async">`;
+  return `<figure class="g-media">${inner}${m.caption ? `<figcaption>${m.caption}</figcaption>` : ''}</figure>`;
+}
+
+function cta(p) {
+  const c = p.cta ?? {};
+  return `<aside class="g-cta" aria-label="Get Owlet Reader">
+  <img src="/assets/owl.svg" alt="" width="56" height="56">
+  <div>
+    <h2>${c.title ?? 'Try it on your next page'}</h2>
+    <p>${c.text ?? 'Owlet Reader is free for 90 days, with every feature and no account. After that, pay what you want, from $1.'}</p>
+  </div>
+  <a class="btn store-link" href="${STORE}" target="_blank" rel="noopener"><svg><use href="#i-plus"/></svg><span class="store-label">Add to Chrome, free</span></a>
+</aside>`;
+}
+
+function related(p) {
+  const list = (p.related ?? []).map((s) => {
+    const r = bySlug.get(s);
+    if (!r) throw new Error(`${p.slug}: unknown related page ${s}`);
+    return `<a class="g-card" href="${urlOf(r)}"><span class="g-kind">${KIND[r.kind].label}</span><b>${esc(r.h1)}</b><span class="g-go">Read <svg><use href="#i-arrow"/></svg></span></a>`;
+  });
+  return list.length ? `<section class="g-related" aria-labelledby="rel-title"><h2 id="rel-title">Keep reading</h2><div class="g-cards">${list.join('')}</div></section>` : '';
+}
+
+function faq(p) {
+  if (!p.faq?.length) return '';
+  return `<section class="g-faq" aria-labelledby="faq-title"><h2 id="faq-title">Questions people ask</h2><div class="faq">${p.faq
+    .map(([q, a]) => `<details><summary>${q}</summary><div class="ans"><p>${a}</p></div></details>`)
+    .join('')}</div></section>`;
+}
+
+function quick(p) {
+  if (!p.steps?.length) return '';
+  return `<div class="g-quick"><h2 id="quick">${p.stepsTitle ?? 'The short version'}</h2><ol>${p.steps.map((s) => `<li>${s}</li>`).join('')}</ol></div>`;
+}
+
+function page(p) {
+  const path = urlOf(p);
+  const updated = p.updated ?? TODAY;
+  const crumbs = [
+    { name: 'Home', url: `${SITE}/` },
+    { name: KIND[p.kind].crumb, url: p.kind === 'compare' ? `${SITE}/guides/#compare` : `${SITE}/guides/` },
+    { name: p.h1, url: `${SITE}${path}` },
+  ];
+  const jsonld = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Article',
+      headline: p.h1,
+      description: p.description,
+      datePublished: p.published ?? TODAY,
+      dateModified: updated,
+      mainEntityOfPage: `${SITE}${path}`,
+      image: p.media ? `${SITE}/assets/guides/${p.media.video ?? p.media.img}.webp` : `${SITE}/assets/icon-128.png`,
+      author: { '@type': 'Organization', name: 'Owlet Reader', url: `${SITE}/` },
+      publisher: { '@type': 'Organization', name: 'Owlet Reader', logo: { '@type': 'ImageObject', url: `${SITE}/assets/icon-128.png` } },
+    },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.url })) },
+  ];
+  if (p.faq?.length) {
+    jsonld.push({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: p.faq.map(([q, a]) => ({ '@type': 'Question', name: strip(q), acceptedAnswer: { '@type': 'Answer', text: strip(a) } })),
+    });
+  }
+  const mins = Math.max(2, Math.round(words(p) / 230));
+  return `${head({ title: p.title, description: p.description, path, jsonld })}
+<main id="main" class="g-page">
+  <article class="g-doc">
+    <nav class="g-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="${p.kind === 'compare' ? '/guides/#compare' : '/guides/'}">${KIND[p.kind].crumb}</a></nav>
+    <span class="eyebrow">${p.eyebrow ?? KIND[p.kind].label}</span>
+    <h1>${p.h1}</h1>
+    <p class="lead">${p.lead}</p>
+    <p class="g-meta">Updated <time datetime="${updated}">${longDate(updated)}</time> · ${mins} min read</p>
+    ${media(p.media)}
+    ${quick(p)}
+    <div class="g-body">
+${p.body.trim()}
+    </div>
+    ${cta(p)}
+    ${faq(p)}
+    ${related(p)}
+  </article>
+</main>
+${FOOT}`;
+}
+
+function hub() {
+  const group = (kind, id, title, text) => `
+  <section class="g-group" id="${id}" aria-labelledby="${id}-title">
+    <h2 id="${id}-title">${title}</h2>
+    <p class="muted">${text}</p>
+    <div class="g-cards">${pages
+      .filter((p) => p.kind === kind)
+      .map((p) => `<a class="g-card" href="${urlOf(p)}"><b>${esc(p.h1)}</b><span>${esc(p.description)}</span><span class="g-go">Read <svg><use href="#i-arrow"/></svg></span></a>`)
+      .join('')}</div>
+  </section>`;
+  const title = 'Guides: read aloud, listen to PDFs and more · Owlet Reader';
+  const description = 'Step-by-step guides to reading web pages, PDFs and Google Docs aloud in Chrome, help for dyslexia and ADHD, and honest comparisons with Speechify, NaturalReader and others.';
+  const jsonld = [{
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Owlet Reader guides',
+    description,
+    url: `${SITE}/guides/`,
+    hasPart: pages.map((p) => ({ '@type': 'Article', headline: p.h1, url: `${SITE}${urlOf(p)}` })),
+  }];
+  return `${head({ title, description, path: '/guides/', ogType: 'website', jsonld })}
+<main id="main" class="g-page">
+  <div class="wrap g-hub">
+    <span class="eyebrow">Guides</span>
+    <h1>Listen to anything in Chrome</h1>
+    <p class="lead">Short, practical guides for reading web pages, PDFs and Google Docs aloud, for studying and writing with your ears, and for choosing the right read-aloud tool.</p>
+    ${group('howto', 'how-to', 'How-to guides', 'One task each, step by step.')}
+    ${group('audience', 'help-for', 'Help for your situation', 'For dyslexia, ADHD, language learners, teachers and anyone who cares about privacy.')}
+    ${group('compare', 'compare', 'Comparisons', 'How Owlet Reader stacks up, with sources. Checked against each company’s own pages in December 2026.')}
+  </div>
+</main>
+${FOOT}`;
+}
+
+function write(rel, html) {
+  const file = join(ROOT, rel);
+  mkdirSync(dirname(file), { recursive: true });
+  writeFileSync(file, html);
+}
+
+// Sanity checks: unique slugs, assets exist, descriptions a sensible length.
+const seen = new Set();
+for (const p of pages) {
+  if (seen.has(p.slug)) throw new Error(`duplicate slug ${p.slug}`);
+  seen.add(p.slug);
+  for (const k of ['slug', 'title', 'h1', 'description', 'lead', 'body']) if (!p[k]) throw new Error(`${p.slug}: missing ${k}`);
+  if (p.title.length > 70) console.warn(`title over 70 chars (${p.title.length}): ${p.slug}`);
+  if (p.description.length > 165 || p.description.length < 110) console.warn(`description ${p.description.length} chars: ${p.slug}`);
+  const m = p.media;
+  if (m) for (const f of m.video ? [`${m.video}.mp4`, `${m.video}.webp`] : [`${m.img}.webp`]) {
+    if (!existsSync(join(ROOT, 'assets/guides', f))) throw new Error(`${p.slug}: missing assets/guides/${f}`);
+  }
+}
+
+for (const p of pages) write(`${p.dir}/${p.slug}/index.html`, page(p));
+write('guides/index.html', hub());
+
+const urls = [
+  { loc: '/', pri: '1.0' },
+  { loc: '/guides/', pri: '0.8' },
+  ...pages.map((p) => ({ loc: urlOf(p), pri: p.kind === 'compare' ? '0.7' : '0.8', mod: p.updated ?? TODAY })),
+  { loc: '/support.html', pri: '0.4' },
+  { loc: '/privacy.html', pri: '0.3' },
+  { loc: '/credits.html', pri: '0.2' },
+];
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map((u) => `  <url><loc>${SITE}${u.loc}</loc><lastmod>${u.mod ?? TODAY}</lastmod><priority>${u.pri}</priority></url>`).join('\n')}
+</urlset>
+`);
+write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+
+const total = pages.reduce((n, p) => n + words(p), 0);
+console.log(`Built ${pages.length} pages (${total} words) + guides index, sitemap.xml, robots.txt`);

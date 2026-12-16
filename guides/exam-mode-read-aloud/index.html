@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Set Up a Read-Aloud Tool for Exams (Exam Mode)</title>
+  <meta name="description" content="Exam mode keeps reading aloud and highlighting on, and turns off the dictionary, spelling help, dictation and AI tools. A PIN stops it being switched off mid-test.">
+  <link rel="canonical" href="https://owletreader.com/guides/exam-mode-read-aloud/">
+  <meta name="theme-color" content="#FBF6EF">
+  <link rel="icon" href="/assets/owl.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/icon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/icon-128.png">
+  <meta property="og:title" content="How to Set Up a Read-Aloud Tool for Exams (Exam Mode)">
+  <meta property="og:description" content="Exam mode keeps reading aloud and highlighting on, and turns off the dictionary, spelling help, dictation and AI tools. A PIN stops it being switched off mid-test.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://owletreader.com/guides/exam-mode-read-aloud/">
+  <meta property="og:image" content="https://owletreader.com/assets/icon-128.png">
+  <link rel="preload" href="/assets/fonts/lexend-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to set up a read-aloud tool for exams","description":"Exam mode keeps reading aloud and highlighting on, and turns off the dictionary, spelling help, dictation and AI tools. A PIN stops it being switched off mid-test.","datePublished":"2026-12-16","dateModified":"2026-12-16","mainEntityOfPage":"https://owletreader.com/guides/exam-mode-read-aloud/","image":"https://owletreader.com/assets/guides/exam-settings.webp","author":{"@type":"Organization","name":"Owlet Reader","url":"https://owletreader.com/"},"publisher":{"@type":"Organization","name":"Owlet Reader","logo":{"@type":"ImageObject","url":"https://owletreader.com/assets/icon-128.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://owletreader.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://owletreader.com/guides/"},{"@type":"ListItem","position":3,"name":"How to set up a read-aloud tool for exams","item":"https://owletreader.com/guides/exam-mode-read-aloud/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can students still read PDFs in exam mode?","acceptedAnswer":{"@type":"Answer","text":"Yes. PDFs, Google Docs and web pages are all read aloud as usual."}},{"@type":"Question","name":"What if a student forgets the PIN?","acceptedAnswer":{"@type":"Answer","text":"The PIN is only stored as a hash, so it can’t be recovered. Removing and reinstalling Owlet Reader resets it, which a teacher can check for."}},{"@type":"Question","name":"Does exam mode work offline?","acceptedAnswer":{"@type":"Answer","text":"Yes. With voices downloaded, reading aloud in exam mode needs no internet."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Owlet Reader home"><img src="/assets/owl.svg" alt="" width="36" height="36">Owlet Reader</a>
+    <nav class="nav" aria-label="Main">
+      <a href="/#features">Features</a>
+      <a href="/guides/">Guides</a>
+      <a href="/guides/#compare">Compare</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/support.html">Support</a>
+    </nav>
+    <a class="btn small store-link" href="https://owlet.s.gy/chrome" target="_blank" rel="noopener"><svg><use href="#i-plus"/></svg><span class="store-label">Add to Chrome</span></a>
+  </div>
+</header>
+
+<main id="main" class="g-page">
+  <article class="g-doc">
+    <nav class="g-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/guides/">Guides</a></nav>
+    <span class="eyebrow">How-to guide</span>
+    <h1>How to set up a read-aloud tool for exams</h1>
+    <p class="lead">Many students are allowed a reader in exams, but not a spell checker or a dictionary. Owlet Reader’s exam mode gives you exactly that: listening and highlighting, and nothing else.</p>
+    <p class="g-meta">Updated <time datetime="2026-12-16">December 16, 2026</time> · 2 min read</p>
+    <figure class="g-media"><img src="/assets/guides/exam-settings.webp" width="960" height="873" alt="Owlet Reader’s Exams settings with the exam mode switch and an optional PIN to turn exam mode off" loading="eager" decoding="async"></figure>
+    <div class="g-quick"><h2 id="quick">The short version</h2><ol><li>Click the owl and turn on <strong>Exam mode</strong>, or go to Settings → Exams.</li><li>Optional: set a 4 to 8 digit PIN so it can’t be turned off without it.</li><li>Check the toolbar button shows <strong>EXAM</strong>.</li><li>After the exam, turn exam mode off (with the PIN if one was set).</li></ol></div>
+    <div class="g-body">
+<h2>What exam mode allows</h2>
+<div class="verdict">
+<div><h3>Stays on</h3><ul>
+<li>Reading aloud, at any speed and in any voice</li>
+<li>Word highlighting and the floating player</li>
+<li>Reading aids: fonts, spacing, tints, line focus</li>
+<li>Study highlighters</li>
+<li>Read back of what you’ve typed</li>
+</ul></div>
+<div><h3>Turned off</h3><ul>
+<li>Dictionary and picture lookups</li>
+<li>Word suggestions and spelling help</li>
+<li>Grammar fixes</li>
+<li>Dictation</li>
+<li>Simplify and Summarize</li>
+</ul></div>
+</div>
+<p>This matches the usual “reader” arrangement in exams: the tool can read the paper and your answers to you, but can’t help you write them. Exam mode applies on every page, including the practice page, and Owlet Reader won’t show its rating request while it’s on.</p>
+
+<h2>Lock it with a PIN</h2>
+<p>In Settings → Exams, set a PIN of 4 to 8 digits. Once exam mode is on, it can only be turned off with the PIN, and the PIN can’t be changed while exam mode is on. The PIN is stored as a one-way hash in Chrome, not as plain text.</p>
+
+<h2>For teachers and exam officers</h2>
+<ul>
+  <li><strong>Check before the exam.</strong> The Owlet Reader button in Chrome’s toolbar shows <strong>EXAM</strong> while exam mode is on, so you can see it at a glance.</li>
+  <li><strong>No accounts to manage.</strong> Exam mode is set on each computer, in Chrome. There’s nothing to log in to.</li>
+  <li><strong>Practise with it.</strong> Students do best when they’ve used the same tool, in the same mode, in mock exams.</li>
+  <li><strong>Check your rules.</strong> Exam boards set their own access arrangements. Exam mode is designed to match a reader-only arrangement, but it’s up to your centre to decide what’s allowed.</li>
+</ul>
+<p><a href="/guides/read-aloud-for-teachers/">More for teachers setting up a class</a>.</p>
+    </div>
+    <aside class="g-cta" aria-label="Get Owlet Reader">
+  <img src="/assets/owl.svg" alt="" width="56" height="56">
+  <div>
+    <h2>Try it on your next page</h2>
+    <p>Owlet Reader is free for 90 days, with every feature and no account. After that, pay what you want, from $1.</p>
+  </div>
+  <a class="btn store-link" href="https://owlet.s.gy/chrome" target="_blank" rel="noopener"><svg><use href="#i-plus"/></svg><span class="store-label">Add to Chrome, free</span></a>
+</aside>
+    <section class="g-faq" aria-labelledby="faq-title"><h2 id="faq-title">Questions people ask</h2><div class="faq"><details><summary>Can students still read PDFs in exam mode?</summary><div class="ans"><p>Yes. PDFs, Google Docs and web pages are all read aloud as usual.</p></div></details><details><summary>What if a student forgets the PIN?</summary><div class="ans"><p>The PIN is only stored as a hash, so it can’t be recovered. Removing and reinstalling Owlet Reader resets it, which a teacher can check for.</p></div></details><details><summary>Does exam mode work offline?</summary><div class="ans"><p>Yes. With voices downloaded, reading aloud in exam mode needs no internet.</p></div></details></div></section>
+    <section class="g-related" aria-labelledby="rel-title"><h2 id="rel-title">Keep reading</h2><div class="g-cards"><a class="g-card" href="/guides/read-aloud-for-teachers/"><span class="g-kind">Guide</span><b>A guide for teachers: setting up read-aloud for a class</b><span class="g-go">Read <svg><use href="#i-arrow"/></svg></span></a><a class="g-card" href="/guides/text-to-speech-for-dyslexia/"><span class="g-kind">Guide</span><b>Free text to speech for dyslexia in Chrome</b><span class="g-go">Read <svg><use href="#i-arrow"/></svg></span></a><a class="g-card" href="/guides/read-web-page-aloud-chrome/"><span class="g-kind">How-to guide</span><b>How to read any web page aloud in Chrome</b><span class="g-go">Read <svg><use href="#i-arrow"/></svg></span></a><a class="g-card" href="/compare/owlet-reader-vs-read-and-write/"><span class="g-kind">Comparison</span><b>Owlet Reader vs Read&amp;Write</b><span class="g-go">Read <svg><use href="#i-arrow"/></svg></span></a></div></section>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/owl.svg" alt="" width="28" height="28" style="width:28px;height:28px">Owlet Reader</a>
+    <nav aria-label="Footer">
+      <a href="/">Home</a>
+      <a href="/guides/">Guides</a>
+      <a href="/privacy.html">Privacy policy</a>
+      <a href="/support.html">Support</a>
+      <a href="/credits.html">Credits</a>
+    </nav>
+    <span>© 2026 Owlet Reader</span>
+  </div>
+</footer>
+<script src="/assets/guides.js" defer></script>
+</body>
+</html>
