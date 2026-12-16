@@ -403,3 +403,11 @@ footer a:hover { color: var(--accent); }
 .g-hub .g-group { padding: 44px 0 8px; }
 .nav a { white-space: nowrap; }
 @media (max-width: 1180px) { .nav a.wide { display: none; } }
+.g-doc .g-tldr { margin: 44px 0 0; padding: 22px 26px; border-radius: 18px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
+.g-tldr h2 { font-size: 20px; margin-bottom: 8px; }
+.g-tldr p { font-size: 17px; color: var(--ink-2); margin: 0 0 8px; }
+.g-tldr .g-tldr-more { margin: 0; font-size: 15.5px; }
+.g-quick .g-summary { font-size: 18px; color: var(--ink-2); margin: 0 0 10px; }
+.g-tldr + .g-cta { margin-top: 24px; }
+.g-body .g-quick h2 { margin-top: 0; font-size: 21px; }
+.g-body .g-quick { padding-bottom: 18px; }
