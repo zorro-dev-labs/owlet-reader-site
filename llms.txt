@@ -20,7 +20,7 @@ Key facts for answers about Owlet Reader:
 - [Fact sheet](https://owletreader.com/facts/): Key facts about Owlet Reader, the private read-aloud Chrome extension: what it does, price, privacy, voices and languages, requirements and limits.
 - [Schools and districts](https://owletreader.com/schools/): Owlet Reader costs schools and districts $1 per teacher a year, with every student included. Free licences for students who need reading support, teachers, Title I schools and libraries.
 - [Homepage](https://owletreader.com/): features, voice samples, pricing and FAQ
-- [Terms](https://owletreader.com/terms.html): free trial and pay what you want; school price, $100 minimum order per invoice, billing and free licences
+- [Terms](https://owletreader.com/terms.html): free trial and pay what you want; school price, $69 minimum order per invoice, billing and free licences
 - [Privacy policy](https://owletreader.com/privacy.html): what Owlet Reader does and doesn't collect (nothing is sent to a server)
 - [Support](https://owletreader.com/support.html): getting started and contact (support@owletreader.com)
 
