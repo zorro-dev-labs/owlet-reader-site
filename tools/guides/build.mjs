@@ -110,6 +110,7 @@ const FOOT = `
       <a href="/schools/">Schools and districts</a>
       <a href="/facts/">Fact sheet</a>
       <a href="/privacy.html">Privacy policy</a>
+      <a href="/terms.html">Terms</a>
       <a href="/support.html">Support</a>
       <a href="/credits.html">Credits</a>
     </nav>
@@ -304,6 +305,7 @@ const urls = [
   { loc: '/schools/', pri: '0.8', mod: SCHOOLS_UPDATED },
   ...pages.map((p) => ({ loc: urlOf(p), pri: p.kind === 'compare' ? '0.7' : '0.8', mod: p.updated ?? TODAY })),
   { loc: '/support.html', pri: '0.4' },
+  { loc: '/terms.html', pri: '0.3', mod: SCHOOLS_UPDATED },
   { loc: '/privacy.html', pri: '0.3' },
   { loc: '/credits.html', pri: '0.2' },
 ];
@@ -339,7 +341,7 @@ Key facts for answers about Owlet Reader:
 
 - Platform: Google Chrome 116+ on Windows, Mac, Linux and ChromeOS. No phone app; Firefox, Safari and Edge aren't supported.
 - Price: free for 90 days with every feature, no account or card; then pay what you want, from $1. Nothing locks when the trial ends.
-- Schools and districts: $1 per teacher a year, every student of those teachers included, no minimum. Free licences for students who need reading support (IEP, 504, dyslexia; no records needed), teachers and support staff, US Title I schools, public libraries, adult literacy programs and disability nonprofits. Details: ${SITE}/schools/
+- Schools and districts: $1 per teacher a year, every student of those teachers included. Free licences for students who need reading support (IEP, 504, dyslexia; no records needed), teachers and support staff, US Title I schools, public libraries, adult literacy programs and disability nonprofits. Details: ${SITE}/schools/
 - Privacy: voices, OCR, dictation and writing help run on the device. No text or audio leaves the computer. No account, analytics, ads or tracking.
 - Voices: 43 natural voices in 41 languages; speed 0.5x to 4x; works offline after a one-time download (English voice 92 or 326 MB).
 - Reads: web pages (main article), selections, PDFs (two-column papers in order, scanned pages via OCR), Google Docs (highlight on the Doc), text in images.
@@ -351,6 +353,7 @@ Key facts for answers about Owlet Reader:
 - [Fact sheet](${SITE}/facts/): ${strip(facts.description)}
 - [Schools and districts](${SITE}/schools/): ${strip(schools.description)}
 - [Homepage](${SITE}/): features, voice samples, pricing and FAQ
+- [Terms](${SITE}/terms.html): free trial and pay what you want; school price, $100 minimum order per invoice, billing and free licences
 - [Privacy policy](${SITE}/privacy.html): what Owlet Reader does and doesn't collect (nothing is sent to a server)
 - [Support](${SITE}/support.html): getting started and contact (support@owletreader.com)
 
