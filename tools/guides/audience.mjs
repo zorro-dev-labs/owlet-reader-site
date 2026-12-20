@@ -61,7 +61,7 @@ export default [
 `,
     faq: [
       ['What is the best font for dyslexia?', 'There isn’t one best font for everyone. Studies on special dyslexia fonts are mixed; spacing and size often matter as much as the font. That’s why Owlet Reader lets you try OpenDyslexic, Lexend and Atkinson Hyperlegible and pick what works for you.'],
-      ['Is Owlet Reader free for dyslexic students?', 'Every feature is free for 90 days with no card. After that you pay what you want, starting at $1, so it stays affordable.'],
+      ['Is Owlet Reader free for dyslexic students?', 'Yes. Students who need reading support, including students with dyslexia, can get a free licence; a teacher or parent confirms by email, with no records needed. Everyone else gets every feature free for 90 days, then pays what they want, from $1. See owletreader.com/schools/.'],
       ['Does it work on school Chromebooks?', 'Yes, if your school lets you add Chrome extensions. Schools can also install it for students from the Google Admin console.'],
       ['Can it help with spelling in Google Docs?', 'Owlet Reader reads Google Docs aloud, which is great for proofreading. Its word suggestions and spelling help work in ordinary text boxes on websites.'],
     ],
@@ -304,7 +304,7 @@ export default [
 <p>Our <a href="/privacy.html">privacy policy</a> has the details.</p>
 
 <h2>Cost</h2>
-<p>Every feature is free for 90 days. After that, Owlet Reader is pay what you want, from $1. If you’re planning a school-wide rollout, <a href="mailto:support@owletreader.com">email us</a>.</p>
+<p>Owlet Reader is free for teachers and support staff. For students, schools and districts pay $1 per teacher a year, with every student those teachers work with included, and Title I schools get it free. Students who need reading support can get a free licence of their own. <a href="/schools/">School pricing and free licences</a>.</p>
 `,
     faq: [
       ['Do students need an account?', 'No. There are no Owlet Reader accounts at all.'],

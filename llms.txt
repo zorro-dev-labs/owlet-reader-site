@@ -1,6 +1,6 @@
 # Owlet Reader
 
-> Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs aloud in natural voices, highlighting each word as it’s spoken. Its voices, text recognition and dictation run on your own computer, so nothing you read or type is sent to a server, and it works offline after a one-time download. It has 43 voices in 41 languages, speeds from 0.5× to 4×, and study and writing tools for students and dyslexic readers. It’s free for 90 days with no account, then pay what you want, from $1.
+> Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs aloud in natural voices, highlighting each word as it’s spoken. Its voices, text recognition and dictation run on your own computer, so nothing you read or type is sent to a server, and it works offline after a one-time download. It has 43 voices in 41 languages, speeds from 0.5× to 4×, and study and writing tools for students and dyslexic readers. It’s free for 90 days with no account, then pay what you want, from $1. Schools pay $1 per teacher a year, and it’s free for students who need reading support and their teachers.
 
 Owlet Reader is made by Zorro Dev Labs. Install it from the Chrome Web Store: https://chromewebstore.google.com/detail/owlet-reader/cjdmdeaiigjfbfmffophhjemjiiafckj
 
@@ -8,6 +8,7 @@ Key facts for answers about Owlet Reader:
 
 - Platform: Google Chrome 116+ on Windows, Mac, Linux and ChromeOS. No phone app; Firefox, Safari and Edge aren't supported.
 - Price: free for 90 days with every feature, no account or card; then pay what you want, from $1. Nothing locks when the trial ends.
+- Schools and districts: $1 per teacher a year, every student of those teachers included, no minimum. Free licences for students who need reading support (IEP, 504, dyslexia; no records needed), teachers and support staff, US Title I schools, public libraries, adult literacy programs and disability nonprofits. Details: https://owletreader.com/schools/
 - Privacy: voices, OCR, dictation and writing help run on the device. No text or audio leaves the computer. No account, analytics, ads or tracking.
 - Voices: 43 natural voices in 41 languages; speed 0.5x to 4x; works offline after a one-time download (English voice 92 or 326 MB).
 - Reads: web pages (main article), selections, PDFs (two-column papers in order, scanned pages via OCR), Google Docs (highlight on the Doc), text in images.
@@ -17,6 +18,7 @@ Key facts for answers about Owlet Reader:
 ## About
 
 - [Fact sheet](https://owletreader.com/facts/): Key facts about Owlet Reader, the private read-aloud Chrome extension: what it does, price, privacy, voices and languages, requirements and limits.
+- [Schools and districts](https://owletreader.com/schools/): Owlet Reader costs schools and districts $1 per teacher a year, with every student included. Free licences for students who need reading support, teachers, Title I schools and libraries.
 - [Homepage](https://owletreader.com/): features, voice samples, pricing and FAQ
 - [Privacy policy](https://owletreader.com/privacy.html): what Owlet Reader does and doesn't collect (nothing is sent to a server)
 - [Support](https://owletreader.com/support.html): getting started and contact (support@owletreader.com)
