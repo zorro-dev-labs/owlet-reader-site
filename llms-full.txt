@@ -25,7 +25,7 @@ Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs al
 
 - Price: Free for 90 days with every feature, no account and no card. After that, pay what you want, from $1. Nothing is locked when the trial ends.
 
-- Schools: $1 per teacher a year, with every student of those teachers included and no minimum. Free licences for students who need reading support, teachers and support staff, US Title I schools, libraries and literacy programs. [Schools and districts](https://owletreader.com/schools/)
+- Schools: $1 per teacher a year, with every student of those teachers included. Free licences for students who need reading support, teachers and support staff, US Title I schools, libraries and literacy programs. [Schools and districts](https://owletreader.com/schools/)
 
 - Privacy: Speech, text recognition (OCR), dictation, dictionary and writing help run inside Chrome on the user’s computer. No text or audio is sent to any server. No account, no analytics, no ads, no tracking.
 
@@ -130,7 +130,7 @@ The short version:
 
 Count the classroom teachers whose students will use Owlet Reader. Specialists, support staff and administrators don’t count, because they’re free. US public schools average about 15.5 students per teacher, so $1 per teacher works out to around 6.5 cents per student a year. A district with 10,000 students and 650 teachers pays $650 a year.
 
-There’s no minimum order, and multi-year orders keep the same price. [Email us](mailto:support@owletreader.com?subject=School%20quote) with the number of teachers for a quote or an invoice. Purchase orders are welcome.
+Multi-year orders keep the same price. [Email us](mailto:support@owletreader.com?subject=School%20quote) with the number of teachers for a quote or an invoice. Purchase orders are welcome.
 
 ### Free licences
 
@@ -188,7 +188,7 @@ Competitor prices are in US dollars, taken from each company’s own pages in De
 
 ### Questions
 
-**How much does Owlet Reader cost a school or district?** $1 per teacher a year. Every student those teachers work with is included, with every feature. There’s no minimum order.
+**How much does Owlet Reader cost a school or district?** $1 per teacher a year. Every student those teachers work with is included, with every feature.
 
 **Who counts as a teacher?** Classroom teachers whose students will use Owlet Reader. Reading specialists, speech-language therapists, special education staff, assistive technology coordinators and administrators are free and don’t count.
 

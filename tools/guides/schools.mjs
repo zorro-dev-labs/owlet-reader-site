@@ -42,7 +42,7 @@ export const schools = {
 <tr><th scope="row">Individuals</th><td class="us">Free for 90 days, then pay what you want, from $1</td><td>Everything, on your own computer</td></tr>
 </tbody></table></div>
 <p>Count the classroom teachers whose students will use Owlet Reader. Specialists, support staff and administrators don’t count, because they’re free. US public schools average about 15.5 students per teacher,${n(7)} so $1 per teacher works out to around 6.5 cents per student a year. A district with 10,000 students and 650 teachers pays $650 a year.</p>
-<p>There’s no minimum order, and multi-year orders keep the same price. <a href="${MAIL}?subject=School%20quote">Email us</a> with the number of teachers for a quote or an invoice. Purchase orders are welcome.</p>
+<p>Multi-year orders keep the same price. <a href="${MAIL}?subject=School%20quote">Email us</a> with the number of teachers for a quote or an invoice. Purchase orders are welcome.</p>
 
 <h2 id="free">Free licences</h2>
 <p>Owlet Reader should cost nothing for the people who need it most. These groups get it free, with every feature:</p>
@@ -79,7 +79,7 @@ export const schools = {
 <p>Competitor prices are in US dollars, taken from each company’s own pages in December 2026. Products and prices change, so check their sites before you buy. Read&amp;Write, Mote, Helperbird, NaturalReader and Speechify are trademarks of their owners; Owlet Reader isn’t connected with them. If something here is wrong or out of date, <a href="${MAIL}">tell us</a> and we’ll fix it.</p>
 `,
   faq: [
-    ['How much does Owlet Reader cost a school or district?', '$1 per teacher a year. Every student those teachers work with is included, with every feature. There’s no minimum order.'],
+    ['How much does Owlet Reader cost a school or district?', '$1 per teacher a year. Every student those teachers work with is included, with every feature.'],
     ['Who counts as a teacher?', 'Classroom teachers whose students will use Owlet Reader. Reading specialists, speech-language therapists, special education staff, assistive technology coordinators and administrators are free and don’t count.'],
     ['Can one teacher buy it for their own classes?', 'Yes. A teacher, or their school, pays $1 a year and every student in their classes is covered.'],
     ['Who can get Owlet Reader free?', 'Students who need reading support (such as an IEP, 504 plan or dyslexia, confirmed by a teacher or parent), teachers and support staff, Title I schools, public libraries, adult literacy programs and nonprofits serving people with disabilities. Email support@owletreader.com with the subject “Free licence”.'],
