@@ -1,0 +1,34 @@
+<p>Think about what people actually ask a computer to read aloud.</p>
+<p>A student with dyslexia listens to the chapter they couldn't get through on paper. Someone checks the essay they wrote at midnight by hearing it read back. A parent listens to a letter from the hospital. A teacher plays an exam paper aloud for a pupil who's allowed a reader.</p>
+<p>Most of these texts are private. And most popular "natural voice" tools handle them the same way: the words go to a company's server, a voice is made there, and audio comes back. That works. It also means a copy of your essay, your letter or your exam has left your computer.</p>
+<p>I didn't think it had to work that way anymore, so I built a reader where it doesn't.</p>
+<h3>Natural voices, made on your own computer</h3>
+<p><a href="https://owletreader.com">Owlet Reader</a> is a Chrome extension that reads web pages, PDFs and Google Docs aloud and highlights each word as it's spoken. The voices are open neural models that run inside your browser, on your own computer. The first time you set it up, it downloads a voice once. After that, nothing you read is sent anywhere, and it keeps working with the Wi-Fi off.</p>
+<p>A few years ago that wasn't realistic. A good voice needed a big server. Today, small open models like Kokoro sound natural enough to listen to for an hour, and an ordinary laptop can run them in real time. That changes what a reading tool can promise.</p>
+<h3>Why the word-by-word highlight matters so much</h3>
+<p>If you've never struggled with reading, a highlight that follows the voice can look like decoration. It isn't.</p>
+<p>For many people with dyslexia, hearing and seeing the same word at the same moment is the whole point. It helps you keep your place, link the sound to the spelling, and stay with a long paragraph instead of losing the thread halfway. If the highlight runs ahead of the voice or falls behind it, it gets in the way.</p>
+<p>So I made the highlight follow the voice's real timing, word by word, instead of guessing. You can click any word to jump there, slow the voice down, or speed it up to four times without it turning into a chipmunk.</p>
+<p>Owlet also lets you switch the text to fonts designed for easier reading (OpenDyslexic, Lexend, Atkinson Hyperlegible), add wider spacing, tint the background, or dim everything except the line you're on.</p>
+<h3>Reading is more than web pages</h3>
+<p>What people need to read rarely sits on a tidy web page. So Owlet also:</p>
+<ul>
+<li><strong>Reads PDFs</strong> in the right order, including two-column papers and footnotes, and scanned pages through text recognition that also runs on your computer.</li>
+<li><strong>Reads Google Docs</strong> with the same highlighting.</li>
+<li><strong>Reads any part of the screen</strong>: drag over an image or a slide, and it reads the words in it.</li>
+<li><strong>Saves pages for later</strong>, so you can listen offline and pick up where you stopped.</li>
+<li><strong>Turns any text into an MP3</strong> for the bus or a walk.</li>
+</ul>
+<p>And because reading and writing go together, there's help for writing too: dictation that also runs on your computer, word suggestions, a simple dictionary with pictures, and "read back", which reads your own writing aloud so you can hear the mistakes your eyes skip over.</p>
+<h3>An exam mode that a teacher can trust</h3>
+<p>A school needs to know one thing before it allows a reading tool in a test: can it read aloud without also doing the work for the student?</p>
+<p>So there's an exam mode. Reading aloud and highlighting keep working. Summaries, simplifying, the dictionary, spelling help and dictation switch off on every page. A teacher can lock it with a PIN, and the toolbar shows "EXAM" so it's easy to check at a glance.</p>
+<h3>41 languages, and voices you can hear before you download</h3>
+<p>English, Spanish, French, Italian and Portuguese use the most natural voices. German and about thirty other languages have their own set, and lighter voices cover languages that are often left out, like Welsh, Basque, Nepali and Urdu. When you open a page, Owlet works out the language and picks the right voice. Every voice has a short sample you can listen to before downloading anything.</p>
+<h3>No account, and a fair price</h3>
+<p>There's no sign-up. Your settings and word list travel between your computers through Chrome's own sync, not through an Owlet server.</p>
+<p>Owlet Reader is free for 90 days with every feature. After that, if you love it, you keep it and pay what you want, from $1. Schools can license it for teachers, and students who need reading support can get it free.</p>
+<h3>What I learned building it</h3>
+<p>The hardest part wasn't making a voice talk. It was making it feel effortless on the computers people actually have, including older Chromebooks in classrooms. That meant measuring how fast each computer can make speech and adjusting on the fly so the voice never stops to wait. If you're curious about the technical side, I wrote it up for developers on <a href="https://dev.to/mxfrolloff/i-put-natural-text-to-speech-inside-a-chrome-extension-with-no-cloud-at-all-2295">dev.to</a>.</p>
+<p>The bigger lesson is simpler. Assistive tools are used by people at their most exposed: a student who can't read the worksheet, someone who's embarrassed about their spelling, a patient trying to understand a diagnosis. Those people deserve tools that don't make privacy the price of help.</p>
+<p>If you or someone you know could use it, <a href="https://owlet.s.gy/chrome">Owlet Reader is on the Chrome Web Store</a>. I'd love to hear what you read with it.</p>
