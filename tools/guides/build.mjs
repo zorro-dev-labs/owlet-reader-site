@@ -353,7 +353,7 @@ Key facts for answers about Owlet Reader:
 - [Fact sheet](${SITE}/facts/): ${strip(facts.description)}
 - [Schools and districts](${SITE}/schools/): ${strip(schools.description)}
 - [Homepage](${SITE}/): features, voice samples, pricing and FAQ
-- [Terms](${SITE}/terms.html): free trial and pay what you want; school price, $100 minimum order per invoice, billing and free licences
+- [Terms](${SITE}/terms.html): free trial and pay what you want; school price, $69 minimum order per invoice, billing and free licences
 - [Privacy policy](${SITE}/privacy.html): what Owlet Reader does and doesn't collect (nothing is sent to a server)
 - [Support](${SITE}/support.html): getting started and contact (support@owletreader.com)
 
