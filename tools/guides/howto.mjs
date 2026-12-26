@@ -47,7 +47,7 @@ export default [
 <p>Most read-aloud tools read everything on the page: the menu, the cookie banner, the “related stories” and the footer. Owlet Reader’s smart reading finds the main article and reads that, the way a reader view would. If it ever leaves out something you wanted, choose <strong>Read the whole page</strong>, or turn smart reading off in Settings → Reading.</p>
 
 <h2>Is my page sent anywhere?</h2>
-<p>No. Many read-aloud extensions send the text to a cloud service to make the speech. Owlet Reader’s voices run inside Chrome on your computer, so the page you’re reading never leaves it. That matters for school portals, work documents, email and anything else you’d rather keep to yourself. <a href="/guides/private-text-to-speech/">More on why on-device matters</a>.</p>
+<p>Not with Owlet Reader’s own voices. Many read-aloud extensions send the text to a cloud service to make the speech. Owlet Reader’s voices run inside Chrome on your computer, so the page you’re reading never leaves it. If you pick a system voice instead, some are online ones that send the text to their provider. That matters for school portals, work documents, email and anything else you’d rather keep to yourself. <a href="/guides/private-text-to-speech/">More on why on-device matters</a>.</p>
 `,
     faq: [
       ['Does Chrome have a built-in read aloud?', 'Chrome’s Reading mode has a read aloud button on computers. It works well for simple articles. An extension like Owlet Reader reads on the page itself, handles PDFs and Google Docs, and adds study and writing tools. <a href="/compare/owlet-reader-vs-chrome-reading-mode/">See the comparison</a>.'],

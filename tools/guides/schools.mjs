@@ -30,7 +30,7 @@ export const schools = {
   steps: [
     '<strong>Schools and districts pay $1 per teacher a year.</strong> Every student those teachers work with is included.',
     '<strong>Free licences</strong> for students who need reading support, for teachers and support staff, for Title I schools, and for libraries and literacy programs.',
-    '<strong>Nothing to manage.</strong> No accounts, no student data leaving the device, and it installs from the Google Admin console.',
+    '<strong>Nothing to manage.</strong> No accounts, no student data sent to us, and it installs from the Google Admin console.',
   ],
   body: `
 <h2 id="pricing">Pricing</h2>
@@ -69,7 +69,7 @@ export const schools = {
 
 <h2>Why IT and privacy teams say yes</h2>
 <ul>
-  <li><strong>No student data leaves the device.</strong> Voices, text recognition, dictation and writing help run inside Chrome. There is no Owlet Reader server, account, analytics or advertising. Read the <a href="/privacy.html">privacy policy</a>.</li>
+  <li><strong>No student data is sent to us.</strong> Owlet Reader’s voices, text recognition, dictation and writing help run inside Chrome. Some system voices are online ones, such as Google’s in Chrome, and send the text to their provider to be spoken. There is no Owlet Reader server, account, analytics or advertising. Read the <a href="/privacy.html">privacy policy</a>.</li>
   <li><strong>No accounts or rostering.</strong> Install it for an organisational unit from the Google Admin console and students can start reading. <a href="/guides/read-aloud-for-teachers/">Setting up a class</a>.</li>
   <li><strong>Works offline</strong> and on filtered networks once a voice is downloaded, so slow Wi-Fi and exam rooms aren’t a problem.</li>
   <li><strong>Exam mode</strong> keeps reading aloud on and switches the dictionary, writing help and AI tools off, with an optional PIN. <a href="/guides/exam-mode-read-aloud/">How exam mode works</a>.</li>

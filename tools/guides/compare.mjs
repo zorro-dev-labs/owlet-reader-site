@@ -62,7 +62,7 @@ export default [
 
 <h2>Privacy</h2>
 <p>This is the biggest difference. Speechify is a cloud service: your documents and text are synced to its servers so your library follows you across devices,${n(2)} and its Chrome Web Store listing says it handles website content and personally identifiable information.${n(3)}</p>
-<p>Owlet Reader makes speech inside Chrome on your computer. Pages, PDFs, Docs and what you type aren’t sent anywhere, there’s no account, and natural voices keep working offline. <a href="/guides/private-text-to-speech/">Why on-device matters</a>.</p>
+<p>Owlet Reader makes speech inside Chrome on your computer. With its own voices, pages, PDFs and Docs aren’t sent to a speech service, there’s no account, and natural voices keep working offline. <a href="/guides/private-text-to-speech/">Why on-device matters</a>.</p>
 
 <h2>Voices</h2>
 <p>Speechify wins on choice: hundreds of voices in more than 60 languages, including well-known voices.${n(1)} Owlet Reader has 43 natural voices in 41 languages, which run on your own computer. You can <a href="/#voices">hear every Owlet Reader voice</a> before installing.</p>
@@ -120,7 +120,7 @@ ${disclaimer('Speechify')}
 <p>NaturalReader Plus is $119 a year (or $20.90 monthly) and adds AI voices at up to 500,000 characters a day, MP3 downloads up to 1 million characters a month and the OCR scanner. Pro is $159 a year (or $25.90 monthly) and adds HD voices built on Gemini and ChatGPT models, with tone and emotion control.${n(1)} Owlet Reader is free, with no character limits, because the work happens on your computer.</p>
 
 <h2>Privacy</h2>
-<p>NaturalReader says documents are only used to generate audio, are never used to train AI models and aren’t sold.${n(1)} That’s good practice. Its AI voices are still cloud voices from Azure, Gemini and OpenAI,${n(1)} so your text is processed on servers. Owlet Reader’s voices run in Chrome, so your text isn’t sent anywhere at all.</p>
+<p>NaturalReader says documents are only used to generate audio, are never used to train AI models and aren’t sold.${n(1)} That’s good practice. Its AI voices are still cloud voices from Azure, Gemini and OpenAI,${n(1)} so your text is processed on servers. Owlet Reader’s own voices run in Chrome, so your text isn’t sent to a speech service.</p>
 
 <h2>Voice quality</h2>
 <p>NaturalReader’s Pro voices, built on large cloud AI models, can be very expressive. Owlet Reader’s voices are smaller models that fit on a laptop. They sound natural and clear, though they won’t act out emotions. <a href="/#voices">Listen to Owlet Reader’s voices</a> and judge for yourself.</p>
@@ -378,7 +378,7 @@ ${disclaimer('Chrome, Read Aloud, Speechify, NaturalReader and Read&amp;Write')}
     faq: [
       ['What is the best free text to speech for Chrome?', 'For articles, Chrome’s built-in Reading mode is free and good. For PDFs, Google Docs, studying and privacy, Owlet Reader is free with every feature. Read Aloud by LSD Software is free and open source.'],
       ['Which free text to speech sounds most natural?', 'Tools with AI voices sound most natural. Owlet Reader includes its natural voices free, Chrome Reading mode uses Google’s natural voices, and Speechify and NaturalReader keep theirs mostly for paid plans.'],
-      ['Is there text to speech that doesn’t send my text online?', 'Yes. Owlet Reader makes all its speech on your computer. Your computer’s built-in voices also work offline.'],
+      ['Is there text to speech that doesn’t send my text online?', 'Yes. Owlet Reader’s own voices make speech on your computer. Your computer’s built-in voices also work offline.'],
     ],
     related: ['owlet-reader-vs-speechify', 'owlet-reader-vs-chrome-reading-mode', 'private-text-to-speech', 'read-web-page-aloud-chrome'],
   },

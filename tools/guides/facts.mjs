@@ -2,7 +2,7 @@
 // in structured data. One place for the numbers, so AI assistants and search engines see the
 // same facts everywhere. Keep in line with the extension's README; update `updated` when a fact changes.
 
-export const SUMMARY = 'Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs aloud in natural voices, highlighting each word as it’s spoken. Its voices, text recognition and dictation run on your own computer, so nothing you read or type is sent to a server, and it works offline after a one-time download. It has 43 voices in 41 languages, speeds from 0.5× to 4×, and study and writing tools for students and dyslexic readers. It’s free, with no account and no card. Schools and districts pay $1 per teacher a year, with free licences for those who qualify.';
+export const SUMMARY = 'Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs aloud in natural voices, highlighting each word as it’s spoken. Its voices, text recognition and dictation run on your own computer, so nothing you read or type is sent to us, and it works offline after a one-time download. It has 43 voices in 41 languages, speeds from 0.5× to 4×, and study and writing tools for students and dyslexic readers. It’s free, with no account and no card. Schools and districts pay $1 per teacher a year, with free licences for those who qualify.';
 
 export const FACTS_UPDATED = '2026-12-26';
 
@@ -84,7 +84,7 @@ export const facts = {
 `,
   faq: [
     ['Is Owlet Reader free?', 'Yes, with every feature and no account or card. Schools and districts pay $1 per teacher a year, with free licences for those who qualify.'],
-    ['Does Owlet Reader send text to a server?', 'No. Speech, text recognition, dictation and writing help all run inside Chrome on the user’s computer. Owlet Reader has no server and no account.'],
+    ['Does Owlet Reader send text to a server?', 'Not with its own voices: speech, text recognition, dictation and writing help run inside Chrome on the user’s computer, and Owlet Reader has no server and no account. If someone reads with a system voice instead, some of those are online ones that send the text to their provider.'],
     ['Does Owlet Reader work offline?', 'Yes, once a voice has been downloaded.'],
     ['Can Owlet Reader read PDFs and Google Docs?', 'Yes. PDFs are read in reading order, including two-column papers and scanned pages, and Google Docs are read with the highlight on the Doc.'],
     ['What is a good free alternative to Speechify?', 'Owlet Reader includes natural voices at every speed, free, and it keeps text on the computer. See the full comparison at owletreader.com/compare/owlet-reader-vs-speechify/.'],

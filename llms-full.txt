@@ -1,6 +1,6 @@
 # Owlet Reader: facts and guides (full text)
 
-> Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs aloud in natural voices, highlighting each word as it’s spoken. Its voices, text recognition and dictation run on your own computer, so nothing you read or type is sent to a server, and it works offline after a one-time download. It has 43 voices in 41 languages, speeds from 0.5× to 4×, and study and writing tools for students and dyslexic readers. It’s free, with no account and no card. Schools and districts pay $1 per teacher a year, with free licences for those who qualify.
+> Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs aloud in natural voices, highlighting each word as it’s spoken. Its voices, text recognition and dictation run on your own computer, so nothing you read or type is sent to us, and it works offline after a one-time download. It has 43 voices in 41 languages, speeds from 0.5× to 4×, and study and writing tools for students and dyslexic readers. It’s free, with no account and no card. Schools and districts pay $1 per teacher a year, with free licences for those who qualify.
 
 Source: https://owletreader.com/ · Updated 2026-12-20
 
@@ -11,7 +11,7 @@ Source: https://owletreader.com/ · Updated 2026-12-20
 URL: https://owletreader.com/facts/
 
 ### In 30 seconds
-Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs aloud in natural voices, highlighting each word as it’s spoken. Its voices, text recognition and dictation run on your own computer, so nothing you read or type is sent to a server, and it works offline after a one-time download. It has 43 voices in 41 languages, speeds from 0.5× to 4×, and study and writing tools for students and dyslexic readers. It’s free, with no account and no card. Schools and districts pay $1 per teacher a year, with free licences for those who qualify.
+Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs aloud in natural voices, highlighting each word as it’s spoken. Its voices, text recognition and dictation run on your own computer, so nothing you read or type is sent to us, and it works offline after a one-time download. It has 43 voices in 41 languages, speeds from 0.5× to 4×, and study and writing tools for students and dyslexic readers. It’s free, with no account and no card. Schools and districts pay $1 per teacher a year, with free licences for those who qualify.
 
 ### Key facts
 
@@ -116,7 +116,7 @@ Natural read-aloud voices, study tools and writing help for every student, at $1
 The short version:
 1. Schools and districts pay $1 per teacher a year. Every student those teachers work with is included.
 2. Free licences for students who need reading support, for teachers and support staff, for Title I schools, and for libraries and literacy programs.
-3. Nothing to manage. No accounts, no student data leaving the device, and it installs from the Google Admin console.
+3. Nothing to manage. No accounts, no student data sent to us, and it installs from the Google Admin console.
 
 ### Pricing
 
@@ -166,7 +166,7 @@ For the district of 10,000 students above, Read&Write’s district rate of $2.75
 
 ### Why IT and privacy teams say yes
 
-- No student data leaves the device. Voices, text recognition, dictation and writing help run inside Chrome. There is no Owlet Reader server, account, analytics or advertising. Read the [privacy policy](https://owletreader.com/privacy.html).
+- No student data is sent to us. Owlet Reader’s voices, text recognition, dictation and writing help run inside Chrome. Some system voices are online ones, such as Google’s in Chrome, and send the text to their provider to be spoken. There is no Owlet Reader server, account, analytics or advertising. Read the [privacy policy](https://owletreader.com/privacy.html).
 
 - No accounts or rostering. Install it for an organisational unit from the Google Admin console and students can start reading. [Setting up a class](https://owletreader.com/guides/read-aloud-for-teachers/).
 
@@ -252,7 +252,7 @@ Most read-aloud tools read everything on the page: the menu, the cookie banner, 
 
 ### Is my page sent anywhere?
 
-No. Many read-aloud extensions send the text to a cloud service to make the speech. Owlet Reader’s voices run inside Chrome on your computer, so the page you’re reading never leaves it. That matters for school portals, work documents, email and anything else you’d rather keep to yourself. [More on why on-device matters](https://owletreader.com/guides/private-text-to-speech/).
+Not with Owlet Reader’s own voices. Many read-aloud extensions send the text to a cloud service to make the speech. Owlet Reader’s voices run inside Chrome on your computer, so the page you’re reading never leaves it. If you pick a system voice instead, some are online ones that send the text to their provider. That matters for school portals, work documents, email and anything else you’d rather keep to yourself. [More on why on-device matters](https://owletreader.com/guides/private-text-to-speech/).
 
 ### Questions
 
@@ -956,7 +956,7 @@ Writing help is off until you turn it on, and never runs in password boxes.
 
 ### Private by design
 
-Everything runs in Chrome on your computer: the voices, the text recognition, dictation and writing help. There’s no account and nothing you read or write is sent anywhere. That’s important for students, whose schoolwork and spelling are nobody else’s business.
+Everything runs in Chrome on your computer: the voices, the text recognition, dictation and writing help. There’s no account and nothing you read or write is sent to us. That’s important for students, whose schoolwork and spelling are nobody else’s business.
 
 Owlet Reader is a reading and writing tool, not a diagnosis or treatment. If you think you or your child might be dyslexic, a teacher, SENCO or educational psychologist can arrange an assessment. Organisations such as the International Dyslexia Association and the British Dyslexia Association have good guides.
 
@@ -1155,7 +1155,7 @@ None of that is necessarily sinister, and good companies are careful with data. 
 
 Owlet Reader downloads the voice models to your computer once and makes all the speech inside Chrome. The same goes for text recognition in images, dictation, the dictionary, word suggestions and spelling help. In practice:
 
-- No text leaves your computer. Pages, PDFs, Docs and what you type are processed there.
+- Nothing is sent to us. With Owlet Reader’s voices, pages, PDFs and Docs are read on your computer. Some system voices are online ones, such as Google’s in Chrome, and send the text to their provider to be spoken.
 
 - Your voice stays with you. Dictation recordings are turned into text and thrown away.
 
@@ -1191,7 +1191,7 @@ On-device voices need a one-time download (92 to 326 MB for English) and a reaso
 
 URL: https://owletreader.com/guides/read-aloud-for-teachers/
 
-A read-aloud tool helps far more students than the ones with a formal plan. Here’s how to set Owlet Reader up for a class, with no accounts to create and no student data leaving the device.
+A read-aloud tool helps far more students than the ones with a formal plan. Here’s how to set Owlet Reader up for a class, with no accounts to create and no student data sent to us.
 
 Rollout checklist:
 1. Install it: students add it from the Chrome Web Store, or your admin installs it for the class.
@@ -1231,7 +1231,7 @@ Exam mode keeps reading aloud and highlighting, and turns off the dictionary, wo
 
 - No accounts. Nothing to provision, no student names or emails collected.
 
-- Voices, text recognition, dictation and writing help run on the device. Student work isn’t sent to Owlet Reader or any speech service.
+- Voices, text recognition, dictation and writing help run on the device. Student work isn’t sent to us. Some system voices are online ones, such as Google’s in Chrome, and send the text to their provider to be spoken. Choose one of Owlet Reader’s own voices to avoid that.
 
 - No analytics, ads or tracking. Settings and word lists sync through the student’s own Chrome profile.
 
@@ -1301,7 +1301,7 @@ Owlet Reader gives you everything, including every natural voice at up to 4×, f
 
 This is the biggest difference. Speechify is a cloud service: your documents and text are synced to its servers so your library follows you across devices, and its Chrome Web Store listing says it handles website content and personally identifiable information.
 
-Owlet Reader makes speech inside Chrome on your computer. Pages, PDFs, Docs and what you type aren’t sent anywhere, there’s no account, and natural voices keep working offline. [Why on-device matters](https://owletreader.com/guides/private-text-to-speech/).
+Owlet Reader makes speech inside Chrome on your computer. With its own voices, pages, PDFs and Docs aren’t sent to a speech service, there’s no account, and natural voices keep working offline. [Why on-device matters](https://owletreader.com/guides/private-text-to-speech/).
 
 ### Voices
 
@@ -1383,7 +1383,7 @@ NaturalReader Plus is $119 a year (or $20.90 monthly) and adds AI voices at up t
 
 ### Privacy
 
-NaturalReader says documents are only used to generate audio, are never used to train AI models and aren’t sold. That’s good practice. Its AI voices are still cloud voices from Azure, Gemini and OpenAI, so your text is processed on servers. Owlet Reader’s voices run in Chrome, so your text isn’t sent anywhere at all.
+NaturalReader says documents are only used to generate audio, are never used to train AI models and aren’t sold. That’s good practice. Its AI voices are still cloud voices from Azure, Gemini and OpenAI, so your text is processed on servers. Owlet Reader’s own voices run in Chrome, so your text isn’t sent to a speech service.
 
 ### Voice quality
 
@@ -1748,4 +1748,4 @@ Checked against each company’s own pages and Chrome Web Store listings in Dece
 
 **Which free text to speech sounds most natural?** Tools with AI voices sound most natural. Owlet Reader includes its natural voices free, Chrome Reading mode uses Google’s natural voices, and Speechify and NaturalReader keep theirs mostly for paid plans.
 
-**Is there text to speech that doesn’t send my text online?** Yes. Owlet Reader makes all its speech on your computer. Your computer’s built-in voices also work offline.
+**Is there text to speech that doesn’t send my text online?** Yes. Owlet Reader’s own voices make speech on your computer. Your computer’s built-in voices also work offline.

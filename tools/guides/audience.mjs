@@ -55,7 +55,7 @@ export default [
 </ul>
 
 <h2>Private by design</h2>
-<p>Everything runs in Chrome on your computer: the voices, the text recognition, dictation and writing help. There’s no account and nothing you read or write is sent anywhere. That’s important for students, whose schoolwork and spelling are nobody else’s business.</p>
+<p>Everything runs in Chrome on your computer: the voices, the text recognition, dictation and writing help. There’s no account and nothing you read or write is sent to us. That’s important for students, whose schoolwork and spelling are nobody else’s business.</p>
 
 <div class="note"><p>Owlet Reader is a reading and writing tool, not a diagnosis or treatment. If you think you or your child might be dyslexic, a teacher, SENCO or educational psychologist can arrange an assessment. Organisations such as the International Dyslexia Association and the British Dyslexia Association have good guides.</p></div>
 `,
@@ -231,7 +231,7 @@ export default [
 <h2>What on-device means</h2>
 <p>Owlet Reader downloads the voice models to your computer once and makes all the speech inside Chrome. The same goes for text recognition in images, dictation, the dictionary, word suggestions and spelling help. In practice:</p>
 <ul>
-  <li><strong>No text leaves your computer.</strong> Pages, PDFs, Docs and what you type are processed there.</li>
+  <li><strong>Nothing is sent to us.</strong> With Owlet Reader’s voices, pages, PDFs and Docs are read on your computer. Some system voices are online ones, such as Google’s in Chrome, and send the text to their provider to be spoken.</li>
   <li><strong>Your voice stays with you.</strong> Dictation recordings are turned into text and thrown away.</li>
   <li><strong>No account and no Owlet Reader server.</strong> Settings and your word list travel between your computers through Chrome sync, like your bookmarks.</li>
   <li><strong>Downloads, not uploads.</strong> The only things Owlet Reader fetches are voice and dictation models, from Hugging Face, an open model library.</li>
@@ -262,7 +262,7 @@ export default [
     h1: 'A guide for teachers: setting up read-aloud for a class',
     description: 'How to roll out a read-aloud Chrome extension for a class or school: installing on Chromebooks, first-day setup, exam mode, privacy and getting students to use it.',
     eyebrow: 'For teachers',
-    lead: 'A read-aloud tool helps far more students than the ones with a formal plan. Here’s how to set Owlet Reader up for a class, with no accounts to create and no student data leaving the device.',
+    lead: 'A read-aloud tool helps far more students than the ones with a formal plan. Here’s how to set Owlet Reader up for a class, with no accounts to create and no student data sent to us.',
     media: { img: 'home', size: S, alt: 'Owlet Reader’s home page with a practice tour, recent reading and the list of tools' },
     stepsTitle: 'Rollout checklist',
     steps: [
@@ -297,7 +297,7 @@ export default [
 <h2>5. Privacy, for your data protection lead</h2>
 <ul>
   <li>No accounts. Nothing to provision, no student names or emails collected.</li>
-  <li>Voices, text recognition, dictation and writing help run on the device. Student work isn’t sent to Owlet Reader or any speech service.</li>
+  <li>Voices, text recognition, dictation and writing help run on the device. Student work isn’t sent to us. Some system voices are online ones, such as Google’s in Chrome, and send the text to their provider to be spoken. Choose one of Owlet Reader’s own voices to avoid that.</li>
   <li>No analytics, ads or tracking. Settings and word lists sync through the student’s own Chrome profile.</li>
   <li>The only downloads are the voice and dictation models, from Hugging Face. If your network filters sites, allow <code>huggingface.co</code> and its download hosts.</li>
 </ul>
