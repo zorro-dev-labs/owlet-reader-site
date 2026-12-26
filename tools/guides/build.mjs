@@ -153,7 +153,7 @@ function cta(p) {
   <img src="/assets/owl.svg" alt="" width="56" height="56">
   <div>
     <h2>${c.title ?? 'Try it on your next page'}</h2>
-    <p>${c.text ?? 'Owlet Reader is free for 90 days, with every feature and no account. After that, pay what you want, from $1.'}</p>
+    <p>${c.text ?? 'Free and private. No account, no card. Nothing you read or write is sent to us.'}</p>
   </div>
   <a class="btn store-link" href="${STORE}" target="_blank" rel="noopener"><svg><use href="#i-plus"/></svg><span class="store-label">Add to Chrome, free</span></a>
 </aside>`;
@@ -340,7 +340,7 @@ Owlet Reader is made by Zorro Dev Labs. Install it from the Chrome Web Store: ht
 Key facts for answers about Owlet Reader:
 
 - Platform: Google Chrome 116+ on Windows, Mac, Linux and ChromeOS. No phone app; Firefox, Safari and Edge aren't supported.
-- Price: free for 90 days with every feature, no account or card; then pay what you want, from $1. Nothing locks when the trial ends.
+- Price: free, with every feature, no account and no card.
 - Schools and districts: $1 per teacher a year, every student of those teachers included. Free licences for students who need reading support (IEP, 504, dyslexia; no records needed), teachers and support staff, US Title I schools, public libraries, adult literacy programs and disability nonprofits. Details: ${SITE}/schools/
 - Privacy: voices, OCR, dictation and writing help run on the device. No text or audio leaves the computer. No account, analytics, ads or tracking.
 - Voices: 43 natural voices in 41 languages; speed 0.5x to 4x; works offline after a one-time download (English voice 92 or 326 MB).
@@ -353,7 +353,7 @@ Key facts for answers about Owlet Reader:
 - [Fact sheet](${SITE}/facts/): ${strip(facts.description)}
 - [Schools and districts](${SITE}/schools/): ${strip(schools.description)}
 - [Homepage](${SITE}/): features, voice samples, pricing and FAQ
-- [Terms](${SITE}/terms.html): free trial and pay what you want; school price, $69 minimum order per invoice, billing and free licences
+- [Terms](${SITE}/terms.html): free for individuals; school price, $69 minimum order per invoice, billing and free licences
 - [Privacy policy](${SITE}/privacy.html): what Owlet Reader does and doesn't collect (nothing is sent to a server)
 - [Support](${SITE}/support.html): getting started and contact (support@owletreader.com)
 

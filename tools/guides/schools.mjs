@@ -39,7 +39,7 @@ export const schools = {
 <tbody>
 <tr><th scope="row">Schools and districts</th><td class="us"><strong>$1 per teacher a year</strong></td><td>Every student taught by those teachers, every feature, any number of schools</td></tr>
 <tr><th scope="row">Eligible students, staff, schools and libraries</th><td class="us"><strong>Free</strong></td><td>Everything, for as long as you qualify. <a href="#free">Who’s eligible</a></td></tr>
-<tr><th scope="row">Individuals</th><td class="us">Free for 90 days, then pay what you want, from $1</td><td>Everything, on your own computer</td></tr>
+<tr><th scope="row">Individuals</th><td class="us">Free</td><td>Everything, on your own computer</td></tr>
 </tbody></table></div>
 <p>Count the classroom teachers whose students will use Owlet Reader. Specialists, support staff and administrators don’t count, because they’re free. US public schools average about 15.5 students per teacher,${n(7)} so $1 per teacher works out to around 6.5 cents per student a year. A district with 10,000 students and 650 teachers pays $650 a year.</p>
 <p>Multi-year orders keep the same price. <a href="${MAIL}?subject=School%20quote">Email us</a> with the number of teachers for a quote or an invoice. Purchase orders are welcome.</p>
@@ -84,8 +84,8 @@ export const schools = {
     ['Can one teacher buy it for their own classes?', 'Yes. A teacher, or their school, pays $1 a year and every student in their classes is covered.'],
     ['Who can get Owlet Reader free?', 'Students who need reading support (such as an IEP, 504 plan or dyslexia, confirmed by a teacher or parent), teachers and support staff, Title I schools, public libraries, adult literacy programs and nonprofits serving people with disabilities. Email support@owletreader.com with the subject “Free licence”.'],
     ['Do we have to send student records to get a free licence?', 'No, and please don’t. A teacher, SENCO or parent confirming by email is enough.'],
-    ['What happens when a licence or the trial ends?', 'Nothing is locked. The extension keeps working while you renew or decide.'],
+    ['What happens when a licence ends?', 'Nothing is locked. The extension keeps working while you renew or decide.'],
   ],
-  cta: { title: 'Try it with a class first', text: 'Install it free and use every feature for 90 days. When you’re ready, email support@owletreader.com for a quote or a free licence.' },
+  cta: { title: 'Try it with a class first', text: 'Install it free and use every feature. When you’re ready, email support@owletreader.com for a quote or a free licence.' },
   related: ['read-aloud-for-teachers', 'exam-mode-read-aloud', 'text-to-speech-for-dyslexia', 'owlet-reader-vs-read-and-write'],
 };

@@ -19,7 +19,7 @@ export default [
       '<strong>Hear and see each word together:</strong> the spoken word is highlighted, and the sentence around it shaded.',
       '<strong>Change how text looks:</strong> OpenDyslexic, Lexend or Atkinson Hyperlegible fonts, wider spacing, a tinted background and line focus.',
       '<strong>Write with less worry:</strong> spelling that understands words spelled by sound, word suggestions, dictation and read back.',
-      '<strong>Free to start:</strong> every feature for 90 days, then pay what you want, from $1.',
+      '<strong>Free:</strong> every feature, with no account and no card.',
     ],
     body: `
 <h2>Why listening and following along helps</h2>
@@ -61,7 +61,7 @@ export default [
 `,
     faq: [
       ['What is the best font for dyslexia?', 'There isn’t one best font for everyone. Studies on special dyslexia fonts are mixed; spacing and size often matter as much as the font. That’s why Owlet Reader lets you try OpenDyslexic, Lexend and Atkinson Hyperlegible and pick what works for you.'],
-      ['Is Owlet Reader free for dyslexic students?', 'Yes. Students who need reading support, including students with dyslexia, can get a free licence; a teacher or parent confirms by email, with no records needed. Everyone else gets every feature free for 90 days, then pays what they want, from $1. See owletreader.com/schools/.'],
+      ['Is Owlet Reader free for dyslexic students?', 'Yes. Owlet Reader is free for individuals, with every feature and no account or card. For a whole school, see owletreader.com/schools/.'],
       ['Does it work on school Chromebooks?', 'Yes, if your school lets you add Chrome extensions. Schools can also install it for students from the Google Admin console.'],
       ['Can it help with spelling in Google Docs?', 'Owlet Reader reads Google Docs aloud, which is great for proofreading. Its word suggestions and spelling help work in ordinary text boxes on websites.'],
     ],
