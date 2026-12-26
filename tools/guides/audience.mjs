@@ -19,7 +19,7 @@ export default [
       '<strong>Hear and see each word together:</strong> the spoken word is highlighted, and the sentence around it shaded.',
       '<strong>Change how text looks:</strong> OpenDyslexic, Lexend or Atkinson Hyperlegible fonts, wider spacing, a tinted background and line focus.',
       '<strong>Write with less worry:</strong> spelling that understands words spelled by sound, word suggestions, dictation and read back.',
-      '<strong>Free to start:</strong> every feature for 90 days, then pay what you want, from $1.',
+      '<strong>Free:</strong> every feature, with no account and no card.',
     ],
     body: `
 <h2>Why listening and following along helps</h2>
@@ -55,13 +55,13 @@ export default [
 </ul>
 
 <h2>Private by design</h2>
-<p>Everything runs in Chrome on your computer: the voices, the text recognition, dictation and writing help. There’s no account and nothing you read or write is sent anywhere. That’s important for students, whose schoolwork and spelling are nobody else’s business.</p>
+<p>Everything runs in Chrome on your computer: the voices, the text recognition, dictation and writing help. There’s no account and nothing you read or write is sent to us. That’s important for students, whose schoolwork and spelling are nobody else’s business.</p>
 
 <div class="note"><p>Owlet Reader is a reading and writing tool, not a diagnosis or treatment. If you think you or your child might be dyslexic, a teacher, SENCO or educational psychologist can arrange an assessment. Organisations such as the International Dyslexia Association and the British Dyslexia Association have good guides.</p></div>
 `,
     faq: [
       ['What is the best font for dyslexia?', 'There isn’t one best font for everyone. Studies on special dyslexia fonts are mixed; spacing and size often matter as much as the font. That’s why Owlet Reader lets you try OpenDyslexic, Lexend and Atkinson Hyperlegible and pick what works for you.'],
-      ['Is Owlet Reader free for dyslexic students?', 'Yes. Students who need reading support, including students with dyslexia, can get a free licence; a teacher or parent confirms by email, with no records needed. Everyone else gets every feature free for 90 days, then pays what they want, from $1. See owletreader.com/schools/.'],
+      ['Is Owlet Reader free for dyslexic students?', 'Yes. Owlet Reader is free for everyone, with every feature and no account or card.'],
       ['Does it work on school Chromebooks?', 'Yes, if your school lets you add Chrome extensions. Schools can also install it for students from the Google Admin console.'],
       ['Can it help with spelling in Google Docs?', 'Owlet Reader reads Google Docs aloud, which is great for proofreading. Its word suggestions and spelling help work in ordinary text boxes on websites.'],
     ],
@@ -231,7 +231,7 @@ export default [
 <h2>What on-device means</h2>
 <p>Owlet Reader downloads the voice models to your computer once and makes all the speech inside Chrome. The same goes for text recognition in images, dictation, the dictionary, word suggestions and spelling help. In practice:</p>
 <ul>
-  <li><strong>No text leaves your computer.</strong> Pages, PDFs, Docs and what you type are processed there.</li>
+  <li><strong>Nothing is sent to us.</strong> With Owlet Reader’s voices, pages, PDFs and Docs are read on your computer. Some system voices are online ones, such as Google’s in Chrome, and send the text to their provider to be spoken.</li>
   <li><strong>Your voice stays with you.</strong> Dictation recordings are turned into text and thrown away.</li>
   <li><strong>No account and no Owlet Reader server.</strong> Settings and your word list travel between your computers through Chrome sync, like your bookmarks.</li>
   <li><strong>Downloads, not uploads.</strong> The only things Owlet Reader fetches are voice and dictation models, from Hugging Face, an open model library.</li>
@@ -262,7 +262,7 @@ export default [
     h1: 'A guide for teachers: setting up read-aloud for a class',
     description: 'How to roll out a read-aloud Chrome extension for a class or school: installing on Chromebooks, first-day setup, exam mode, privacy and getting students to use it.',
     eyebrow: 'For teachers',
-    lead: 'A read-aloud tool helps far more students than the ones with a formal plan. Here’s how to set Owlet Reader up for a class, with no accounts to create and no student data leaving the device.',
+    lead: 'A read-aloud tool helps far more students than the ones with a formal plan. Here’s how to set Owlet Reader up for a class, with no accounts to create and no student data sent to us.',
     media: { img: 'home', size: S, alt: 'Owlet Reader’s home page with a practice tour, recent reading and the list of tools' },
     stepsTitle: 'Rollout checklist',
     steps: [
@@ -297,14 +297,14 @@ export default [
 <h2>5. Privacy, for your data protection lead</h2>
 <ul>
   <li>No accounts. Nothing to provision, no student names or emails collected.</li>
-  <li>Voices, text recognition, dictation and writing help run on the device. Student work isn’t sent to Owlet Reader or any speech service.</li>
+  <li>Voices, text recognition, dictation and writing help run on the device. Student work isn’t sent to us. Some system voices are online ones, such as Google’s in Chrome, and send the text to their provider to be spoken. Choose one of Owlet Reader’s own voices to avoid that.</li>
   <li>No analytics, ads or tracking. Settings and word lists sync through the student’s own Chrome profile.</li>
   <li>The only downloads are the voice and dictation models, from Hugging Face. If your network filters sites, allow <code>huggingface.co</code> and its download hosts.</li>
 </ul>
 <p>Our <a href="/privacy.html">privacy policy</a> has the details.</p>
 
 <h2>Cost</h2>
-<p>Owlet Reader is free for teachers and support staff. For students, schools and districts pay $1 per teacher a year, with every student those teachers work with included, and Title I schools get it free. Students who need reading support can get a free licence of their own. <a href="/schools/">School pricing and free licences</a>.</p>
+<p>Owlet Reader is free for every student, teacher and school, with every feature. There’s no licence to order. <a href="/schools/">Owlet Reader for schools</a>.</p>
 `,
     faq: [
       ['Do students need an account?', 'No. There are no Owlet Reader accounts at all.'],

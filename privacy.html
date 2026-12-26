@@ -31,7 +31,7 @@
   <article class="doc">
     <span class="eyebrow">Privacy policy</span>
     <h1>Owlet Reader keeps your reading on your computer</h1>
-    <p class="muted">Effective 14 December 2026 · Applies to the Owlet Reader Chrome extension and this website</p>
+    <p class="muted">Effective 26 December 2026 · Applies to the Owlet Reader Chrome extension and this website</p>
 
     <div class="summary">
       <h3 style="margin:0">The short version</h3>
@@ -39,7 +39,7 @@
         <li>Owlet Reader turns text into speech, reads text in pictures, takes dictation and checks writing <strong>on your own computer</strong>.</li>
         <li>We <strong>don’t collect</strong> what you read, type or say. Owlet Reader has no account and no server of its own that receives your data.</li>
         <li>No analytics, no advertising, no tracking, and we never sell or share data.</li>
-        <li>Owlet Reader connects to the internet only to download voices and to open what you ask it to open, such as a Google Doc.</li>
+        <li>Owlet Reader connects to the internet to download voices and to open what you ask it to open, such as a Google Doc. If you read with a system voice, some of those are online and send the text to their provider.</li>
       </ul>
     </div>
 
@@ -55,7 +55,7 @@
       <li><strong>Text you type in text boxes</strong>, only when you turn on writing help. Owlet Reader suggests words and spelling fixes locally. It never looks at password fields, and writing help is off by default.</li>
       <li><strong>Simplify and summarize.</strong> When your Chrome has its built-in AI ready (Gemini Nano), Owlet Reader uses it; that model runs on your device. Otherwise Owlet Reader uses its own local method.</li>
     </ul>
-    <p>None of this content is sent to us or to anyone else.</p>
+    <p>None of this content is sent to us. It isn’t sent to anyone else either, except when you read with an online system voice, as explained below.</p>
 
     <h2>What Owlet Reader stores</h2>
     <p>Owlet Reader keeps the following in your browser’s storage on your computer:</p>
@@ -71,13 +71,14 @@
     <p>If you have turned on sync in Chrome, Owlet Reader uses Chrome’s built-in sync storage so your settings follow you to your other computers. This includes your settings, the usage counts above, your word list (up to 120 words), and the addresses and titles of pages you saved (up to 40). This data travels through your Google account as part of Chrome sync and is covered by <a href="https://policies.google.com/privacy" rel="noopener">Google’s privacy policy</a>. We can’t see it. You can turn off sync for extensions in Chrome’s settings.</p>
 
     <h2>When Owlet Reader connects to the internet</h2>
-    <p>Owlet Reader doesn’t send your content anywhere. It makes network requests only in these cases:</p>
+    <p>Owlet Reader never sends your content to us. The internet is used only in these cases:</p>
     <div class="table-scroll">
       <table>
         <thead><tr><th>When</th><th>Where to</th><th>What is sent</th></tr></thead>
         <tbody>
           <tr><td>You download a voice, the dictation model or the world voices pack</td><td>Hugging Face (huggingface.co), a public library of open models</td><td>A normal download request for the model file. Like any website, Hugging Face can see your IP address. No text or personal information is included.</td></tr>
           <tr><td>You ask Owlet Reader to read a Google Doc</td><td>Google Docs (docs.google.com)</td><td>Your browser asks Google for the Doc’s text, using your own Google sign-in, exactly as if you downloaded it yourself. It goes straight from Google to your browser.</td></tr>
+          <tr><td>You read with an online system voice instead of one of Owlet Reader’s own voices. Your browser may also use one when Owlet Reader has no voice for a language.</td><td>The voice’s provider, such as Google in Chrome or Microsoft in Edge</td><td>The text being read, sent by your browser so the provider can turn it into speech. Owlet Reader’s own voices never do this.</td></tr>
           <tr><td>You open a PDF that’s on a website</td><td>The website the PDF is on</td><td>A request for that PDF, as your browser would make anyway.</td></tr>
           <tr><td>You open a Wikipedia article in Owlet Reader</td><td>Wikipedia (wikipedia.org)</td><td>A request for that article.</td></tr>
           <tr><td>You choose “Rate Owlet Reader”</td><td>Chrome Web Store</td><td>Opens Owlet Reader’s reviews page in a new tab.</td></tr>

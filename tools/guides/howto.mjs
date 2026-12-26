@@ -47,11 +47,11 @@ export default [
 <p>Most read-aloud tools read everything on the page: the menu, the cookie banner, the “related stories” and the footer. Owlet Reader’s smart reading finds the main article and reads that, the way a reader view would. If it ever leaves out something you wanted, choose <strong>Read the whole page</strong>, or turn smart reading off in Settings → Reading.</p>
 
 <h2>Is my page sent anywhere?</h2>
-<p>No. Many read-aloud extensions send the text to a cloud service to make the speech. Owlet Reader’s voices run inside Chrome on your computer, so the page you’re reading never leaves it. That matters for school portals, work documents, email and anything else you’d rather keep to yourself. <a href="/guides/private-text-to-speech/">More on why on-device matters</a>.</p>
+<p>Not with Owlet Reader’s own voices. Many read-aloud extensions send the text to a cloud service to make the speech. Owlet Reader’s voices run inside Chrome on your computer, so the page you’re reading never leaves it. If you pick a system voice instead, some are online ones that send the text to their provider. That matters for school portals, work documents, email and anything else you’d rather keep to yourself. <a href="/guides/private-text-to-speech/">More on why on-device matters</a>.</p>
 `,
     faq: [
       ['Does Chrome have a built-in read aloud?', 'Chrome’s Reading mode has a read aloud button on computers. It works well for simple articles. An extension like Owlet Reader reads on the page itself, handles PDFs and Google Docs, and adds study and writing tools. <a href="/compare/owlet-reader-vs-chrome-reading-mode/">See the comparison</a>.'],
-      ['Is it free?', 'Owlet Reader is free for 90 days with every feature, and needs no account or card. After that you pay what you want, starting at $1.'],
+      ['Is it free?', 'Yes. Owlet Reader is free with every feature, and needs no account or card.'],
       ['Does it work on Chromebooks, Windows and Mac?', 'Yes. Owlet Reader runs in Chrome on Windows, Mac, Linux and ChromeOS. On setup it tests how fast your computer speaks and picks the right settings.'],
       ['Can it read pages in other languages?', 'Yes. Owlet Reader notices the language of the page and switches to a matching voice. It has voices for 41 languages. <a href="/guides/listen-in-other-languages/">How to set them up</a>.'],
     ],
@@ -264,7 +264,7 @@ export default [
 `,
     faq: [
       ['Can it read handwriting?', 'Sometimes, if it’s very neat. OCR is built for printed text, so typed worksheets and books work much better.'],
-      ['Is OCR free?', 'Yes, it’s part of Owlet Reader, with no page limits. It’s free for 90 days and then pay what you want.'],
+      ['Is OCR free?', 'Yes, it’s part of Owlet Reader, with no page limits. Owlet Reader is free.'],
       ['Does it work offline?', 'Yes. The text recognition runs on your computer, so it works without internet once Owlet Reader is set up.'],
     ],
     related: ['listen-to-pdf-chrome', 'text-to-speech-for-dyslexia', 'reading-tools-for-adhd', 'text-to-speech-offline'],
@@ -310,7 +310,7 @@ export default [
 <p>If something works offline, it isn’t sending your text anywhere. That’s the other half of the point: your reading stays on your computer whether you’re connected or not. <a href="/guides/private-text-to-speech/">Why private text to speech matters</a>.</p>
 `,
     faq: [
-      ['Is there any free offline text to speech?', 'Your computer’s built-in voices work offline but sound robotic. Owlet Reader’s natural voices also work offline, free for 90 days and then pay what you want.'],
+      ['Is there any free offline text to speech?', 'Your computer’s built-in voices work offline but sound robotic. Owlet Reader’s natural voices also work offline, and they’re free.'],
       ['Where are the voices stored?', 'In Chrome’s storage for the extension on your computer. Removing Owlet Reader removes them.'],
       ['Will it work on a Chromebook offline?', 'Yes, once the voice is downloaded. Chromebooks with less memory should pick the Compact voice.'],
     ],
@@ -357,7 +357,7 @@ export default [
     faq: [
       ['What’s the fastest speed Owlet Reader can read?', '4×, which is roughly 600 words a minute. Most people find 2× to 3× the useful top end.'],
       ['Do I understand less at higher speed?', 'At first, yes. With practice most people keep up well at 1.5× to 2×, especially with highlighted text to follow.'],
-      ['Is speed listening free?', 'Yes. Every speed and every voice is included in the 90-day free trial, and stays included afterwards.'],
+      ['Is speed listening free?', 'Yes. Every speed and every voice is included, and Owlet Reader is free.'],
     ],
     related: ['read-web-page-aloud-chrome', 'reading-tools-for-adhd', 'highlight-study-notes', 'owlet-reader-vs-speechify'],
   },
