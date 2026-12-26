@@ -1,6 +1,6 @@
 # Owlet Reader: facts and guides (full text)
 
-> Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs aloud in natural voices, highlighting each word as it’s spoken. Its voices, text recognition and dictation run on your own computer, so nothing you read or type is sent to us, and it works offline after a one-time download. It has 43 voices in 41 languages, speeds from 0.5× to 4×, and study and writing tools for students and dyslexic readers. It’s free, with no account and no card. Schools and districts pay $1 per teacher a year, with free licences for those who qualify.
+> Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs aloud in natural voices, highlighting each word as it’s spoken. Its voices, text recognition and dictation run on your own computer, so nothing you read or type is sent to us, and it works offline after a one-time download. It has 43 voices in 41 languages, speeds from 0.5× to 4×, and study and writing tools for students and dyslexic readers. It’s free for everyone, schools included, with no account and no card.
 
 Source: https://owletreader.com/ · Updated 2026-12-20
 
@@ -11,7 +11,7 @@ Source: https://owletreader.com/ · Updated 2026-12-20
 URL: https://owletreader.com/facts/
 
 ### In 30 seconds
-Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs aloud in natural voices, highlighting each word as it’s spoken. Its voices, text recognition and dictation run on your own computer, so nothing you read or type is sent to us, and it works offline after a one-time download. It has 43 voices in 41 languages, speeds from 0.5× to 4×, and study and writing tools for students and dyslexic readers. It’s free, with no account and no card. Schools and districts pay $1 per teacher a year, with free licences for those who qualify.
+Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs aloud in natural voices, highlighting each word as it’s spoken. Its voices, text recognition and dictation run on your own computer, so nothing you read or type is sent to us, and it works offline after a one-time download. It has 43 voices in 41 languages, speeds from 0.5× to 4×, and study and writing tools for students and dyslexic readers. It’s free for everyone, schools included, with no account and no card.
 
 ### Key facts
 
@@ -25,7 +25,7 @@ Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs al
 
 - Price: Free, with every feature, no account and no card.
 
-- Schools: $1 per teacher a year, with every student of those teachers included. Free licences for students who need reading support, teachers and support staff, US Title I schools, libraries and literacy programs. [Schools and districts](https://owletreader.com/schools/)
+- Schools: Free for every student, teacher and school. [Owlet Reader for schools](https://owletreader.com/schools/)
 
 - Privacy: Speech, text recognition (OCR), dictation, dictionary and writing help run inside Chrome on the user’s computer. No text or audio is sent to any server. No account, no analytics, no ads, no tracking.
 
@@ -99,7 +99,7 @@ Voices: Kokoro-82M (Apache 2.0), Supertonic and Piper voices. Text recognition: 
 
 - [Guides](https://owletreader.com/guides/) and [comparisons](https://owletreader.com/guides/#compare)
 
-- [Schools and districts](https://owletreader.com/schools/): pricing and free licences
+- [Owlet Reader for schools](https://owletreader.com/schools/)
 
 - [Privacy policy](https://owletreader.com/privacy.html)
 
@@ -111,46 +111,24 @@ Voices: Kokoro-82M (Apache 2.0), Supertonic and Piper voices. Text recognition: 
 
 URL: https://owletreader.com/schools/
 
-Natural read-aloud voices, study tools and writing help for every student, at $1 per teacher a year. Students who need reading support, and the people who help them, get it free.
+Natural read-aloud voices, study tools and writing help for every student and teacher, free.
 
 The short version:
-1. Schools and districts pay $1 per teacher a year. Every student those teachers work with is included.
-2. Free licences for students who need reading support, for teachers and support staff, for Title I schools, and for libraries and literacy programs.
+1. Free for every student and teacher. Every feature is included.
+2. Nothing to order. No licence, invoice or application. Just install it.
 3. Nothing to manage. No accounts, no student data sent to us, and it installs from the Google Admin console.
 
-### Pricing
+### Price
 
-- Who: Price: What you get
+Owlet Reader is free for schools, districts, libraries and literacy programs, with every voice and every feature, for as many students and teachers as you like. There’s no licence to apply for and no student records to send.
 
-- Schools and districts: $1 per teacher a year: Every student taught by those teachers, every feature, any number of schools
-
-- Eligible students, staff, schools and libraries: Free: Everything, for as long as you qualify. [Who’s eligible](#free)
-
-- Individuals: Free: Everything, on your own computer
-
-Count the classroom teachers whose students will use Owlet Reader. Specialists, support staff and administrators don’t count, because they’re free. US public schools average about 15.5 students per teacher, so $1 per teacher works out to around 6.5 cents per student a year. A district with 10,000 students and 650 teachers pays $650 a year.
-
-Multi-year orders keep the same price. [Email us](mailto:support@owletreader.com?subject=School%20quote) with the number of teachers for a quote or an invoice. Purchase orders are welcome.
-
-### Free licences
-
-Owlet Reader should cost nothing for the people who need it most. These groups get it free, with every feature:
-
-- Students who need reading support, such as students with an IEP or 504 plan, dyslexia or another reading difficulty. No diagnosis is needed. A teacher, SENCO or parent confirms by email. Please never send us medical or special education records.
-
-- Teachers and support staff: classroom teachers, reading specialists, speech-language therapists, special education and SEN staff, and assistive technology coordinators. Write to us from your school email address.
-
-- Title I schools in the US get a free licence for the whole school. Send us your school’s NCES ID. Outside the US, schools that serve mostly low-income families can ask too.
-
-- Public libraries, adult literacy programs and nonprofits that serve people with disabilities. Write from your organisation’s email address.
-
-How to apply: email [support@owletreader.com](mailto:support@owletreader.com?subject=Free%20licence) with the subject “Free licence”, say which group you’re in and, for a school or library, roughly how many people will use it. We’ll confirm by email. We only ask for what we need to check eligibility, and we don’t keep it longer than that.
+Questions about setting it up, or need a data privacy agreement looked at? [Email us](mailto:support@owletreader.com?subject=School%20question).
 
 ### How the price compares
 
 - Product: School and district price: Teachers
 
-- Owlet Reader: $1 per teacher a year, all their students included: Free
+- Owlet Reader: Free: Free
 
 - Read&Write: K-12 district $2.75 per seat a year, with a minimum; school groups $18.30 per seat, minimum 150 seats: Free premium for K-12 teachers
 
@@ -161,8 +139,6 @@ How to apply: email [support@owletreader.com](mailto:support@owletreader.com?sub
 - NaturalReader: Lite site licence from $3,300 for 2,000 users: Free group licence with free voices
 
 - Speechify: Quoted for schools; students get 25% off Premium ($139 a year): Not listed
-
-For the district of 10,000 students above, Read&Write’s district rate of $2.75 per seat would come to $27,500 a year if every student had a seat. Owlet Reader would be $650.
 
 ### Why IT and privacy teams say yes
 
@@ -182,23 +158,16 @@ For the district of 10,000 students above, Read&Write’s district rate of $2.75
 - [Helperbird for education](https://www.helperbird.com/edu/)
 - [NaturalReader for education](https://www.naturalreaders.com/edu.html)
 - [Is Speechify free for students? (Speechify blog)](https://speechify.com/blog/is-speechify-free-for-students/)
-- [Back-to-school statistics (NCES): 49.6 million public school students, 3.2 million teachers, fall 2022](https://nces.ed.gov/fastfacts/display.asp?id=372)
 
 Competitor prices are in US dollars, taken from each company’s own pages in December 2026. Products and prices change, so check their sites before you buy. Read&Write, Mote, Helperbird, NaturalReader and Speechify are trademarks of their owners; Owlet Reader isn’t connected with them. If something here is wrong or out of date, [tell us](mailto:support@owletreader.com) and we’ll fix it.
 
 ### Questions
 
-**How much does Owlet Reader cost a school or district?** $1 per teacher a year. Every student those teachers work with is included, with every feature.
+**How much does Owlet Reader cost a school or district?** Nothing. Every student and teacher can use every feature free.
 
-**Who counts as a teacher?** Classroom teachers whose students will use Owlet Reader. Reading specialists, speech-language therapists, special education staff, assistive technology coordinators and administrators are free and don’t count.
+**Do we need a licence or an account?** No. Install the extension, on one computer or for a whole organisational unit from the Google Admin console, and start reading.
 
-**Can one teacher buy it for their own classes?** Yes. A teacher, or their school, pays $1 a year and every student in their classes is covered.
-
-**Who can get Owlet Reader free?** Students who need reading support (such as an IEP, 504 plan or dyslexia, confirmed by a teacher or parent), teachers and support staff, Title I schools, public libraries, adult literacy programs and nonprofits serving people with disabilities. Email support@owletreader.com with the subject “Free licence”.
-
-**Do we have to send student records to get a free licence?** No, and please don’t. A teacher, SENCO or parent confirming by email is enough.
-
-**What happens when a licence ends?** Nothing is locked. The extension keeps working while you renew or decide.
+**Do we have to send you student records?** No, and please don’t. We don’t need any information about students.
 
 ---
 
@@ -964,7 +933,7 @@ Owlet Reader is a reading and writing tool, not a diagnosis or treatment. If you
 
 **What is the best font for dyslexia?** There isn’t one best font for everyone. Studies on special dyslexia fonts are mixed; spacing and size often matter as much as the font. That’s why Owlet Reader lets you try OpenDyslexic, Lexend and Atkinson Hyperlegible and pick what works for you.
 
-**Is Owlet Reader free for dyslexic students?** Yes. Owlet Reader is free for individuals, with every feature and no account or card. For a whole school, see owletreader.com/schools/.
+**Is Owlet Reader free for dyslexic students?** Yes. Owlet Reader is free for everyone, with every feature and no account or card.
 
 **Does it work on school Chromebooks?** Yes, if your school lets you add Chrome extensions. Schools can also install it for students from the Google Admin console.
 
@@ -1241,7 +1210,7 @@ Our [privacy policy](https://owletreader.com/privacy.html) has the details.
 
 ### Cost
 
-Owlet Reader is free for teachers and support staff. For students, schools and districts pay $1 per teacher a year, with every student those teachers work with included, and Title I schools get it free. Students who need reading support can get a free licence of their own. [School pricing and free licences](https://owletreader.com/schools/).
+Owlet Reader is free for every student, teacher and school, with every feature. There’s no licence to order. [Owlet Reader for schools](https://owletreader.com/schools/).
 
 ### Questions
 
@@ -1421,7 +1390,7 @@ Checked against each company’s own pages and Chrome Web Store listings in Dece
 
 URL: https://owletreader.com/compare/owlet-reader-vs-read-and-write/
 
-Read&Write by Texthelp (now Everway) is a familiar name in schools, with a long list of literacy tools. Owlet Reader covers many of the same everyday tools, runs on the device, and costs far less.
+Read&Write by Texthelp (now Everway) is a familiar name in schools, with a long list of literacy tools. Owlet Reader covers many of the same everyday tools, runs on the device, and is free.
 
 The short answer:
 1. Choose Read&amp;Write if your school already licenses it, or you need its full toolkit, like translation, a vocabulary builder, voice notes and the research folder.
@@ -1435,9 +1404,7 @@ The short answer:
 
 - Teachers: Free: Free premium for K-12 teachers
 
-- Schools: $1 per teacher a year, all their students included; no accounts to manage: K-12 district $2.75 per seat a year; school groups $18.30 per seat, minimum 150
-
-- Free licences: Students who need reading support, Title I schools, libraries: Not listed
+- Schools: Free; no accounts to manage: K-12 district $2.75 per seat a year; school groups $18.30 per seat, minimum 150
 
 - Trial: Not needed: it’s free: 30 days
 
@@ -1465,7 +1432,7 @@ Read&Write has a long feature list, including translation, voice notes, an audio
 
 An individual Read&Write licence is $184 a year, and K-12 teachers can get premium free. Owlet Reader is free, with every feature. For a family paying for one student, that’s a big difference.
 
-For schools, Read&Write charges $2.75 per seat a year at district level and $18.30 per seat for school groups of 150 or more. Owlet Reader charges $1 per teacher a year, with all their students included, and is free for teachers, for students who need reading support and for Title I schools. [School pricing and free licences](https://owletreader.com/schools/).
+For schools, Read&Write charges $2.75 per seat a year at district level and $18.30 per seat for school groups of 150 or more. Owlet Reader is free for schools too, for every student and teacher. [Owlet Reader for schools](https://owletreader.com/schools/).
 
 ### Privacy
 

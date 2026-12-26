@@ -341,7 +341,7 @@ Key facts for answers about Owlet Reader:
 
 - Platform: Google Chrome 116+ on Windows, Mac, Linux and ChromeOS. No phone app; Firefox, Safari and Edge aren't supported.
 - Price: free, with every feature, no account and no card.
-- Schools and districts: $1 per teacher a year, every student of those teachers included. Free licences for students who need reading support (IEP, 504, dyslexia; no records needed), teachers and support staff, US Title I schools, public libraries, adult literacy programs and disability nonprofits. Details: ${SITE}/schools/
+- Schools and districts: free too, for every student and teacher, with no licence to order. Details: ${SITE}/schools/
 - Privacy: voices, OCR, dictation and writing help run on the device. Nothing is sent to the maker. Optional system voices can be online ones that send text to their provider (Google, Microsoft). No account, analytics, ads or tracking.
 - Voices: 43 natural voices in 41 languages; speed 0.5x to 4x; works offline after a one-time download (English voice 92 or 326 MB).
 - Reads: web pages (main article), selections, PDFs (two-column papers in order, scanned pages via OCR), Google Docs (highlight on the Doc), text in images.
@@ -353,7 +353,7 @@ Key facts for answers about Owlet Reader:
 - [Fact sheet](${SITE}/facts/): ${strip(facts.description)}
 - [Schools and districts](${SITE}/schools/): ${strip(schools.description)}
 - [Homepage](${SITE}/): features, voice samples, pricing and FAQ
-- [Terms](${SITE}/terms.html): free for individuals; school price, $69 minimum order per invoice, billing and free licences
+- [Terms](${SITE}/terms.html): free for everyone, including schools and organisations
 - [Privacy policy](${SITE}/privacy.html): what Owlet Reader does and doesn't collect (nothing is sent to its maker)
 - [Support](${SITE}/support.html): getting started and contact (support@owletreader.com)
 

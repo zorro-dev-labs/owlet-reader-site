@@ -146,7 +146,7 @@ ${disclaimer('NaturalReader')}
     h1: 'Owlet Reader vs Read&Write',
     description: 'Owlet Reader vs Read&Write for Google Chrome compared for students, dyslexia and schools: features, exam use, privacy and price, with sources.',
     updated: '2026-12-20',
-    lead: 'Read&Write by Texthelp (now Everway) is a familiar name in schools, with a long list of literacy tools. Owlet Reader covers many of the same everyday tools, runs on the device, and costs far less.',
+    lead: 'Read&Write by Texthelp (now Everway) is a familiar name in schools, with a long list of literacy tools. Owlet Reader covers many of the same everyday tools, runs on the device, and is free.',
     media: { img: 'study-highlighters', size: S, alt: 'Owlet Reader’s selection toolbar with Listen, four highlighter colours, Simplify and Summarize' },
     stepsTitle: 'The short answer',
     steps: [
@@ -160,8 +160,7 @@ ${disclaimer('NaturalReader')}
 <tbody>
 <tr><th scope="row">Price for one person</th><td class="us">Free</td><td>$184 a year${n(1)}</td></tr>
 <tr><th scope="row">Teachers</th><td class="us">Free</td><td>Free premium for K-12 teachers${n(1)}</td></tr>
-<tr><th scope="row">Schools</th><td class="us">$1 per teacher a year, all their students included; no accounts to manage</td><td>K-12 district $2.75 per seat a year; school groups $18.30 per seat, minimum 150${n(1)}</td></tr>
-<tr><th scope="row">Free licences</th><td class="us">Students who need reading support, Title I schools, libraries</td><td>Not listed${n(1)}</td></tr>
+<tr><th scope="row">Schools</th><td class="us">Free; no accounts to manage</td><td>K-12 district $2.75 per seat a year; school groups $18.30 per seat, minimum 150${n(1)}</td></tr>
 <tr><th scope="row">Trial</th><td class="us">Not needed: it’s free</td><td>30 days${n(2)}</td></tr>
 <tr><th scope="row">Text to speech</th><td class="us">Natural on-device voices, word highlighting</td><td>Text-to-speech, read the web, PDF reader${n(1)}</td></tr>
 <tr><th scope="row">Study tools</th><td class="us">Four-colour highlighters into notes, picture dictionary, word list</td><td>Collect highlights, dictionary and picture dictionary, vocabulary list${n(1)}</td></tr>
@@ -178,7 +177,7 @@ ${disclaimer('NaturalReader')}
 
 <h2>Price</h2>
 <p>An individual Read&amp;Write licence is $184 a year, and K-12 teachers can get premium free.${n(1)} Owlet Reader is free, with every feature. For a family paying for one student, that’s a big difference.</p>
-<p>For schools, Read&amp;Write charges $2.75 per seat a year at district level and $18.30 per seat for school groups of 150 or more.${n(1)} Owlet Reader charges $1 per teacher a year, with all their students included, and is free for teachers, for students who need reading support and for Title I schools. <a href="/schools/">School pricing and free licences</a>.</p>
+<p>For schools, Read&amp;Write charges $2.75 per seat a year at district level and $18.30 per seat for school groups of 150 or more.${n(1)} Owlet Reader is free for schools too, for every student and teacher. <a href="/schools/">Owlet Reader for schools</a>.</p>
 
 <h2>Privacy</h2>
 <p>Read&amp;Write’s Chrome Web Store listing says it collects personally identifiable information, user activity and website content.${n(2)} Owlet Reader collects none of these. Its voices, text recognition, dictation and writing help run on the device, and there are no accounts. For schools, that means no student data to put in a data-processing agreement.</p>

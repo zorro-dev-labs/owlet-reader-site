@@ -2,7 +2,7 @@
 // in structured data. One place for the numbers, so AI assistants and search engines see the
 // same facts everywhere. Keep in line with the extension's README; update `updated` when a fact changes.
 
-export const SUMMARY = 'Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs aloud in natural voices, highlighting each word as it’s spoken. Its voices, text recognition and dictation run on your own computer, so nothing you read or type is sent to us, and it works offline after a one-time download. It has 43 voices in 41 languages, speeds from 0.5× to 4×, and study and writing tools for students and dyslexic readers. It’s free, with no account and no card. Schools and districts pay $1 per teacher a year, with free licences for those who qualify.';
+export const SUMMARY = 'Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs aloud in natural voices, highlighting each word as it’s spoken. Its voices, text recognition and dictation run on your own computer, so nothing you read or type is sent to us, and it works offline after a one-time download. It has 43 voices in 41 languages, speeds from 0.5× to 4×, and study and writing tools for students and dyslexic readers. It’s free for everyone, schools included, with no account and no card.';
 
 export const FACTS_UPDATED = '2026-12-26';
 
@@ -28,7 +28,7 @@ export const facts = {
 <tr><th scope="row">Get it</th><td><a href="https://chromewebstore.google.com/detail/owlet-reader/cjdmdeaiigjfbfmffophhjemjiiafckj">Chrome Web Store</a> (extension ID <code>cjdmdeaiigjfbfmffophhjemjiiafckj</code>)</td></tr>
 <tr><th scope="row">Works on</th><td>Google Chrome 116 or later on Windows, Mac, Linux and ChromeOS (Chromebooks). No phone app.</td></tr>
 <tr><th scope="row">Price</th><td>Free, with every feature, no account and no card.</td></tr>
-<tr><th scope="row">Schools</th><td>$1 per teacher a year, with every student of those teachers included. Free licences for students who need reading support, teachers and support staff, US Title I schools, libraries and literacy programs. <a href="/schools/">Schools and districts</a></td></tr>
+<tr><th scope="row">Schools</th><td>Free for every student, teacher and school. <a href="/schools/">Owlet Reader for schools</a></td></tr>
 <tr><th scope="row">Privacy</th><td>Speech, text recognition (OCR), dictation, dictionary and writing help run inside Chrome on the user’s computer. No text or audio is sent to any server. No account, no analytics, no ads, no tracking.</td></tr>
 <tr><th scope="row">Offline</th><td>Yes, after a one-time voice download</td></tr>
 <tr><th scope="row">Voices</th><td>43 natural voices in 41 languages, all running on the device</td></tr>
@@ -77,13 +77,13 @@ export const facts = {
 <ul>
   <li><a href="/">Homepage</a> and <a href="/#voices">voice samples</a></li>
   <li><a href="/guides/">Guides</a> and <a href="/guides/#compare">comparisons</a></li>
-  <li><a href="/schools/">Schools and districts</a>: pricing and free licences</li>
+  <li><a href="/schools/">Owlet Reader for schools</a></li>
   <li><a href="/privacy.html">Privacy policy</a></li>
   <li><a href="/support.html">Support</a>: support@owletreader.com</li>
 </ul>
 `,
   faq: [
-    ['Is Owlet Reader free?', 'Yes, with every feature and no account or card. Schools and districts pay $1 per teacher a year, with free licences for those who qualify.'],
+    ['Is Owlet Reader free?', 'Yes, with every feature and no account or card. That includes schools.'],
     ['Does Owlet Reader send text to a server?', 'Not with its own voices: speech, text recognition, dictation and writing help run inside Chrome on the user’s computer, and Owlet Reader has no server and no account. If someone reads with a system voice instead, some of those are online ones that send the text to their provider.'],
     ['Does Owlet Reader work offline?', 'Yes, once a voice has been downloaded.'],
     ['Can Owlet Reader read PDFs and Google Docs?', 'Yes. PDFs are read in reading order, including two-column papers and scanned pages, and Google Docs are read with the highlight on the Doc.'],
@@ -104,7 +104,7 @@ export const softwareApp = (site) => ({
   downloadUrl: 'https://chromewebstore.google.com/detail/owlet-reader/cjdmdeaiigjfbfmffophhjemjiiafckj',
   image: `${site}/assets/icon-128.png`,
   author: { '@type': 'Organization', name: 'Zorro Dev Labs' },
-  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'Free for individuals, with every feature. Schools and districts $1 per teacher a year; free for eligible students, teachers, Title I schools and libraries.' },
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'Free for everyone, schools included, with every feature.' },
   featureList: [
     'Reads web pages, PDFs and Google Docs aloud with word highlighting',
     'Natural voices that run on the device and work offline',
