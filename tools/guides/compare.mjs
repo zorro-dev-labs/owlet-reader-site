@@ -42,8 +42,8 @@ export default [
 <div class="table-scroll"><table>
 <thead><tr><th scope="col"></th><th scope="col" class="us">Owlet Reader</th><th scope="col">Speechify</th></tr></thead>
 <tbody>
-<tr><th scope="row">Price</th><td class="us">Free for 90 days, then pay what you want, from $1</td><td>Free plan; Premium $139 a year or $29 a month${n(1)}</td></tr>
-<tr><th scope="row">Free natural voices</th><td class="us">All 43 voices at every speed during the trial</td><td>Free plan: 10 standard voices, up to 1.5×${n(1)}</td></tr>
+<tr><th scope="row">Price</th><td class="us">Free</td><td>Free plan; Premium $139 a year or $29 a month${n(1)}</td></tr>
+<tr><th scope="row">Free natural voices</th><td class="us">All 43 voices at every speed</td><td>Free plan: 10 standard voices, up to 1.5×${n(1)}</td></tr>
 <tr><th scope="row">Voices and languages</th><td class="us">43 voices, 41 languages</td><td>400+ voices, 60+ languages (Premium)${n(1)}</td></tr>
 <tr><th scope="row">Top speed</th><td class="us">4×</td><td>4.5× (Premium)${n(1)}</td></tr>
 <tr><th scope="row">Where speech is made</th><td class="us">On your computer, in Chrome</td><td>Speechify’s service; documents and text sync to its servers${n(2)}</td></tr>
@@ -58,11 +58,11 @@ export default [
 
 <h2>Price</h2>
 <p>Speechify’s free plan reads any text with 10 standard voices at up to 1.5× speed, and lets you upload up to 5 files. Premium unlocks the natural AI voices, speeds up to 4.5× and the AI tools, for $139 billed yearly or $29 billed monthly.${n(1)}</p>
-<p>Owlet Reader gives you everything, including every natural voice at up to 4×, free for 90 days with no card. After that, you decide what it’s worth to you, from $1. Nothing is locked behind a higher tier.</p>
+<p>Owlet Reader gives you everything, including every natural voice at up to 4×, free, with no account and no card.</p>
 
 <h2>Privacy</h2>
 <p>This is the biggest difference. Speechify is a cloud service: your documents and text are synced to its servers so your library follows you across devices,${n(2)} and its Chrome Web Store listing says it handles website content and personally identifiable information.${n(3)}</p>
-<p>Owlet Reader makes speech inside Chrome on your computer. Pages, PDFs, Docs and what you type aren’t sent anywhere, there’s no account, and natural voices keep working offline. <a href="/guides/private-text-to-speech/">Why on-device matters</a>.</p>
+<p>Owlet Reader makes speech inside Chrome on your computer. With its own voices, pages, PDFs and Docs aren’t sent to a speech service, there’s no account, and natural voices keep working offline. <a href="/guides/private-text-to-speech/">Why on-device matters</a>.</p>
 
 <h2>Voices</h2>
 <p>Speechify wins on choice: hundreds of voices in more than 60 languages, including well-known voices.${n(1)} Owlet Reader has 43 natural voices in 41 languages, which run on your own computer. You can <a href="/#voices">hear every Owlet Reader voice</a> before installing.</p>
@@ -78,7 +78,7 @@ ${sources(['sPricing', 'sPrivacy', 'sStore'])}
 ${disclaimer('Speechify')}
 `,
     faq: [
-      ['Is there a free alternative to Speechify?', 'Owlet Reader gives you natural voices at every speed, free for 90 days, then pay what you want from $1. Chrome’s Reading mode and the open-source Read Aloud extension are free too, with fewer features.'],
+      ['Is there a free alternative to Speechify?', 'Owlet Reader gives you natural voices at every speed, free. Chrome’s Reading mode and the open-source Read Aloud extension are free too, with fewer features.'],
       ['Is Speechify free?', 'Speechify has a free plan with 10 standard voices at up to 1.5× speed. Natural AI voices and faster speeds need Premium.'],
       ['Does Owlet Reader have a phone app?', 'No. Owlet Reader runs in Chrome on computers and Chromebooks. You can save anything as an MP3 to listen on your phone.'],
     ],
@@ -102,8 +102,8 @@ ${disclaimer('Speechify')}
 <div class="table-scroll"><table>
 <thead><tr><th scope="col"></th><th scope="col" class="us">Owlet Reader</th><th scope="col">NaturalReader</th></tr></thead>
 <tbody>
-<tr><th scope="row">Price</th><td class="us">Free for 90 days, then pay what you want, from $1</td><td>Free; Plus $119 a year ($20.90 monthly); Pro $159 a year ($25.90 monthly)${n(1)}</td></tr>
-<tr><th scope="row">Free natural voices</th><td class="us">All voices, no time limit, during the trial</td><td>Free voices unlimited; AI voices 5 minutes a day${n(1)}</td></tr>
+<tr><th scope="row">Price</th><td class="us">Free</td><td>Free; Plus $119 a year ($20.90 monthly); Pro $159 a year ($25.90 monthly)${n(1)}</td></tr>
+<tr><th scope="row">Free natural voices</th><td class="us">All voices, no time limit</td><td>Free voices unlimited; AI voices 5 minutes a day${n(1)}</td></tr>
 <tr><th scope="row">Voices and languages</th><td class="us">43 voices, 41 languages</td><td>Hundreds of AI voices, 90+ languages${n(1)}</td></tr>
 <tr><th scope="row">Where speech is made</th><td class="us">On your computer</td><td>Cloud voices from Azure (Plus) and Gemini and OpenAI (Pro)${n(1)}</td></tr>
 <tr><th scope="row">MP3 export</th><td class="us">Yes, no character limit, made on your computer</td><td>Plus: 1 million characters a month${n(1)}</td></tr>
@@ -114,13 +114,13 @@ ${disclaimer('Speechify')}
 </tbody></table></div>
 
 <h2>Free plans compared</h2>
-<p>NaturalReader’s free plan lets you listen without limit using its free voices, but the natural AI voices are limited to 5 minutes a day.${n(1)} Owlet Reader’s 90-day trial includes every natural voice with no daily limit, plus MP3 export, OCR and dictation.</p>
+<p>NaturalReader’s free plan lets you listen without limit using its free voices, but the natural AI voices are limited to 5 minutes a day.${n(1)} Owlet Reader is free and includes every natural voice with no daily limit, plus MP3 export, OCR and dictation.</p>
 
 <h2>Paid plans</h2>
-<p>NaturalReader Plus is $119 a year (or $20.90 monthly) and adds AI voices at up to 500,000 characters a day, MP3 downloads up to 1 million characters a month and the OCR scanner. Pro is $159 a year (or $25.90 monthly) and adds HD voices built on Gemini and ChatGPT models, with tone and emotion control.${n(1)} After its trial, Owlet Reader is pay what you want, from $1, with no character limits, because the work happens on your computer.</p>
+<p>NaturalReader Plus is $119 a year (or $20.90 monthly) and adds AI voices at up to 500,000 characters a day, MP3 downloads up to 1 million characters a month and the OCR scanner. Pro is $159 a year (or $25.90 monthly) and adds HD voices built on Gemini and ChatGPT models, with tone and emotion control.${n(1)} Owlet Reader is free, with no character limits, because the work happens on your computer.</p>
 
 <h2>Privacy</h2>
-<p>NaturalReader says documents are only used to generate audio, are never used to train AI models and aren’t sold.${n(1)} That’s good practice. Its AI voices are still cloud voices from Azure, Gemini and OpenAI,${n(1)} so your text is processed on servers. Owlet Reader’s voices run in Chrome, so your text isn’t sent anywhere at all.</p>
+<p>NaturalReader says documents are only used to generate audio, are never used to train AI models and aren’t sold.${n(1)} That’s good practice. Its AI voices are still cloud voices from Azure, Gemini and OpenAI,${n(1)} so your text is processed on servers. Owlet Reader’s own voices run in Chrome, so your text isn’t sent to a speech service.</p>
 
 <h2>Voice quality</h2>
 <p>NaturalReader’s Pro voices, built on large cloud AI models, can be very expressive. Owlet Reader’s voices are smaller models that fit on a laptop. They sound natural and clear, though they won’t act out emotions. <a href="/#voices">Listen to Owlet Reader’s voices</a> and judge for yourself.</p>
@@ -146,7 +146,7 @@ ${disclaimer('NaturalReader')}
     h1: 'Owlet Reader vs Read&Write',
     description: 'Owlet Reader vs Read&Write for Google Chrome compared for students, dyslexia and schools: features, exam use, privacy and price, with sources.',
     updated: '2026-12-20',
-    lead: 'Read&Write by Texthelp (now Everway) is a familiar name in schools, with a long list of literacy tools. Owlet Reader covers many of the same everyday tools, runs on the device, and costs far less.',
+    lead: 'Read&Write by Texthelp (now Everway) is a familiar name in schools, with a long list of literacy tools. Owlet Reader covers many of the same everyday tools, runs on the device, and is free.',
     media: { img: 'study-highlighters', size: S, alt: 'Owlet Reader’s selection toolbar with Listen, four highlighter colours, Simplify and Summarize' },
     stepsTitle: 'The short answer',
     steps: [
@@ -158,11 +158,10 @@ ${disclaimer('NaturalReader')}
 <div class="table-scroll"><table>
 <thead><tr><th scope="col"></th><th scope="col" class="us">Owlet Reader</th><th scope="col">Read&amp;Write</th></tr></thead>
 <tbody>
-<tr><th scope="row">Price for one person</th><td class="us">Free for 90 days, then pay what you want, from $1</td><td>$184 a year${n(1)}</td></tr>
+<tr><th scope="row">Price for one person</th><td class="us">Free</td><td>$184 a year${n(1)}</td></tr>
 <tr><th scope="row">Teachers</th><td class="us">Free</td><td>Free premium for K-12 teachers${n(1)}</td></tr>
-<tr><th scope="row">Schools</th><td class="us">$1 per teacher a year, all their students included; no accounts to manage</td><td>K-12 district $2.75 per seat a year; school groups $18.30 per seat, minimum 150${n(1)}</td></tr>
-<tr><th scope="row">Free licences</th><td class="us">Students who need reading support, Title I schools, libraries</td><td>Not listed${n(1)}</td></tr>
-<tr><th scope="row">Trial</th><td class="us">90 days, every feature</td><td>30 days${n(2)}</td></tr>
+<tr><th scope="row">Schools</th><td class="us">Free; no accounts to manage</td><td>K-12 district $2.75 per seat a year; school groups $18.30 per seat, minimum 150${n(1)}</td></tr>
+<tr><th scope="row">Trial</th><td class="us">Not needed: it’s free</td><td>30 days${n(2)}</td></tr>
 <tr><th scope="row">Text to speech</th><td class="us">Natural on-device voices, word highlighting</td><td>Text-to-speech, read the web, PDF reader${n(1)}</td></tr>
 <tr><th scope="row">Study tools</th><td class="us">Four-colour highlighters into notes, picture dictionary, word list</td><td>Collect highlights, dictionary and picture dictionary, vocabulary list${n(1)}</td></tr>
 <tr><th scope="row">Writing tools</th><td class="us">Word prediction, phonetic spelling, grammar mix-ups, dictation, read back</td><td>Prediction, spell check, Check It, Talk&amp;Type, speak as I type${n(1)}</td></tr>
@@ -177,8 +176,8 @@ ${disclaimer('NaturalReader')}
 <p>Read&amp;Write has a long feature list, including translation, voice notes, an audio maker, a research folder, a verb checker and practice reading aloud.${n(1)} If you use those, it’s hard to beat. Owlet Reader covers the tools most students reach for every day: reading aloud with highlighting, PDFs and Google Docs, a picture dictionary, colour highlighters that become notes, word prediction, spelling help for words spelled by sound, dictation, simplify and summarise, and reading aids.</p>
 
 <h2>Price</h2>
-<p>An individual Read&amp;Write licence is $184 a year, and K-12 teachers can get premium free.${n(1)} Owlet Reader is free for 90 days with every feature, then pay what you want from $1. For a family paying for one student, that’s a big difference.</p>
-<p>For schools, Read&amp;Write charges $2.75 per seat a year at district level and $18.30 per seat for school groups of 150 or more.${n(1)} Owlet Reader charges $1 per teacher a year, with all their students included, and is free for teachers, for students who need reading support and for Title I schools. <a href="/schools/">School pricing and free licences</a>.</p>
+<p>An individual Read&amp;Write licence is $184 a year, and K-12 teachers can get premium free.${n(1)} Owlet Reader is free, with every feature. For a family paying for one student, that’s a big difference.</p>
+<p>For schools, Read&amp;Write charges $2.75 per seat a year at district level and $18.30 per seat for school groups of 150 or more.${n(1)} Owlet Reader is free for schools too, for every student and teacher. <a href="/schools/">Owlet Reader for schools</a>.</p>
 
 <h2>Privacy</h2>
 <p>Read&amp;Write’s Chrome Web Store listing says it collects personally identifiable information, user activity and website content.${n(2)} Owlet Reader collects none of these. Its voices, text recognition, dictation and writing help run on the device, and there are no accounts. For schools, that means no student data to put in a data-processing agreement.</p>
@@ -195,7 +194,7 @@ ${disclaimer('Read&amp;Write')}
 `,
     faq: [
       ['Is Read&Write free?', 'Read&Write has a 30-day free trial, and premium is free for K-12 teachers. An individual licence is $184 a year.'],
-      ['Can students use both?', 'Yes, but having two toolbars on the same page can be confusing. Try Owlet Reader during its 90-day trial and see which your student prefers.'],
+      ['Can students use both?', 'Yes, but having two toolbars on the same page can be confusing. Owlet Reader is free, so try it and see which your student prefers.'],
       ['Does Owlet Reader work on school Chromebooks?', 'Yes. Admins can install it for a class from the Google Admin console. There are no accounts to set up.'],
     ],
     related: ['text-to-speech-for-dyslexia', 'read-aloud-for-teachers', 'exam-mode-read-aloud', 'owlet-reader-vs-speechify'],
@@ -219,7 +218,7 @@ ${disclaimer('Read&amp;Write')}
 <thead><tr><th scope="col"></th><th scope="col" class="us">Owlet Reader</th><th scope="col">Edge Read Aloud and Immersive Reader</th></tr></thead>
 <tbody>
 <tr><th scope="row">Browser</th><td class="us">Chrome (Windows, Mac, Linux, ChromeOS)</td><td>Microsoft Edge, desktop and mobile${n(1)}</td></tr>
-<tr><th scope="row">Price</th><td class="us">Free for 90 days, then pay what you want, from $1</td><td>Free, built into Edge</td></tr>
+<tr><th scope="row">Price</th><td class="us">Free</td><td>Free, built into Edge</td></tr>
 <tr><th scope="row">Natural voices offline</th><td class="us">Yes, all downloaded voices</td><td>Works offline with only a few voice options${n(1)}</td></tr>
 <tr><th scope="row">Reads on the page</th><td class="us">Yes, highlights words on the page itself</td><td>Read Aloud on the page; Immersive Reader in its own view${n(2)}</td></tr>
 <tr><th scope="row">PDFs</th><td class="us">Yes, two-column papers in order, scanned pages with OCR</td><td>Read Aloud in Edge’s PDF reader${n(3)}</td></tr>
@@ -268,7 +267,7 @@ ${disclaimer('Microsoft Edge and Immersive Reader')}
 <div class="table-scroll"><table>
 <thead><tr><th scope="col"></th><th scope="col" class="us">Owlet Reader</th><th scope="col">Chrome Reading mode</th></tr></thead>
 <tbody>
-<tr><th scope="row">Price</th><td class="us">Free for 90 days, then pay what you want, from $1</td><td>Free, built in</td></tr>
+<tr><th scope="row">Price</th><td class="us">Free</td><td>Free, built in</td></tr>
 <tr><th scope="row">Where it reads</th><td class="us">On the page itself, or in a reader view</td><td>A separate Reading mode view, full screen or side panel${n(1)}</td></tr>
 <tr><th scope="row">Voices</th><td class="us">43 natural voices, 41 languages, chosen per language</td><td>Google natural voices downloaded for your language; system voice as a fallback${n(1)}</td></tr>
 <tr><th scope="row">Highlighting</th><td class="us">Word and sentence</td><td>Adaptive, word or sentence${n(1)}</td></tr>
@@ -315,9 +314,9 @@ ${disclaimer('Chrome')}
     media: { video: 'pdf', size: V, alt: 'A two-column PDF being read aloud in order by Owlet Reader' },
     stepsTitle: 'Quick picks',
     steps: [
-      '<strong>Best for privacy and studying:</strong> Owlet Reader (free for 90 days, then pay what you want).',
+      '<strong>Best for privacy and studying:</strong> Owlet Reader (free, every feature).',
       '<strong>Best built-in option:</strong> Chrome’s Reading mode.',
-      '<strong>Best free-forever extension:</strong> Read Aloud by LSD Software (open source).',
+      '<strong>Best open-source extension:</strong> Read Aloud by LSD Software (free).',
       '<strong>Most voices, if you’ll pay later:</strong> Speechify or NaturalReader.',
     ],
     body: `
@@ -327,7 +326,7 @@ ${disclaimer('Chrome')}
 <div class="table-scroll"><table>
 <thead><tr><th scope="col">Tool</th><th scope="col">What’s free</th><th scope="col">Natural voices free?</th><th scope="col">Where speech is made</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="us">Owlet Reader</th><td class="us">Everything for 90 days; then pay what you want, from $1</td><td class="us">Yes, all 43</td><td class="us">On your computer</td></tr>
+<tr><th scope="row" class="us">Owlet Reader</th><td class="us">Everything</td><td class="us">Yes, all 43</td><td class="us">On your computer</td></tr>
 <tr><th scope="row">Chrome Reading mode</th><td>Built in${n(1)}</td><td>Yes, Google voices for your language${n(1)}</td><td>Voices downloaded by Chrome${n(1)}</td></tr>
 <tr><th scope="row">Read Aloud (LSD Software)</th><td>Free, open source${n(2)}${n(3)}</td><td>Browser voices; cloud voices need your own API keys${n(2)}</td><td>Your browser, or the cloud provider you connect${n(2)}</td></tr>
 <tr><th scope="row">Speechify</th><td>Free plan${n(4)}</td><td>No: 10 standard voices, up to 1.5×${n(4)}</td><td>Cloud; documents sync to Speechify’s servers${n(5)}</td></tr>
@@ -337,7 +336,7 @@ ${disclaimer('Chrome')}
 
 <h2>1. Owlet Reader</h2>
 <p><strong>Best for:</strong> students, dyslexic readers and anyone who wants reading to stay private.</p>
-<p>Natural voices that run on your computer, with word-by-word highlighting on web pages, PDFs (two-column papers in order) and Google Docs. Adds text in pictures, MP3 export, reading aids, study highlighters, a picture dictionary, dictation, writing help and exam mode. Every feature is free for 90 days with no account; after that you pay what you want, from $1.</p>
+<p>Natural voices that run on your computer, with word-by-word highlighting on web pages, PDFs (two-column papers in order) and Google Docs. Adds text in pictures, MP3 export, reading aids, study highlighters, a picture dictionary, dictation, writing help and exam mode. Every feature is free, with no account and no card.</p>
 <p><strong>Downsides:</strong> a one-time voice download (92 to 326 MB for English), fewer voices than cloud services, and Chrome only.</p>
 
 <h2>2. Chrome Reading mode</h2>
@@ -368,7 +367,7 @@ ${disclaimer('Chrome')}
 <h2>How to choose</h2>
 <ul>
   <li><strong>Just want articles read now and then?</strong> Start with Chrome’s Reading mode.</li>
-  <li><strong>Read PDFs, Docs and study material every day?</strong> Try Owlet Reader for 90 days.</li>
+  <li><strong>Read PDFs, Docs and study material every day?</strong> Try Owlet Reader.</li>
   <li><strong>Need every voice under the sun, on your phone too?</strong> Speechify or NaturalReader, on a paid plan.</li>
   <li><strong>Care where your text goes?</strong> Pick a tool whose natural voices run on your computer.</li>
 </ul>
@@ -376,9 +375,9 @@ ${sources(['chromeRM', 'raStore', 'raGit', 'sPricing', 'sPrivacy', 'nPlans', 'rw
 ${disclaimer('Chrome, Read Aloud, Speechify, NaturalReader and Read&amp;Write')}
 `,
     faq: [
-      ['What is the best free text to speech for Chrome?', 'For articles, Chrome’s built-in Reading mode is free and good. For PDFs, Google Docs, studying and privacy, Owlet Reader is free for 90 days and then pay what you want. For a free-forever extension, Read Aloud by LSD Software is open source.'],
-      ['Which free text to speech sounds most natural?', 'Tools with AI voices sound most natural. Owlet Reader includes its natural voices in the free trial, Chrome Reading mode uses Google’s natural voices, and Speechify and NaturalReader keep theirs mostly for paid plans.'],
-      ['Is there text to speech that doesn’t send my text online?', 'Yes. Owlet Reader makes all its speech on your computer. Your computer’s built-in voices also work offline.'],
+      ['What is the best free text to speech for Chrome?', 'For articles, Chrome’s built-in Reading mode is free and good. For PDFs, Google Docs, studying and privacy, Owlet Reader is free with every feature. Read Aloud by LSD Software is free and open source.'],
+      ['Which free text to speech sounds most natural?', 'Tools with AI voices sound most natural. Owlet Reader includes its natural voices free, Chrome Reading mode uses Google’s natural voices, and Speechify and NaturalReader keep theirs mostly for paid plans.'],
+      ['Is there text to speech that doesn’t send my text online?', 'Yes. Owlet Reader’s own voices make speech on your computer. Your computer’s built-in voices also work offline.'],
     ],
     related: ['owlet-reader-vs-speechify', 'owlet-reader-vs-chrome-reading-mode', 'private-text-to-speech', 'read-web-page-aloud-chrome'],
   },
