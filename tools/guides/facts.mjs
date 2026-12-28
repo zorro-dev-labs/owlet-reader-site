@@ -4,7 +4,7 @@
 
 export const SUMMARY = 'Owlet Reader is a Chrome extension that reads web pages, PDFs and Google Docs aloud in natural voices, highlighting each word as it’s spoken. Its voices, text recognition and dictation run on your own computer, so nothing you read or type is sent to us, and it works offline after a one-time download. It has 43 voices in 41 languages, speeds from 0.5× to 4×, and study and writing tools for students and dyslexic readers. It’s free for everyone, schools included, with no account and no card.';
 
-export const FACTS_UPDATED = '2026-12-26';
+export const FACTS_UPDATED = '2026-12-28';
 
 export const facts = {
   slug: 'facts',

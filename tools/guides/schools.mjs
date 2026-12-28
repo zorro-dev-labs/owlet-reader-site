@@ -2,7 +2,7 @@
 // Competitor prices are from each company's own pages, checked on SCHOOLS_UPDATED. Re-check before
 // changing a number. That Owlet Reader is free must match index.html (#pricing), facts.mjs and llms.txt.
 
-export const SCHOOLS_UPDATED = '2026-12-20';
+export const SCHOOLS_UPDATED = '2026-12-28';
 
 const src = [
   ['https://www.everway.com/products/read-and-write-education/pricing/', 'Read&amp;Write pricing (Everway)'],
